@@ -582,6 +582,83 @@ class TestAuditEditionsScopeInputHardening(unittest.TestCase):
             self.assertEqual(rc, 2, out + err)
             self.assertIn("corrupt or truncated CSV/gzip input", err)
 
+    def test_comma_only_and_trailing_comma_in_tracker_and_spec_fail_cleanly(self) -> None:
+        editions, summary, spec, tracker = _load_live_inputs()
+        cone_match = aes.TRACKER_CONE_RE.search(tracker)
+        self.assertIsNotNone(cone_match)
+        assert cone_match is not None
+
+        # 1) Comma-only numbers in tracker caption must not crash with ValueError.
+        comma_only_tracker = (
+            tracker[: cone_match.start()]
+            + "full kernel cone is , constants, of which , come from those libraries"
+            + tracker[cone_match.end() :]
+        )
+        r_comma = aes.audit_editions(editions, summary, spec, comma_only_tracker)
+        self.assertFalse(r_comma["ok"])
+        self.assertTrue(any("missing the 'full kernel cone is N constants" in e for e in r_comma["errors"]))
+
+        rc, out, err = _run_cli_on_copy(edit_tracker=lambda _: comma_only_tracker)
+        self.assertEqual(rc, 1, out + err)
+
+        # 2) Trailing comma on an otherwise matching number must not bypass TRACKER_CONE_RE.
+        trailing_comma_tracker = (
+            tracker[: cone_match.start("full")]
+            + cone_match.group("full")
+            + ","
+            + tracker[cone_match.end("full") :]
+        )
+        r_trailing = aes.audit_editions(editions, summary, spec, trailing_comma_tracker)
+        self.assertFalse(r_trailing["ok"])
+        self.assertTrue(any("missing the 'full kernel cone is N constants" in e for e in r_trailing["errors"]))
+
+        # 3) Comma-only numbers in SPEC.md origin breakdown must return None instead of crashing.
+        spec_match = aes.SPEC_ORIGIN_RE.search(spec)
+        self.assertIsNotNone(spec_match)
+        assert spec_match is not None
+        comma_only_spec = (
+            spec[: spec_match.start("full_cone")]
+            + ","
+            + spec[spec_match.end("full_cone") :]
+        )
+        self.assertIsNone(aes.parse_spec_origin_breakdown(comma_only_spec))
+        r_spec = aes.audit_editions(editions, summary, comma_only_spec, tracker)
+        self.assertFalse(r_spec["ok"])
+        self.assertTrue(
+            any("could not parse Section 1 kernel-constant origin breakdown" in e for e in r_spec["errors"]),
+            r_spec["errors"],
+        )
+
+    def test_negative_cross_repo_pairing_counts_fail_audit(self) -> None:
+        editions, summary, spec, tracker = _load_live_inputs()
+
+        # Case 1: negative common_path_modules balanced by inflated *_only_total sums.
+        ed_neg_common = copy.deepcopy(editions)
+        pair1 = ed_neg_common["cross_repo_pairing"]
+        delta = pair1["common_path_modules"] + 10
+        pair1["common_path_modules"] = -10
+        pair1["grh_only_total"] += delta
+        pair1["compact_only_total"] += delta
+        r1 = aes.audit_editions(ed_neg_common, summary, spec, tracker)
+        self.assertFalse(r1["ok"])
+        self.assertTrue(
+            any("common_path_modules" in e and "non-negative int" in e for e in r1["errors"]),
+            r1["errors"],
+        )
+
+        # Case 2: negative references_unplaced_high balanced by inflated references_unplaced_medium.
+        ed_neg_ref = copy.deepcopy(editions)
+        pair2 = ed_neg_ref["cross_repo_pairing"]
+        ref_delta = pair2["references_unplaced_high"] + 10
+        pair2["references_unplaced_high"] = -10
+        pair2["references_unplaced_medium"] += ref_delta
+        r2 = aes.audit_editions(ed_neg_ref, summary, spec, tracker)
+        self.assertFalse(r2["ok"])
+        self.assertTrue(
+            any("references_unplaced_high" in e and "non-negative int" in e for e in r2["errors"]),
+            r2["errors"],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

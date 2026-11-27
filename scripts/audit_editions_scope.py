@@ -79,7 +79,7 @@ REQUIRED_PAIRING_INT_KEYS = (
 KERNEL_DB_REQUIRED_COLUMNS = ("in_cone", "is_internal")
 
 TRACKER_CONE_RE = re.compile(
-    r"full kernel cone is\s+(?P<full>[\d,]+)\s+constants,\s+of which\s+(?P<libs>[\d,]+)\s+"
+    r"full kernel cone is\s+(?P<full>\d+(?:,\d+)*)\s+constants,\s+of which\s+(?P<libs>\d+(?:,\d+)*)\s+"
     r"come from those libraries"
 )
 
@@ -87,12 +87,12 @@ TOKEN_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_'.]*|\d+|[^\sA-Za-z0-9_]")
 SEMI_RE = re.compile(r";")
 
 SPEC_ORIGIN_RE = re.compile(
-    r"`(?P<full_cone>[0-9,]+)`\s+kernel constants\s+\(`cone-constants\.txt\.gz`\):\s+"
-    r"`(?P<project>[0-9,]+)`\s+project,\s+"
-    r"`(?P<mathlib>[0-9,]+)`\s+Mathlib,\s+"
-    r"`(?P<core>[0-9,]+)`\s+Lean core,\s+"
-    r"`(?P<batteries>[0-9,]+)`\s+Batteries,\s+"
-    r"`(?P<aesop>[0-9,]+)`\s+Aesop"
+    r"`(?P<full_cone>\d+(?:,\d+)*)`\s+kernel constants\s+\(`cone-constants\.txt\.gz`\):\s+"
+    r"`(?P<project>\d+(?:,\d+)*)`\s+project,\s+"
+    r"`(?P<mathlib>\d+(?:,\d+)*)`\s+Mathlib,\s+"
+    r"`(?P<core>\d+(?:,\d+)*)`\s+Lean core,\s+"
+    r"`(?P<batteries>\d+(?:,\d+)*)`\s+Batteries,\s+"
+    r"`(?P<aesop>\d+(?:,\d+)*)`\s+Aesop"
 )
 
 TREE_ROW_MAP = (
@@ -358,7 +358,7 @@ def load_alpoge_export(export_dir: Path) -> dict[str, Any]:
     }
 
 
-def load_kernel_db(db_path: Path) -> dict[str, int | None]:
+def load_kernel_db(db_path: Path) -> dict[str, Any]:
     """Read kernel-constant and proof-cone counts from a read-only SQLite index."""
     resolved = db_path.resolve()
     if not resolved.is_file():
@@ -434,7 +434,7 @@ def audit_editions(
     tracker_html: str | None = None,
     alpoge_export: dict[str, Any] | None = None,
     trees: dict[str, dict[str, int | float]] | None = None,
-    kernel_dbs: dict[str, dict[str, int | None]] | None = None,
+    kernel_dbs: dict[str, dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Run all scope, unit, arithmetic, cross-file, and artifact audits."""
     errors: list[str] = []
@@ -595,7 +595,12 @@ def audit_editions(
                 f"[{eid}] code lines ({code_l}) must satisfy 0 < code_lines <= raw_lines ({raw_l})",
             )
         decl_l = get_val("Declaration lines in the proof cone", eid)
-        if isinstance(raw_l, (int, float)) and isinstance(decl_l, (int, float)):
+        if (
+            isinstance(raw_l, (int, float))
+            and not isinstance(raw_l, bool)
+            and isinstance(decl_l, (int, float))
+            and not isinstance(decl_l, bool)
+        ):
             check(
                 0 < decl_l <= raw_l,
                 f"[{eid}] declaration lines in the proof cone ({decl_l}) must satisfy "
@@ -687,8 +692,8 @@ def audit_editions(
         for key in REQUIRED_PAIRING_INT_KEYS:
             val = pair.get(key)
             check(
-                isinstance(val, int) and not isinstance(val, bool),
-                f"cross_repo_pairing.{key} is required and must be an int, got {val!r}",
+                isinstance(val, int) and not isinstance(val, bool) and val >= 0,
+                f"cross_repo_pairing.{key} is required and must be a non-negative int, got {val!r}",
             )
         rule = pair.get("genuine_shorter_rule")
         check(
@@ -1174,7 +1179,7 @@ def main(argv: list[str] | None = None) -> int:
             eid, src_dir = _parse_edition_path_arg(item, "--tree")
             trees[eid] = scan_lean_tree(src_dir)
 
-        kernel_dbs: dict[str, dict[str, int | None]] = {}
+        kernel_dbs: dict[str, dict[str, Any]] = {}
         for item in args.kernel_db:
             eid, db_path = _parse_edition_path_arg(item, "--kernel-db")
             kernel_dbs[eid] = load_kernel_db(db_path)
