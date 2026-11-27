@@ -41,6 +41,7 @@ import re
 import sqlite3
 import sys
 from typing import Any
+import zlib
 
 EXPECTED_EDITION_IDS = (
     "alpoge_v021",
@@ -230,6 +231,32 @@ def scan_lean_tree(src_dir: Path) -> dict[str, int | float]:
     }
 
 
+def _require_csv_columns(
+    reader: csv.DictReader, required: tuple[str, ...], path: Path
+) -> None:
+    fields = reader.fieldnames or []
+    missing = [col for col in required if col not in fields]
+    if missing:
+        raise ValueError(f"{path.name} missing required column(s): {', '.join(missing)}")
+
+
+def _require_csv_str(row: dict[str, Any], col: str, path: Path, row_num: int) -> str:
+    val = row.get(col)
+    if val is None or not str(val).strip():
+        raise ValueError(f"{path.name} row {row_num}: missing value for column {col!r}")
+    return str(val)
+
+
+def _require_csv_int(row: dict[str, Any], col: str, path: Path, row_num: int) -> int:
+    raw = _require_csv_str(row, col, path, row_num)
+    try:
+        return int(raw)
+    except ValueError as exc:
+        raise ValueError(
+            f"{path.name} row {row_num}: invalid int for column {col!r}: {raw!r}"
+        ) from exc
+
+
 def load_alpoge_export(export_dir: Path) -> dict[str, Any]:
     """Aggregate v0.2.1 Alpoge kernel-export CSVs by directory, decl, and origin."""
     dirs_path = _resolve_export_file(export_dir, "directories")
@@ -243,41 +270,65 @@ def load_alpoge_export(export_dir: Path) -> dict[str, Any]:
     dir_decls_total = 0
     dir_decls_in_cone = 0
     dir_lines_in_cone = 0
-    with _open_maybe_gz(dirs_path) as f:
-        for row in csv.DictReader(f):
-            if row.get("level") == "1":
-                top_dirs.append(row["dir"])
-                dir_files += int(row["files"])
-                if "files_in_cone" in row and row["files_in_cone"]:
-                    dir_files_in_cone += int(row["files_in_cone"])
-                dir_raw_lines += int(row["lines"])
-                if "decls" in row and row["decls"]:
-                    dir_decls_total += int(row["decls"])
-                dir_decls_in_cone += int(row["decls_in_cone"])
-                dir_lines_in_cone += int(row["lines_in_cone"])
+    try:
+        with _open_maybe_gz(dirs_path) as f:
+            reader = csv.DictReader(f)
+            _require_csv_columns(
+                reader,
+                ("level", "dir", "files", "lines", "decls_in_cone", "lines_in_cone"),
+                dirs_path,
+            )
+            for row_num, row in enumerate(reader, start=2):
+                if row.get("level") == "1":
+                    top_dirs.append(_require_csv_str(row, "dir", dirs_path, row_num))
+                    dir_files += _require_csv_int(row, "files", dirs_path, row_num)
+                    if (row.get("files_in_cone") or "").strip():
+                        dir_files_in_cone += _require_csv_int(
+                            row, "files_in_cone", dirs_path, row_num
+                        )
+                    dir_raw_lines += _require_csv_int(row, "lines", dirs_path, row_num)
+                    if (row.get("decls") or "").strip():
+                        dir_decls_total += _require_csv_int(row, "decls", dirs_path, row_num)
+                    dir_decls_in_cone += _require_csv_int(
+                        row, "decls_in_cone", dirs_path, row_num
+                    )
+                    dir_lines_in_cone += _require_csv_int(
+                        row, "lines_in_cone", dirs_path, row_num
+                    )
+    except (EOFError, zlib.error, csv.Error) as exc:
+        raise ValueError(f"corrupt or truncated CSV/gzip input {dirs_path}: {exc}") from exc
 
     decls_total = 0
     decls_in_cone = 0
     decl_lines_in_cone = 0
     decl_origins: Counter[str] = Counter()
-    with _open_maybe_gz(decls_path) as f:
-        reader = csv.DictReader(f)
-        has_origin = "origin" in (reader.fieldnames or [])
-        for row in reader:
-            decls_total += 1
-            if has_origin:
-                decl_origins[row["origin"]] += 1
-            if row["in_cone"].lower() == "true":
-                decls_in_cone += 1
-                decl_lines_in_cone += int(row["lines"])
+    try:
+        with _open_maybe_gz(decls_path) as f:
+            reader = csv.DictReader(f)
+            _require_csv_columns(reader, ("in_cone", "lines"), decls_path)
+            has_origin = "origin" in (reader.fieldnames or [])
+            for row_num, row in enumerate(reader, start=2):
+                decls_total += 1
+                if has_origin:
+                    decl_origins[_require_csv_str(row, "origin", decls_path, row_num)] += 1
+                if _require_csv_str(row, "in_cone", decls_path, row_num).lower() == "true":
+                    decls_in_cone += 1
+                    decl_lines_in_cone += _require_csv_int(row, "lines", decls_path, row_num)
+    except (EOFError, zlib.error, csv.Error) as exc:
+        raise ValueError(f"corrupt or truncated CSV/gzip input {decls_path}: {exc}") from exc
 
     consts_total = 0
     cone_by_origin: Counter[str] = Counter()
-    with _open_maybe_gz(consts_path) as f:
-        for row in csv.DictReader(f):
-            consts_total += 1
-            if row["in_cone"].lower() == "true":
-                cone_by_origin[row["origin"]] += 1
+    try:
+        with _open_maybe_gz(consts_path) as f:
+            reader = csv.DictReader(f)
+            _require_csv_columns(reader, ("in_cone", "origin"), consts_path)
+            for row_num, row in enumerate(reader, start=2):
+                consts_total += 1
+                if _require_csv_str(row, "in_cone", consts_path, row_num).lower() == "true":
+                    cone_by_origin[_require_csv_str(row, "origin", consts_path, row_num)] += 1
+    except (EOFError, zlib.error, csv.Error) as exc:
+        raise ValueError(f"corrupt or truncated CSV/gzip input {consts_path}: {exc}") from exc
 
     full_cone = sum(cone_by_origin.values())
     project_cone = cone_by_origin.get("project", 0)
@@ -398,6 +449,15 @@ def audit_editions(
             errors.append(msg)
 
     # 1. Schema and structural integrity
+    if not isinstance(editions_data, dict):
+        errors.append("editions data must be a JSON object")
+        return {
+            "ok": False,
+            "checks_passed": checks_passed,
+            "errors": errors,
+            "warnings": warnings,
+            "reproduced": {},
+        }
     check(editions_data.get("schema") == 1, f"schema must be 1, got {editions_data.get('schema')!r}")
 
     editions = editions_data.get("editions")
@@ -439,6 +499,7 @@ def audit_editions(
             valid_row = (
                 isinstance(label, str)
                 and bool(label.strip())
+                and isinstance(fmt, str)
                 and fmt in VALID_FORMATS
                 and isinstance(values, list)
                 and len(values) == len(ed_ids)
@@ -651,12 +712,12 @@ def audit_editions(
             try:
                 ordered = pair_dt <= gen_dt
             except TypeError as exc:
-                ordered = False
                 check(False, f"generated_at/measured_at not comparable: {exc}")
-            check(
-                ordered,
-                f"generated_at ({gen_ts}) predates cross_repo_pairing.measured_at ({pair_ts})",
-            )
+            else:
+                check(
+                    ordered,
+                    f"generated_at ({gen_ts}) predates cross_repo_pairing.measured_at ({pair_ts})",
+                )
         grh_files = get_val("Files", "grh_readable")
         cmp_files = get_val("Files", "grh_compact")
         check(
@@ -729,58 +790,80 @@ def audit_editions(
 
     # 5. Cross-check against data/kernel_backbone_summary.json
     if summary_data is not None:
-        gt = summary_data.get("global_totals", {})
-        check(
-            gt.get("files_total") == get_val("Files", "alpoge_v021"),
-            f"summary global_totals.files_total ({gt.get('files_total')}) != "
-            f"editions Files[alpoge_v021] ({get_val('Files', 'alpoge_v021')})",
-        )
-        check(
-            gt.get("raw_source_lines_total") == get_val("Raw lines", "alpoge_v021"),
-            f"summary global_totals.raw_source_lines_total ({gt.get('raw_source_lines_total')}) != "
-            f"editions Raw lines[alpoge_v021] ({get_val('Raw lines', 'alpoge_v021')})",
-        )
-        check(
-            gt.get("decl_lines_in_cone")
-            == get_val("Declaration lines in the proof cone", "alpoge_v021"),
-            f"summary global_totals.decl_lines_in_cone ({gt.get('decl_lines_in_cone')}) != "
-            f"editions Declaration lines in the proof cone[alpoge_v021] "
-            f"({get_val('Declaration lines in the proof cone', 'alpoge_v021')})",
-        )
-        check(
-            gt.get("decls_in_cone")
-            == get_val("Declarations in the proof cone", "alpoge_v021"),
-            f"summary global_totals.decls_in_cone ({gt.get('decls_in_cone')}) != "
-            f"editions Declarations in the proof cone[alpoge_v021] "
-            f"({get_val('Declarations in the proof cone', 'alpoge_v021')})",
-        )
-        tld = summary_data.get("top_level_directories", [])
-        check(
-            isinstance(tld, list) and len(tld) > 0,
-            "summary top_level_directories must be a non-empty list",
-        )
-        if isinstance(tld, list) and tld:
-            non_src = [d.get("dir") for d in tld if not str(d.get("dir", "")).startswith("src/")]
+        check(isinstance(summary_data, dict), "summary data must be a JSON object")
+        if isinstance(summary_data, dict):
+            gt = summary_data.get("global_totals")
+            check(isinstance(gt, dict), "summary global_totals must be an object")
+            if isinstance(gt, dict):
+                check(
+                    gt.get("files_total") == get_val("Files", "alpoge_v021"),
+                    f"summary global_totals.files_total ({gt.get('files_total')}) != "
+                    f"editions Files[alpoge_v021] ({get_val('Files', 'alpoge_v021')})",
+                )
+                check(
+                    gt.get("raw_source_lines_total") == get_val("Raw lines", "alpoge_v021"),
+                    f"summary global_totals.raw_source_lines_total ({gt.get('raw_source_lines_total')}) != "
+                    f"editions Raw lines[alpoge_v021] ({get_val('Raw lines', 'alpoge_v021')})",
+                )
+                check(
+                    gt.get("decl_lines_in_cone")
+                    == get_val("Declaration lines in the proof cone", "alpoge_v021"),
+                    f"summary global_totals.decl_lines_in_cone ({gt.get('decl_lines_in_cone')}) != "
+                    f"editions Declaration lines in the proof cone[alpoge_v021] "
+                    f"({get_val('Declaration lines in the proof cone', 'alpoge_v021')})",
+                )
+                check(
+                    gt.get("decls_in_cone")
+                    == get_val("Declarations in the proof cone", "alpoge_v021"),
+                    f"summary global_totals.decls_in_cone ({gt.get('decls_in_cone')}) != "
+                    f"editions Declarations in the proof cone[alpoge_v021] "
+                    f"({get_val('Declarations in the proof cone', 'alpoge_v021')})",
+                )
+            tld = summary_data.get("top_level_directories", [])
             check(
-                not non_src,
-                f"summary top_level_directories contains non-src entries: {non_src}",
+                isinstance(tld, list) and len(tld) > 0,
+                "summary top_level_directories must be a non-empty list",
             )
-            check(
-                sum(int(d["files"]) for d in tld) == gt.get("files_total"),
-                "sum of top_level_directories.files != global_totals.files_total",
-            )
-            check(
-                sum(int(d["raw_lines"]) for d in tld) == gt.get("raw_source_lines_total"),
-                "sum of top_level_directories.raw_lines != global_totals.raw_source_lines_total",
-            )
-            check(
-                sum(int(d["decls_in_cone"]) for d in tld) == gt.get("decls_in_cone"),
-                "sum of top_level_directories.decls_in_cone != global_totals.decls_in_cone",
-            )
-            check(
-                sum(int(d["lines_in_cone"]) for d in tld) == gt.get("decl_lines_in_cone"),
-                "sum of top_level_directories.lines_in_cone != global_totals.decl_lines_in_cone",
-            )
+            if isinstance(tld, list) and tld:
+                valid_tld = True
+                for idx, entry in enumerate(tld):
+                    ok_tld = (
+                        isinstance(entry, dict)
+                        and isinstance(entry.get("dir"), str)
+                        and all(
+                            isinstance(entry.get(k), int) and not isinstance(entry.get(k), bool)
+                            for k in ("files", "raw_lines", "decls_in_cone", "lines_in_cone")
+                        )
+                    )
+                    if not ok_tld:
+                        valid_tld = False
+                        check(
+                            False,
+                            f"summary top_level_directories[{idx}] must be an object with string dir and int counts",
+                        )
+                if valid_tld:
+                    non_src = [d["dir"] for d in tld if not d["dir"].startswith("src/")]
+                    check(
+                        not non_src,
+                        f"summary top_level_directories contains non-src entries: {non_src}",
+                    )
+                    if isinstance(gt, dict):
+                        check(
+                            sum(d["files"] for d in tld) == gt.get("files_total"),
+                            "sum of top_level_directories.files != global_totals.files_total",
+                        )
+                        check(
+                            sum(d["raw_lines"] for d in tld) == gt.get("raw_source_lines_total"),
+                            "sum of top_level_directories.raw_lines != global_totals.raw_source_lines_total",
+                        )
+                        check(
+                            sum(d["decls_in_cone"] for d in tld) == gt.get("decls_in_cone"),
+                            "sum of top_level_directories.decls_in_cone != global_totals.decls_in_cone",
+                        )
+                        check(
+                            sum(d["lines_in_cone"] for d in tld) == gt.get("decl_lines_in_cone"),
+                            "sum of top_level_directories.lines_in_cone != global_totals.decl_lines_in_cone",
+                        )
 
     # 6. Cross-check against SPEC.md Section 1 origin breakdown
     spec_origins: dict[str, int] | None = None
@@ -1074,8 +1157,12 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         editions_data = json.loads(args.editions.read_text(encoding="utf-8"))
+        if not isinstance(editions_data, dict):
+            raise ValueError(f"--editions must contain a JSON object: {args.editions}")
         # Missing --summary/--spec/--tracker inputs are CLI input errors (exit 2), never skips.
         summary_data = json.loads(args.summary.read_text(encoding="utf-8"))
+        if not isinstance(summary_data, dict):
+            raise ValueError(f"--summary must contain a JSON object: {args.summary}")
         spec_text = args.spec.read_text(encoding="utf-8")
         tracker_html = args.tracker.read_text(encoding="utf-8")
 
@@ -1091,7 +1178,7 @@ def main(argv: list[str] | None = None) -> int:
         for item in args.kernel_db:
             eid, db_path = _parse_edition_path_arg(item, "--kernel-db")
             kernel_dbs[eid] = load_kernel_db(db_path)
-    except (OSError, ValueError, sqlite3.Error) as exc:
+    except (OSError, ValueError, sqlite3.Error, EOFError, zlib.error) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 2
 

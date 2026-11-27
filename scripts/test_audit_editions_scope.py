@@ -490,5 +490,98 @@ class TestAuditEditionsScopeMutations(unittest.TestCase):
             )
 
 
+class TestAuditEditionsScopeInputHardening(unittest.TestCase):
+    """CLI/loader hardening: non-object JSON, malformed CSVs, truncated .csv.gz, bad summary shapes."""
+
+    def test_non_object_json_exits_2_instead_of_crashing(self) -> None:
+        editions, summary, spec, tracker = _load_live_inputs()
+        for bad_flag, payload in (
+            ("--editions", "[]"),
+            ("--editions", "null"),
+            ("--summary", "[]"),
+            ("--summary", '"not-an-object"'),
+        ):
+            with self.subTest(bad_flag=bad_flag, payload=payload), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                paths = {
+                    "--editions": root / "editions.json",
+                    "--summary": root / "summary.json",
+                    "--spec": root / "SPEC.md",
+                    "--tracker": root / "tracker.html",
+                }
+                paths["--editions"].write_text(json.dumps(editions), encoding="utf-8")
+                paths["--summary"].write_text(json.dumps(summary), encoding="utf-8")
+                paths["--spec"].write_text(spec, encoding="utf-8")
+                paths["--tracker"].write_text(tracker, encoding="utf-8")
+                paths[bad_flag].write_text(payload, encoding="utf-8")
+                argv = [arg for k, v in paths.items() for arg in (k, str(v))]
+                out, err = io.StringIO(), io.StringIO()
+                with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+                    rc = aes.main(argv)
+                self.assertEqual(rc, 2, out.getvalue() + err.getvalue())
+                self.assertIn("must contain a JSON object", err.getvalue())
+
+    def test_direct_audit_editions_handles_non_dict_inputs_and_bad_summary_shapes(self) -> None:
+        r_ed = aes.audit_editions(["not", "a", "dict"])  # type: ignore[arg-type]
+        self.assertFalse(r_ed["ok"])
+        self.assertTrue(any("JSON object" in e for e in r_ed["errors"]))
+
+        editions, _, spec, tracker = _load_live_inputs()
+        r_sum_list = aes.audit_editions(editions, summary_data=[1, 2], spec_text=spec, tracker_html=tracker)  # type: ignore[arg-type]
+        self.assertFalse(r_sum_list["ok"])
+        self.assertTrue(any("summary data must be a JSON object" in e for e in r_sum_list["errors"]))
+
+        r_bad_tld = aes.audit_editions(
+            editions,
+            summary_data={
+                "global_totals": None,
+                "top_level_directories": [{"dir": "src/a", "files": "not-an-int"}],
+            },
+            spec_text=spec,
+            tracker_html=tracker,
+        )
+        self.assertFalse(r_bad_tld["ok"])
+        self.assertTrue(any("global_totals must be an object" in e for e in r_bad_tld["errors"]))
+        self.assertTrue(any("top_level_directories[0]" in e for e in r_bad_tld["errors"]))
+
+    def test_malformed_alpoge_csv_and_truncated_gzip_exit_2(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            # 1) Missing required column in directories.csv
+            bad_cols = Path(tmp) / "bad_cols"
+            bad_cols.mkdir()
+            (bad_cols / "directories.csv").write_text("level,dir\n1,src/a\n", encoding="utf-8")
+            (bad_cols / "decls.csv").write_text("in_cone,lines\ntrue,1\n", encoding="utf-8")
+            (bad_cols / "constants.csv").write_text("in_cone,origin\ntrue,project\n", encoding="utf-8")
+            rc, out, err = _run_cli_on_copy(extra_args=["--alpoge-export", str(bad_cols)])
+            self.assertEqual(rc, 2, out + err)
+            self.assertIn("missing required column", err)
+
+            # 2) Truncated row (missing cell -> None in DictReader) in constants.csv
+            trunc_row = Path(tmp) / "trunc_row"
+            trunc_row.mkdir()
+            (trunc_row / "directories.csv").write_text(
+                "level,dir,files,lines,decls_in_cone,lines_in_cone\n1,src/a,1,10,1,5\n",
+                encoding="utf-8",
+            )
+            (trunc_row / "decls.csv").write_text("in_cone,lines\ntrue,5\n", encoding="utf-8")
+            (trunc_row / "constants.csv").write_text("in_cone,origin\ntrue\n", encoding="utf-8")
+            rc, out, err = _run_cli_on_copy(extra_args=["--alpoge-export", str(trunc_row)])
+            self.assertEqual(rc, 2, out + err)
+            self.assertIn("missing value for column 'origin'", err)
+
+            # 3) Truncated .csv.gz (EOFError / zlib.error)
+            trunc_gz = Path(tmp) / "trunc_gz"
+            trunc_gz.mkdir()
+            raw_gz = gzip.compress(
+                b"level,dir,files,lines,decls_in_cone,lines_in_cone\n1,src/a,1,10,1,5\n"
+            )
+            (trunc_gz / "directories.csv.gz").write_bytes(raw_gz[:-6])
+            (trunc_gz / "decls.csv").write_text("in_cone,lines\ntrue,5\n", encoding="utf-8")
+            (trunc_gz / "constants.csv").write_text("in_cone,origin\ntrue,project\n", encoding="utf-8")
+            rc, out, err = _run_cli_on_copy(extra_args=["--alpoge-export", str(trunc_gz)])
+            self.assertEqual(rc, 2, out + err)
+            self.assertIn("corrupt or truncated CSV/gzip input", err)
+
+
 if __name__ == "__main__":
     unittest.main()
