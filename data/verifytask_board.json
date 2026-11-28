@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "16f7ccc93af41d86",
-  "updated_at": "2026-11-29T07:24:14.482681+08:00",
+  "revision": "954d247743482566",
+  "updated_at": "2026-11-29T07:38:12.138966+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-28T23:26:58Z",
+  "generated_at": "2026-11-28T23:40:17Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2599,
+    "submissions": 2600,
     "scored_submissions": 1829,
-    "evaluating": 1,
-    "core_evaluating": 1,
+    "evaluating": 2,
+    "core_evaluating": 2,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -28561,7 +28561,7 @@
       "char_saved_pct": 91.56,
       "reduction_factor": 12.65,
       "score": 67.7653,
-      "attempts": 80,
+      "attempts": 81,
       "scored_attempts": 75,
       "participants": 10,
       "runs": 75,
@@ -30469,7 +30469,7 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-28T22:59:23Z",
+      "ts": "2026-11-28T23:29:42Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
@@ -30478,13 +30478,33 @@
       "highlight": true
     },
     {
-      "id": "upstream-pr-9571",
-      "ts": "2026-11-28T22:24:23Z",
+      "id": "upstream-pr-10027",
+      "ts": "2026-11-28T23:09:28Z",
       "source": "lean_community",
-      "tag": "Upstream PR #9571",
-      "title": "refactor: specialize the Dirichlet zero theorem to the Riemann zeta function",
+      "tag": "Upstream PR #10027",
+      "title": "refactor(Lib/PadicComparison/HodgeTate): share the square-zero kernel argument",
       "summary": "Merged into leanprover-community/riemann-hypothesis by alkor2000.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/9571",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10027",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-10020",
+      "ts": "2026-11-28T23:09:28Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #10020",
+      "title": "refactor: share Witt's theorem for nonzero vectors",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by alkor2000.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10020",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-9923",
+      "ts": "2026-11-28T23:09:28Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #9923",
+      "title": "refactor: drop unused `HolomorphicFamilies` imports from 29 files",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by mathiasbynens.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/9923",
       "highlight": true
     },
     {
@@ -30496,16 +30516,6 @@
       "summary": "Osgood001/riemann-hypothesis merged lightweight static Lean & TOKEN_RE PR checks (#1), synced Core 1–5 frontier Draft PRs (#2–#6), and opened the Discord hub.",
       "url": "https://github.com/Osgood001/riemann-hypothesis/pull/1",
       "highlight": true
-    },
-    {
-      "id": "seed-donor-sharding",
-      "ts": "2026-11-22T15:24:16Z",
-      "source": "lean_community",
-      "tag": "Build Infrastructure",
-      "title": "Distributed donor proof-sharding infrastructure lands upstream (PRs #101–#108)",
-      "summary": "kim-em merged isolated lease workspaces and bounded shard workers so community volunteers can build and publish reusable full-repo .olean caches safely.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/101",
-      "highlight": false
     },
     {
       "id": "seed-upstream-pr66",
@@ -30526,16 +30536,6 @@
       "summary": "Osgood001 submitted a 28-file simplification PR directly to leanprover-community/riemann-hypothesis (−824 lines, zero warnings, 23,008 build jobs passing).",
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/95",
       "highlight": true
-    },
-    {
-      "id": "seed-upstream-pr45",
-      "ts": "2026-11-21T20:54:20Z",
-      "source": "lean_community",
-      "tag": "Repo Pruning",
-      "title": "Upstream prunes 11,163 unreachable dead modules (PR #45)",
-      "summary": "rohanarun removed unused top-level imports and 11,163 unreachable modules from leanprover-community/riemann-hypothesis in the first large-scale structural cleanup.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/45",
-      "highlight": false
     },
     {
       "id": "seed-core15-launch",
@@ -30562,7 +30562,7 @@
       "ts": "2026-11-20T00:00:00Z",
       "source": "lean_community",
       "tag": "Origin Archive",
-      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1563★ on GitHub)",
+      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1565★ on GitHub)",
       "summary": "Levent Alpöge publishes remark.pdf and a 17.37M-line Lean v4.33.1 formalization claiming RH and GRH; leanprover-community establishes the open Comparator verification mirror.",
       "url": "https://github.com/leanprover-community/riemann-hypothesis",
       "highlight": true
