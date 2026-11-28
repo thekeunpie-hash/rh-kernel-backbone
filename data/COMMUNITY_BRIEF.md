@@ -1,8 +1,8 @@
-# Community Context Brief (Auto-generated 2026-11-28T15:43:24Z)
+# Community Context Brief (Auto-generated 2026-11-28T16:47:34Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:6, merged:3], merged PRs=2 (#9920, #9551), main commits=14
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:86, merged:2], merged PRs=21 (#9921, #9842, #9130, #9112, #9108, #9093, #9079, #9070), main commits=12
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:84, merged:2], merged PRs=21 (#9921, #9842, #9130, #9112, #9108, #9093, #9079, #9070), main commits=12
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[labeled:38, unlabeled:2], merged PRs=0 (none), main commits=0
 - **koefoeden** (`NONE`): privileged=[none], merged PRs=0 (none), main commits=5
 - **riccardobrasca** (`MEMBER`): privileged=[none], merged PRs=0 (none), main commits=3
@@ -26,10 +26,10 @@
 - **Jack McCarthy**: 28 msgs, 24 reactions
 - **Devin Watson**: 11 msgs, 21 reactions
 - **Michael Righi**: 13 msgs, 19 reactions
+- **Snir Broshi**: 17 msgs, 12 reactions
 - **Luke B**: 4 msgs, 12 reactions
 - **Vasily Ilin**: 3 msgs, 12 reactions
 - **Arthur Paulino**: 1 msgs, 12 reactions
-- **Snir Broshi**: 17 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
 - **Toby Gee**: 1 msgs, 10 reactions

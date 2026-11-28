@@ -1,6 +1,286 @@
 {
-  "generated_at": "2026-11-28T15:43:24Z",
+  "generated_at": "2026-11-28T16:47:34Z",
   "github": {
+    "mathiasbynens": {
+      "association": "NONE",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 9941,
+          "title": "perf(New/OneLift/ComparisonOperator): speed up `ExchangeData` proof elaboration",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9939,
+          "title": "perf(New/UpperBound/Objects): speed up `Rows` proof elaboration",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9925,
+          "title": "refactor(Lib/LocalGL/Iwahori): extract unit-diagonal mean and cycle normalizer lemmas in `QuadraticRelation`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9924,
+          "title": "refactor(Lib/ClassField/GreenbergWiles): split `hasFewCocycles_of_central` in `CocycleCounts`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9923,
+          "title": "refactor: drop unused `HolomorphicFamilies` imports from 29 files",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9922,
+          "title": "refactor(New/Derivatives/Vacuum): merge `Scale` into `Divisibility`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9918,
+          "title": "refactor: remove three `seal` guards that do not speed up elaboration",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 9917,
+          "title": "refactor(Lib/General): merge `IndexOfProduct` into `TensorChains`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9916,
+          "title": "refactor: drop unused AppellHumbertData imports from 21 non-Shimura files",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9915,
+          "title": "refactor(Lib/LocalGL/Iwahori): extract `mem_partialCosets_invTransposeGL_iff` in `HeckeDegrees`",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "Grativy6": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 9940,
+          "title": "refactor(Selmer): share the strict torsion length criterion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9938,
+          "title": "refactor(Selmer): descend cocycles directly to the finite coset system",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9929,
+          "title": "refactor(Selmer): reuse pointwise cocycle conjugation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9913,
+          "title": "feat(New/Congruences): identify the integrally liftable crystalline cocycles",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9901,
+          "title": "refactor(New/Reduction): use the primitive conductor for the final lift",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 9873,
+          "title": "feat(New/Reduction): choose zero-free twists in any reduced progression",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9852,
+          "title": "feat(Lib/Analytic): sharpen the quadratic-twist bad-prime count",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9847,
+          "title": "refactor(Heights): deduce algebraicity from the archimedean bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9845,
+          "title": "refactor(Lib/ClassField/Places): read the Frobenius exponent on the residue field",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9844,
+          "title": "refactor(General): use the discrete valuation to choose power witnesses",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9769,
+          "title": "refactor(Weil): evaluate finite Heisenberg translates at their explicit points",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9736,
+          "title": "refactor(New/Reduction): use the first Riesz sum for the quadratic prime remainder",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9725,
+          "title": "refactor(New/Reduction): transfer the prime remainder bound through the ceiling",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9704,
+          "title": "refactor(New/Reduction): compare zero orders for a fixed twist prime",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9699,
+          "title": "refactor(GaloisRep): use the Carmichael bound for split places",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9670,
+          "title": "refactor(New/UpperBound): account for a box once across a conjugate pair",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9653,
+          "title": "refactor(New/Derivatives): read partner degrees at their endpoints",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9628,
+          "title": "refactor(New/Reduction/Data): compare two signed place-class returns",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9592,
+          "title": "feat(Reduction): retain the rank-specific sparse density bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9545,
+          "title": "feat(ClassField): read a local base-change norm from the two weight sums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9526,
+          "title": "refactor(UpperBound): reindex marked sums by Frobenius",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9500,
+          "title": "feat(UpperBound): index inert place orbits at either parity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9484,
+          "title": "refactor(UpperBound): reuse the weight cutoff in the jet bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9454,
+          "title": "feat(UpperBound): keep the collision sum for partial marks",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9439,
+          "title": "feat(UpperBound): sharpen the logarithmic index bound in Theorem A(b)",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9407,
+          "title": "feat(Lib/General): lift rectangular left inverses through reduction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9392,
+          "title": "refactor(Lib): preserve primitivity when selecting columns",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9361,
+          "title": "feat(Lib/General): characterize the order of truncated valuations",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9325,
+          "title": "docs(New/UpperBound): explain parity in interlaced block counts",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9324,
+          "title": "refactor(New/Spanning): share the one-step criterion for common flag vectors",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9322,
+          "title": "refactor(Lib/ClassField): share the carry difference in the cyclic symbol proofs",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9276,
+          "title": "doc: explain how cache source paths become module names",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 9263,
+          "title": "refactor(Lib/Cyclotomic): derive the residue-class sum from Tau Ceti’s block decomposition",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "josephch405": {
       "association": "CONTRIBUTOR",
       "tier": "contributor",
@@ -359,8 +639,8 @@
       "prs_opened": [
         {
           "number": 9935,
-          "title": "refactor(Lib/Shimura/IntegralModel/PELDataExistence): extract quadratic conjugation helper",
-          "state": "open",
+          "title": "refactor(Lib/Shimura/IntegralModel/PELDataExistence): extract quadratic conjugation helpers",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -1051,273 +1331,11 @@
           "title": "refactor: use Mathlib for addition of finite adele matrices",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 8934,
-          "title": "refactor: use TauCeti for product measure currying",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 20,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "Grativy6": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 9929,
-          "title": "refactor(Selmer): reuse pointwise cocycle conjugation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9913,
-          "title": "feat(New/Congruences): identify the integrally liftable crystalline cocycles",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9901,
-          "title": "refactor(New/Reduction): use the primitive conductor for the final lift",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 9873,
-          "title": "feat(New/Reduction): choose zero-free twists in any reduced progression",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9852,
-          "title": "feat(Lib/Analytic): sharpen the quadratic-twist bad-prime count",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9847,
-          "title": "refactor(Heights): deduce algebraicity from the archimedean bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9845,
-          "title": "refactor(Lib/ClassField/Places): read the Frobenius exponent on the residue field",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9844,
-          "title": "refactor(General): use the discrete valuation to choose power witnesses",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9769,
-          "title": "refactor(Weil): evaluate finite Heisenberg translates at their explicit points",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9736,
-          "title": "refactor(New/Reduction): use the first Riesz sum for the quadratic prime remainder",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9725,
-          "title": "refactor(New/Reduction): transfer the prime remainder bound through the ceiling",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9704,
-          "title": "refactor(New/Reduction): compare zero orders for a fixed twist prime",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9699,
-          "title": "refactor(GaloisRep): use the Carmichael bound for split places",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9670,
-          "title": "refactor(New/UpperBound): account for a box once across a conjugate pair",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9653,
-          "title": "refactor(New/Derivatives): read partner degrees at their endpoints",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9628,
-          "title": "refactor(New/Reduction/Data): compare two signed place-class returns",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9592,
-          "title": "feat(Reduction): retain the rank-specific sparse density bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9545,
-          "title": "feat(ClassField): read a local base-change norm from the two weight sums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9526,
-          "title": "refactor(UpperBound): reindex marked sums by Frobenius",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9500,
-          "title": "feat(UpperBound): index inert place orbits at either parity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9484,
-          "title": "refactor(UpperBound): reuse the weight cutoff in the jet bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9454,
-          "title": "feat(UpperBound): keep the collision sum for partial marks",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9439,
-          "title": "feat(UpperBound): sharpen the logarithmic index bound in Theorem A(b)",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9407,
-          "title": "feat(Lib/General): lift rectangular left inverses through reduction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9392,
-          "title": "refactor(Lib): preserve primitivity when selecting columns",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9361,
-          "title": "feat(Lib/General): characterize the order of truncated valuations",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9325,
-          "title": "docs(New/UpperBound): explain parity in interlaced block counts",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9324,
-          "title": "refactor(New/Spanning): share the one-step criterion for common flag vectors",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9322,
-          "title": "refactor(Lib/ClassField): share the carry difference in the cyclic symbol proofs",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9276,
-          "title": "doc: explain how cache source paths become module names",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9263,
-          "title": "refactor(Lib/Cyclotomic): derive the residue-class sum from Tau Ceti’s block decomposition",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "mathiasbynens": {
-      "association": "NONE",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 9925,
-          "title": "refactor(Lib/LocalGL/Iwahori): extract unit-diagonal mean and cycle normalizer lemmas in `QuadraticRelation`",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9924,
-          "title": "refactor(Lib/ClassField/GreenbergWiles): split `hasFewCocycles_of_central` in `CocycleCounts`",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9923,
-          "title": "refactor: drop unused `HolomorphicFamilies` imports from 29 files",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9922,
-          "title": "refactor(New/Derivatives/Vacuum): merge `Scale` into `Divisibility`",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9918,
-          "title": "refactor: remove three `seal` guards that do not speed up elaboration",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 9917,
-          "title": "refactor(Lib/General): merge `IndexOfProduct` into `TensorChains`",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9916,
-          "title": "refactor: drop unused AppellHumbertData imports from 21 non-Shimura files",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 9915,
-          "title": "refactor(Lib/LocalGL/Iwahori): extract  `mem_partialCosets_invTransposeGL_iff` in `HeckeDegrees`",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -1686,7 +1704,7 @@
       "main_commits": 12,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 86,
+        "labeled": 84,
         "merged": 2
       }
     },
@@ -2529,12 +2547,6 @@
           "title": "refactor(New/UpperBound): use Mathlib’s ring homomorphism lemmas in Depth",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 8937,
-          "title": "refactor(New): share the Gaussian integral formula for polynomial jets",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [],
@@ -2890,7 +2902,7 @@
         },
         {
           "number": 9718,
-          "title": "doc(Lib/ClassField/GreenbergWiles): add docstrings to cocycles_mono and val_one_nsmul",
+          "title": "doc(Lib/ClassField/GreenbergWiles): add a docstring to cocycles_mono",
           "state": "open",
           "batch_queue": false
         },
@@ -4104,12 +4116,6 @@
           "number": 8946,
           "title": "refactor: share the norm equality for unitary frame conjugation",
           "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 8936,
-          "title": "refactor: use the adjugate product for frame row blocks",
-          "state": "closed",
           "batch_queue": false
         }
       ],
@@ -6691,12 +6697,6 @@
           "title": "refactor(Lib/ClassField/GaloisCohomology): drop DecompositionCyclotomic import from TateIndexFormula",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 8935,
-          "title": "refactor(Lib/ClassField,Lib/General): decouple Ideles from HaarModulus and StrongApproximation",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [],
@@ -6979,7 +6979,7 @@
     },
     "Snir Broshi": {
       "messages": 17,
-      "reactions_received": 11,
+      "reactions_received": 12,
       "topics": {
         "New proof in 300k lines": 15,
         "Ultra-Compact GRH <55K Lines": 1,
