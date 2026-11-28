@@ -322,8 +322,10 @@
     const calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let first = true, lastW = 0, geo = null, hair = null;
 
-    function draw() {
-      const W = Math.round(root.parentNode.clientWidth);
+    const panel = root.parentElement;
+    if (!panel) return;
+    function draw(width) {
+      const W = Math.round(width);
       if (!W || W === lastW) return;
       lastW = W;
       const narrow = W < 560;
@@ -338,7 +340,7 @@
       const y = (z) => mid - (z / zmax) * amp;
       geo = { W, pad };
 
-      root.removeAttribute("viewBox");
+      root.setAttribute("viewBox", "0 0 " + W + " " + H);
       root.setAttribute("width", W);
       root.setAttribute("height", H);
       root.replaceChildren();
@@ -410,7 +412,9 @@
       frame = 0;
       if (!geo || !out || !hair || pendingX === null) return;
       const box = root.getBoundingClientRect();
-      const t = Math.min(T_MAX, Math.max(0, (pendingX - box.left - geo.pad) / (geo.W - 2 * geo.pad) * T_MAX));
+      if (!box.width || geo.W <= 2 * geo.pad) return;
+      const localX = (pendingX - box.left) * geo.W / box.width;
+      const t = Math.min(T_MAX, Math.max(0, (localX - geo.pad) / (geo.W - 2 * geo.pad) * T_MAX));
       const px = geo.pad + (geo.W - 2 * geo.pad) * t / T_MAX;
       hair.setAttribute("x1", px);
       hair.setAttribute("x2", px);
@@ -432,10 +436,26 @@
       if (out) out.textContent = idle;
     });
 
-    draw();
     if (note) note.hidden = false;
-    if (typeof ResizeObserver === "function") new ResizeObserver(draw).observe(root.parentNode);
-    else window.addEventListener("resize", draw);
+    let resizeFrame = 0;
+    let observedWidth;
+    function scheduleDraw(width) {
+      observedWidth = width;
+      if (resizeFrame) return;
+      resizeFrame = requestAnimationFrame(() => {
+        resizeFrame = 0;
+        draw(observedWidth ?? panel.clientWidth);
+      });
+    }
+    if (typeof ResizeObserver === "function") {
+      new ResizeObserver(([entry]) => {
+        if (!entry) return;
+        scheduleDraw(entry.contentRect.width);
+      }).observe(panel);
+    } else {
+      draw(panel.clientWidth);
+      window.addEventListener("resize", () => scheduleDraw());
+    }
   }
 
   window.RHSite = {

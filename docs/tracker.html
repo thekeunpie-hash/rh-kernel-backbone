@@ -5449,8 +5449,14 @@
         svg.append(cursor);
         const hit = el("rect", { x: L, y: T, width: W - L - R, height: H - T - B, fill: "transparent" });
         svg.append(hit);
-        const show = (p) => {
-          cursor.setAttribute("x1", x(p.t)); cursor.setAttribute("x2", x(p.t)); cursor.style.opacity = ".35";
+        let shown = null;
+        const show = (p, visible = true) => {
+          if (!p) return;
+          const opacity = visible ? "0.35" : "0";
+          if (cursor.style.opacity !== opacity) cursor.style.opacity = opacity;
+          if (p === shown) return;
+          shown = p;
+          cursor.setAttribute("x1", x(p.t)); cursor.setAttribute("x2", x(p.t));
           const parts = [`<b>${fmt(p.lean_files)} files</b>`];
           if (Number.isFinite(p.total_lines)) parts.push(mil(p.total_lines) + " lines");
           if (Number.isFinite(p.declarations)) parts.push(fmt(p.declarations) + " declarations");
@@ -5461,7 +5467,9 @@
         };
         const nearest = (clientX) => {
           const box = svg.getBoundingClientRect();
-          const sx = ((clientX - box.left) / box.width) * W;
+          const scale = Math.min(box.width / W, box.height / H);
+          if (!(scale > 0)) return null;
+          const sx = (clientX - box.left - (box.width - scale * W) / 2) / scale;
           return pts.reduce((best, p) => (Math.abs(x(p.t) - sx) < Math.abs(x(best.t) - sx) ? p : best), pts[0]);
         };
         // At most one readout per frame, the box read first in that frame (before show() writes), so a fast
@@ -5474,9 +5482,9 @@
         hit.addEventListener("mouseleave", () => {
           if (frame) cancelAnimationFrame(frame);
           frame = 0; pendingX = null;
-          cursor.style.opacity = "0"; show(last);
+          show(last, false);
         });
-        show(last);
+        show(last, false);
 
         const box = document.getElementById("recordMultiples");
         const series = [
