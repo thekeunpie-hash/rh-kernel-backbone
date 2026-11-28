@@ -1,8 +1,8 @@
-# Community Context Brief (Auto-generated 2026-11-28T16:47:34Z)
+# Community Context Brief (Auto-generated 2026-11-28T17:52:00Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:6, merged:3], merged PRs=2 (#9920, #9551), main commits=14
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:84, merged:2], merged PRs=21 (#9921, #9842, #9130, #9112, #9108, #9093, #9079, #9070), main commits=12
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:86, merged:2], merged PRs=20 (#9921, #9842, #9130, #9112, #9108, #9093, #9079, #9070), main commits=12
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[labeled:38, unlabeled:2], merged PRs=0 (none), main commits=0
 - **koefoeden** (`NONE`): privileged=[none], merged PRs=0 (none), main commits=5
 - **riccardobrasca** (`MEMBER`): privileged=[none], merged PRs=0 (none), main commits=3
@@ -13,7 +13,7 @@
 - **haytmnjwgyge** (`CONTRIBUTOR`): merged=1 [#9281], batch_queue=0 [], opened=20
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **Kim Morrison**: 91 msgs, 183 reactions
+- **Kim Morrison**: 91 msgs, 184 reactions
 - **Luke Sernau**: 9 msgs, 153 reactions
 - **David Loeffler**: 52 msgs, 93 reactions
 - **Riccardo Brasca**: 39 msgs, 70 reactions
