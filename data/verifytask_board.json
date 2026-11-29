@@ -2,15 +2,15 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "954d247743482566",
-  "updated_at": "2026-11-29T07:58:04.145411+08:00",
+  "revision": "63dc6abe55091d4a",
+  "updated_at": "2026-11-29T08:09:03.994473+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T00:00:25Z",
+  "generated_at": "2026-11-29T00:10:34Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2600,
-    "scored_submissions": 1829,
+    "submissions": 2601,
+    "scored_submissions": 1830,
     "evaluating": 2,
     "core_evaluating": 2,
     "challenges_total": 49,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1828,
+    "total_runs": 1829,
     "kept_count": 692,
     "current_best_score": 2873.73,
     "current_best_pct": 33.59,
@@ -27461,6 +27461,21 @@
         "model": "The Council",
         "harness": "pi",
         "method": "Core 28 · Fast: grind automation (−92%)"
+      },
+      {
+        "i": 1829,
+        "id": 123174,
+        "ts": "2026-11-28T23:32:22+00:00",
+        "key": "core28",
+        "score": 67.61,
+        "compression_pct": 91.83,
+        "best": 2873.73,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Daniel Ferrara",
+        "model": "Claude Opus, Codex, RH edit transformers",
+        "harness": "Claude Code, Codex, Lean 4.33.1",
+        "method": null
       }
     ]
   },
@@ -28562,9 +28577,9 @@
       "reduction_factor": 12.65,
       "score": 67.7653,
       "attempts": 81,
-      "scored_attempts": 75,
+      "scored_attempts": 76,
       "participants": 10,
-      "runs": 75,
+      "runs": 76,
       "kept_runs": 49,
       "leader": {
         "author": "Andrew Pullin",
@@ -28737,7 +28752,7 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 106,
+      "attempts": 107,
       "scored_attempts": 83,
       "participants": 16,
       "runs": 83,
@@ -29501,9 +29516,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2102,
+    "labeled_scored_runs": 2103,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2151,
+    "total_scored_runs": 2152,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30003,15 +30018,15 @@
     },
     {
       "id": "core28_simplify_12",
-      "attempt_id": 123090,
+      "attempt_id": 123174,
       "challenge_key": "core28",
       "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 12 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Daniel Ferrara",
       "model": "Claude Opus, Codex, RH edit transformers",
       "harness": "Claude Code, Codex, Lean 4.33.1",
-      "metric": "408→12 files · −91.2% tokens",
-      "primary_pct": 91.2
+      "metric": "408→12 files · −91.8% tokens",
+      "primary_pct": 91.8
     },
     {
       "id": "core29_simplify_1",
@@ -30469,12 +30484,22 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-28T23:29:42Z",
+      "ts": "2026-11-28T23:59:34Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-8611",
+      "ts": "2026-11-28T23:36:50Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #8611",
+      "title": "refactor(AutomorphicForms): construct the level kernel from a compactly supported bump",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by EricHe98.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/8611",
       "highlight": true
     },
     {
@@ -30495,16 +30520,6 @@
       "title": "refactor: share Witt's theorem for nonzero vectors",
       "summary": "Merged into leanprover-community/riemann-hypothesis by alkor2000.",
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10020",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-9923",
-      "ts": "2026-11-28T23:09:28Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #9923",
-      "title": "refactor: drop unused `HolomorphicFamilies` imports from 29 files",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by mathiasbynens.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/9923",
       "highlight": true
     },
     {
