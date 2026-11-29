@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "ca8263d716299b75",
-  "updated_at": "2026-11-29T19:24:52.440157+08:00",
+  "revision": "9e41fa151de073e9",
+  "updated_at": "2026-11-29T19:35:02.296497+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T11:28:30Z",
+  "generated_at": "2026-11-29T11:38:34Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
     "submissions": 2621,
-    "scored_submissions": 1847,
-    "evaluating": 3,
-    "core_evaluating": 3,
+    "scored_submissions": 1848,
+    "evaluating": 2,
+    "core_evaluating": 2,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1846,
+    "total_runs": 1847,
     "kept_count": 700,
     "current_best_score": 2875.08,
     "current_best_pct": 33.59,
@@ -27731,6 +27731,21 @@
         "model": "The Council",
         "harness": "pi",
         "method": "Core 28 · Fast: grind automation (−94%)"
+      },
+      {
+        "i": 1847,
+        "id": 125762,
+        "ts": "2026-11-29T11:00:43+00:00",
+        "key": "core32",
+        "score": 55.36,
+        "compression_pct": 42.46,
+        "best": 2875.08,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Emanuel Barbosa de Moura",
+        "model": "Gemini",
+        "harness": "ci-lean4",
+        "method": null
       }
     ]
   },
@@ -29008,9 +29023,9 @@
       "reduction_factor": 1.97,
       "score": 56.4196,
       "attempts": 113,
-      "scored_attempts": 87,
+      "scored_attempts": 88,
       "participants": 16,
-      "runs": 87,
+      "runs": 88,
       "kept_runs": 15,
       "leader": {
         "author": "Andrew Pullin",
@@ -29771,9 +29786,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2122,
+    "labeled_scored_runs": 2123,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2171,
+    "total_scored_runs": 2172,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30739,7 +30754,7 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-29T10:59:01Z",
+      "ts": "2026-11-29T11:29:17Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
@@ -30832,7 +30847,7 @@
       "ts": "2026-11-20T00:00:00Z",
       "source": "lean_community",
       "tag": "Origin Archive",
-      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1586★ on GitHub)",
+      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1590★ on GitHub)",
       "summary": "Levent Alpöge publishes remark.pdf and a 17.37M-line Lean v4.33.1 formalization claiming RH and GRH; leanprover-community establishes the open Comparator verification mirror.",
       "url": "https://github.com/leanprover-community/riemann-hypothesis",
       "highlight": true
