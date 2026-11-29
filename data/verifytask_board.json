@@ -2,15 +2,15 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "7a4aa5b05839c31d",
-  "updated_at": "2026-11-29T18:52:24.543261+08:00",
+  "revision": "d00c509237cd6952",
+  "updated_at": "2026-11-29T19:02:31.147321+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T10:55:12Z",
+  "generated_at": "2026-11-29T11:04:37Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2619,
-    "scored_submissions": 1845,
+    "submissions": 2620,
+    "scored_submissions": 1846,
     "evaluating": 3,
     "core_evaluating": 3,
     "challenges_total": 49,
@@ -25,10 +25,10 @@
   },
   "progress": {
     "baseline_tokens": 611228972,
-    "best_tokens": 405917426,
+    "best_tokens": 405914820,
     "saved_tokens_pct": 33.59,
     "baseline_chars": 2086571119,
-    "best_chars": 1406546264,
+    "best_chars": 1406542315,
     "saved_chars_pct": 32.59,
     "solved": 42,
     "challenges": 48,
@@ -37,9 +37,9 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1844,
-    "kept_count": 699,
-    "current_best_score": 2874.88,
+    "total_runs": 1845,
+    "kept_count": 700,
+    "current_best_score": 2875.08,
     "current_best_pct": 33.59,
     "points": [
       {
@@ -27701,6 +27701,21 @@
         "model": "The Council",
         "harness": "pi",
         "method": "Core 28 · Fast: Inline 35 helpers + grind automation"
+      },
+      {
+        "i": 1845,
+        "id": 125699,
+        "ts": "2026-11-29T10:31:19+00:00",
+        "key": "core28",
+        "score": 69.12,
+        "compression_pct": 94.22,
+        "best": 2875.08,
+        "best_pct": 33.59,
+        "kept": true,
+        "author": "Andrew Pullin",
+        "model": "The Council",
+        "harness": "pi",
+        "method": "Core 28 · Fast: grind automation (−94%)"
       }
     ]
   },
@@ -28794,21 +28809,21 @@
       "metric": "tokens",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-fast-sub-pillar-28-fundamen-7b3737ce",
       "baseline_tokens": 920317,
-      "best_tokens": 55820,
+      "best_tokens": 53214,
       "baseline_chars": 2996580,
-      "best_chars": 195539,
-      "token_saved_pct": 93.93,
-      "char_saved_pct": 93.47,
-      "reduction_factor": 16.49,
-      "score": 68.9166,
+      "best_chars": 191590,
+      "token_saved_pct": 94.22,
+      "char_saved_pct": 93.61,
+      "reduction_factor": 17.29,
+      "score": 69.1159,
       "attempts": 94,
-      "scored_attempts": 87,
+      "scored_attempts": 88,
       "participants": 10,
-      "runs": 87,
-      "kept_runs": 56,
+      "runs": 88,
+      "kept_runs": 57,
       "leader": {
         "author": "Andrew Pullin",
-        "score": 68.92,
+        "score": 69.12,
         "model": "The Council",
         "harness": "pi",
         "axiom_status": "verified_clean",
@@ -28818,15 +28833,15 @@
       "last_update": null,
       "technique": {
         "id": "core28_simplify_1",
-        "attempt_id": 125590,
+        "attempt_id": 125699,
         "challenge_key": "core28",
         "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 1 Files)",
         "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
         "author": "Andrew Pullin",
         "model": "The Council",
         "harness": "pi",
-        "metric": "408→1 files · −93.9% tokens",
-        "primary_pct": 93.9
+        "metric": "408→1 files · −94.2% tokens",
+        "primary_pct": 94.2
       }
     },
     {
@@ -28977,7 +28992,7 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 112,
+      "attempts": 113,
       "scored_attempts": 87,
       "participants": 16,
       "runs": 87,
@@ -29741,9 +29756,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2120,
+    "labeled_scored_runs": 2121,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2169,
+    "total_scored_runs": 2170,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -29752,11 +29767,11 @@
         "model": "The Council",
         "harness": "pi",
         "provider": "other",
-        "index_score": 59.88,
+        "index_score": 59.89,
         "tasks_solved": 42,
         "tasks_total": 48,
-        "mean_score": 65.32,
-        "mean_compression_pct": 77.8,
+        "mean_score": 65.33,
+        "mean_compression_pct": 77.9,
         "pass_rate_pct": 85.2,
         "distinct_authors": 1
       },
@@ -30231,15 +30246,15 @@
     },
     {
       "id": "core28_simplify_1",
-      "attempt_id": 125590,
+      "attempt_id": 125699,
       "challenge_key": "core28",
       "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 1 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Andrew Pullin",
       "model": "The Council",
       "harness": "pi",
-      "metric": "408→1 files · −93.9% tokens",
-      "primary_pct": 93.9
+      "metric": "408→1 files · −94.2% tokens",
+      "primary_pct": 94.2
     },
     {
       "id": "core28_simplify_6",
@@ -30709,7 +30724,7 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-29T10:29:37Z",
+      "ts": "2026-11-29T10:59:01Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
@@ -30802,7 +30817,7 @@
       "ts": "2026-11-20T00:00:00Z",
       "source": "lean_community",
       "tag": "Origin Archive",
-      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1585★ on GitHub)",
+      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1586★ on GitHub)",
       "summary": "Levent Alpöge publishes remark.pdf and a 17.37M-line Lean v4.33.1 formalization claiming RH and GRH; leanprover-community establishes the open Comparator verification mirror.",
       "url": "https://github.com/leanprover-community/riemann-hypothesis",
       "highlight": true
