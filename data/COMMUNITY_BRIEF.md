@@ -1,27 +1,27 @@
-# Community Context Brief (Auto-generated 2026-11-29T10:55:01Z)
+# Community Context Brief (Auto-generated 2026-11-29T11:59:26Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:13, labeled:7], merged PRs=37 (#10980, #10964, #10939, #10922, #10915, #10908, #10903, #10888), main commits=20
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:151, unlabeled:2], merged PRs=0 (none), main commits=0
-- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=78 (#10937, #10932, #10930, #10929, #10924, #10921, #10916, #10914), main commits=56
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:14, labeled:9], merged PRs=31 (#11081, #11034, #10980, #10964, #10939, #10922, #10915, #10908), main commits=18
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:166, unlabeled:2], merged PRs=0 (none), main commits=0
+- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=70 (#10967, #10966, #10965, #10962, #10940, #10937, #10932, #10930), main commits=56
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **rohanarun** (`CONTRIBUTOR`): merged=85 [#10444, #10442, #10440, #10439, #10438], batch_queue=0 [], opened=605
-- **sangxsh** (`CONTRIBUTOR`): merged=60 [#10711, #10710, #10697, #10694, #10692], batch_queue=0 [], opened=95
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=23 [#10935, #10931, #10896, #10895, #10872], batch_queue=0 [], opened=30
-- **roy7** (`CONTRIBUTOR`): merged=12 [#10695, #10450, #10346, #10269, #10218], batch_queue=0 [], opened=15
-- **haytmnjwgyge** (`CONTRIBUTOR`): merged=11 [#10884, #10869, #10858, #10728, #10713], batch_queue=0 [], opened=16
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=10 [#10126, #10113, #10096, #10085, #10077], batch_queue=0 [], opened=11
-- **Sheape** (`CONTRIBUTOR`): merged=8 [#10926, #10907, #10893, #10867, #10496], batch_queue=0 [], opened=10
-- **mathiasbynens** (`CONTRIBUTOR`): merged=5 [#10909, #10877, #10035, #10019, #10018], batch_queue=0 [], opened=21
-- **Grativy6** (`CONTRIBUTOR`): merged=2 [#10146, #10078], batch_queue=0 [], opened=7
-- **aviadr1** (`CONTRIBUTOR`): merged=2 [#10068, #10067], batch_queue=0 [], opened=3
+- **rohanarun** (`CONTRIBUTOR`): merged=76 [#10444, #10442, #10440, #10439, #10438], batch_queue=0 [], opened=586
+- **sangxsh** (`CONTRIBUTOR`): merged=73 [#11008, #11003, #11002, #11000, #10997], batch_queue=0 [], opened=112
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=25 [#10975, #10935, #10933, #10931, #10896], batch_queue=0 [], opened=35
+- **haytmnjwgyge** (`CONTRIBUTOR`): merged=13 [#10999, #10984, #10884, #10869, #10858], batch_queue=0 [], opened=16
+- **roy7** (`CONTRIBUTOR`): merged=11 [#10695, #10450, #10346, #10269, #10218], batch_queue=0 [], opened=15
+- **Sheape** (`CONTRIBUTOR`): merged=10 [#10973, #10938, #10926, #10907, #10893], batch_queue=0 [], opened=12
+- **gathre** (`CONTRIBUTOR`): merged=8 [#10961, #10960, #10958, #10955, #10954], batch_queue=0 [], opened=40
+- **mathiasbynens** (`CONTRIBUTOR`): merged=4 [#11004, #10996, #10909, #10877], batch_queue=0 [], opened=25
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=4 [#10126, #10113, #10096, #10085], batch_queue=0 [], opened=5
+- **Grativy6** (`CONTRIBUTOR`): merged=2 [#10714, #10146], batch_queue=0 [], opened=5
 - **cannonballgamesstudio** (`CONTRIBUTOR`): merged=2 [#10476, #10172], batch_queue=0 [], opened=2
 - **ved1j** (`CONTRIBUTOR`): merged=2 [#10147, #10115], batch_queue=0 [], opened=2
-- **TitiSkywalker** (`CONTRIBUTOR`): merged=1 [#10017], batch_queue=0 [], opened=1
+- **nayoime** (`CONTRIBUTOR`): merged=1 [#10998], batch_queue=0 [], opened=3
 - **weiwensangsang** (`CONTRIBUTOR`): merged=1 [#10925], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
