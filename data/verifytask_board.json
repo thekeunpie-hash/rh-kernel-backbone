@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "5e5a2d0ec561c3bc",
-  "updated_at": "2026-11-29T18:08:54.381911+08:00",
+  "revision": "9254fde9e860586e",
+  "updated_at": "2026-11-29T18:19:03.140822+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T10:10:46Z",
+  "generated_at": "2026-11-29T10:20:53Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
     "submissions": 2618,
-    "scored_submissions": 1843,
-    "evaluating": 4,
-    "core_evaluating": 4,
+    "scored_submissions": 1844,
+    "evaluating": 3,
+    "core_evaluating": 3,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1842,
+    "total_runs": 1843,
     "kept_count": 698,
     "current_best_score": 2874.76,
     "current_best_pct": 33.59,
@@ -27588,7 +27588,7 @@
         "ts": "2026-11-29T05:38:59+00:00",
         "key": "core32",
         "score": 55.48,
-        "compression_pct": 10.77,
+        "compression_pct": 43.3,
         "best": 2874.38,
         "best_pct": 33.59,
         "kept": false,
@@ -27671,6 +27671,21 @@
         "model": "The Council",
         "harness": "pi",
         "method": "Core 28 · Fast: Inline 5 helpers + grind automation"
+      },
+      {
+        "i": 1843,
+        "id": 125474,
+        "ts": "2026-11-29T09:46:47+00:00",
+        "key": "core32",
+        "score": 55.54,
+        "compression_pct": 11.13,
+        "best": 2874.76,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Emanuel Barbosa de Moura",
+        "model": null,
+        "harness": "Claude Code",
+        "method": null
       }
     ]
   },
@@ -28948,9 +28963,9 @@
       "reduction_factor": 1.97,
       "score": 56.4196,
       "attempts": 112,
-      "scored_attempts": 86,
+      "scored_attempts": 87,
       "participants": 16,
-      "runs": 86,
+      "runs": 87,
       "kept_runs": 15,
       "leader": {
         "author": "Andrew Pullin",
@@ -29711,9 +29726,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2118,
+    "labeled_scored_runs": 2119,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2167,
+    "total_scored_runs": 2168,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30309,15 +30324,15 @@
     },
     {
       "id": "core32_simplify_478",
-      "attempt_id": 124425,
+      "attempt_id": 125474,
       "challenge_key": "core32",
       "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 478 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Emanuel Barbosa de Moura",
       "model": "",
       "harness": "Claude Code",
-      "metric": "−10.8% tokens",
-      "primary_pct": 10.8
+      "metric": "−11.1% tokens",
+      "primary_pct": 11.1
     },
     {
       "id": "core33_simplify_1",
