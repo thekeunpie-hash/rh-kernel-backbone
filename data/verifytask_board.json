@@ -2,15 +2,15 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "279ef5f93e35da7a",
-  "updated_at": "2026-11-29T23:16:50.729446+08:00",
+  "revision": "4476cb3d769acdeb",
+  "updated_at": "2026-11-29T23:28:24.841454+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T15:19:15Z",
+  "generated_at": "2026-11-29T15:29:27Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2628,
-    "scored_submissions": 1854,
+    "submissions": 2629,
+    "scored_submissions": 1855,
     "evaluating": 3,
     "core_evaluating": 3,
     "challenges_total": 49,
@@ -25,10 +25,10 @@
   },
   "progress": {
     "baseline_tokens": 611228972,
-    "best_tokens": 405907256,
+    "best_tokens": 405905650,
     "saved_tokens_pct": 33.59,
     "baseline_chars": 2086571119,
-    "best_chars": 1406512740,
+    "best_chars": 1406507120,
     "saved_chars_pct": 32.59,
     "solved": 42,
     "challenges": 48,
@@ -37,9 +37,9 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1853,
-    "kept_count": 704,
-    "current_best_score": 2875.7,
+    "total_runs": 1854,
+    "kept_count": 705,
+    "current_best_score": 2875.84,
     "current_best_pct": 33.59,
     "points": [
       {
@@ -27836,6 +27836,21 @@
         "model": "Claude Opus, Codex, RH edit transformers",
         "harness": "Claude Code, Codex, Lean 4.33.1",
         "method": null
+      },
+      {
+        "i": 1854,
+        "id": 126976,
+        "ts": "2026-11-29T14:53:04+00:00",
+        "key": "core28",
+        "score": 69.88,
+        "compression_pct": 95.21,
+        "best": 2875.84,
+        "best_pct": 33.59,
+        "kept": true,
+        "author": "Andrew Pullin",
+        "model": "The Council",
+        "harness": "pi",
+        "method": "Core 28 · Fast: Inline 5 helpers + grind automation"
       }
     ]
   },
@@ -28929,21 +28944,21 @@
       "metric": "tokens",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-fast-sub-pillar-28-fundamen-7b3737ce",
       "baseline_tokens": 920317,
-      "best_tokens": 45650,
+      "best_tokens": 44044,
       "baseline_chars": 2996580,
-      "best_chars": 162015,
-      "token_saved_pct": 95.04,
-      "char_saved_pct": 94.59,
-      "reduction_factor": 20.16,
-      "score": 69.7382,
-      "attempts": 100,
-      "scored_attempts": 94,
+      "best_chars": 156395,
+      "token_saved_pct": 95.21,
+      "char_saved_pct": 94.78,
+      "reduction_factor": 20.9,
+      "score": 69.88,
+      "attempts": 101,
+      "scored_attempts": 95,
       "participants": 10,
-      "runs": 94,
-      "kept_runs": 61,
+      "runs": 95,
+      "kept_runs": 62,
       "leader": {
         "author": "Andrew Pullin",
-        "score": 69.74,
+        "score": 69.88,
         "model": "The Council",
         "harness": "pi",
         "axiom_status": "verified_clean",
@@ -28953,15 +28968,15 @@
       "last_update": null,
       "technique": {
         "id": "core28_simplify_1",
-        "attempt_id": 126744,
+        "attempt_id": 126976,
         "challenge_key": "core28",
         "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 1 Files)",
         "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
         "author": "Andrew Pullin",
         "model": "The Council",
         "harness": "pi",
-        "metric": "408→1 files · −95.0% tokens",
-        "primary_pct": 95.0
+        "metric": "408→1 files · −95.2% tokens",
+        "primary_pct": 95.2
       }
     },
     {
@@ -29876,9 +29891,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2129,
+    "labeled_scored_runs": 2130,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2178,
+    "total_scored_runs": 2179,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -29890,9 +29905,9 @@
         "index_score": 59.9,
         "tasks_solved": 42,
         "tasks_total": 48,
-        "mean_score": 65.37,
-        "mean_compression_pct": 78.0,
-        "pass_rate_pct": 85.3,
+        "mean_score": 65.38,
+        "mean_compression_pct": 78.1,
+        "pass_rate_pct": 85.4,
         "distinct_authors": 1
       },
       {
@@ -30366,15 +30381,15 @@
     },
     {
       "id": "core28_simplify_1",
-      "attempt_id": 126744,
+      "attempt_id": 126976,
       "challenge_key": "core28",
       "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 1 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Andrew Pullin",
       "model": "The Council",
       "harness": "pi",
-      "metric": "408→1 files · −95.0% tokens",
-      "primary_pct": 95.0
+      "metric": "408→1 files · −95.2% tokens",
+      "primary_pct": 95.2
     },
     {
       "id": "core28_simplify_6",
