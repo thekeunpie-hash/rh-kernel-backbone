@@ -1,44 +1,46 @@
-# Community Context Brief (Auto-generated 2026-11-29T17:10:43Z)
+# Community Context Brief (Auto-generated 2026-11-29T18:06:58Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:14, labeled:5], merged PRs=28 (#11417, #11398, #11367, #11356, #11310, #11224, #11170, #11148), main commits=22
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:161], merged PRs=0 (none), main commits=0
-- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=64 (#11226, #11182, #11169, #11158, #11156, #11133, #11132, #11129), main commits=73
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:9, labeled:2], merged PRs=30 (#11447, #11440, #11417, #11398, #11367, #11356, #11310, #11224), main commits=16
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:619, unlabeled:5, merged:1], merged PRs=0 (none), main commits=1
+- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=73 (#11404, #11397, #11343, #11342, #11328, #11226, #11223, #11182), main commits=42
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **sangxsh** (`CONTRIBUTOR`): merged=52 [#11122, #11114, #11103, #11072, #11070], batch_queue=0 [], opened=65
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=27 [#11236, #11137, #11126, #11116, #11108], batch_queue=0 [], opened=40
-- **mathiasbynens** (`CONTRIBUTOR`): merged=26 [#11222, #11213, #11197, #11194, #11193], batch_queue=0 [], opened=46
-- **rohanarun** (`CONTRIBUTOR`): merged=20 [#11164, #11152, #11144, #11139, #10444], batch_queue=0 [], opened=585
-- **haytmnjwgyge** (`CONTRIBUTOR`): merged=15 [#11118, #11109, #11107, #11087, #10999], batch_queue=0 [], opened=20
-- **Sheape** (`CONTRIBUTOR`): merged=11 [#11138, #11123, #11091, #11028, #10973], batch_queue=0 [], opened=13
+- **sangxsh** (`CONTRIBUTOR`): merged=60 [#11122, #11114, #11103, #11072, #11070], batch_queue=0 [], opened=64
+- **mathiasbynens** (`CONTRIBUTOR`): merged=35 [#11364, #11363, #11362, #11359, #11349], batch_queue=0 [], opened=46
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=33 [#11399, #11352, #11299, #11236, #11137], batch_queue=0 [], opened=40
+- **haytmnjwgyge** (`CONTRIBUTOR`): merged=16 [#11315, #11118, #11109, #11107, #11087], batch_queue=0 [], opened=20
+- **Sheape** (`CONTRIBUTOR`): merged=12 [#11351, #11138, #11123, #11091, #11028], batch_queue=0 [], opened=13
 - **gathre** (`CONTRIBUTOR`): merged=10 [#11020, #11019, #10961, #10960, #10958], batch_queue=0 [], opened=40
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=5 [#11115, #11105, #11098, #11086, #11078], batch_queue=0 [], opened=9
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=3 [#11141, #11136, #10476], batch_queue=0 [], opened=18
-- **Grativy6** (`CONTRIBUTOR`): merged=2 [#11007, #10714], batch_queue=0 [], opened=5
-- **roy7** (`CONTRIBUTOR`): merged=2 [#10695, #10450], batch_queue=0 [], opened=5
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=9 [#11355, #11354, #11353, #11348, #11324], batch_queue=0 [], opened=22
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=6 [#11383, #11115, #11105, #11098, #11086], batch_queue=0 [], opened=11
+- **rohanarun** (`CONTRIBUTOR`): merged=4 [#11164, #11152, #11144, #11139], batch_queue=0 [], opened=571
+- **Grativy6** (`CONTRIBUTOR`): merged=4 [#11090, #11007, #10910, #10714], batch_queue=0 [], opened=5
+- **AprilCrystal** (`CONTRIBUTOR`): merged=3 [#11121, #11112, #11018], batch_queue=0 [], opened=4
+- **roy7** (`CONTRIBUTOR`): merged=2 [#11131, #10695], batch_queue=0 [], opened=6
 - **nayoime** (`CONTRIBUTOR`): merged=2 [#11079, #10998], batch_queue=0 [], opened=4
-- **AprilCrystal** (`CONTRIBUTOR`): merged=1 [#11018], batch_queue=0 [], opened=4
+- **huseyin-akan** (`CONTRIBUTOR`): merged=2 [#11358, #11347], batch_queue=0 [], opened=2
+- **norhh** (`CONTRIBUTOR`): merged=2 [#11313, #11252], batch_queue=0 [], opened=2
 - **maaz7409** (`CONTRIBUTOR`): merged=1 [#11033], batch_queue=0 [], opened=2
 - **Tachy** (`CONTRIBUTOR`): merged=1 [#11080], batch_queue=0 [], opened=1
 - **weiwensangsang** (`CONTRIBUTOR`): merged=1 [#10925], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **Kim Morrison**: 91 msgs, 185 reactions
-- **Luke Sernau**: 9 msgs, 153 reactions
-- **David Loeffler**: 53 msgs, 94 reactions
-- **Riccardo Brasca**: 39 msgs, 70 reactions
-- **Jonathan Roy**: 244 msgs, 61 reactions
+- **David Loeffler**: 55 msgs, 96 reactions
+- **Riccardo Brasca**: 37 msgs, 69 reactions
+- **Jonathan Roy**: 250 msgs, 63 reactions
 - **Andrew Sutherland**: 6 msgs, 56 reactions
 - **Thomas Murrills**: 29 msgs, 40 reactions
+- **Luke Sernau**: 8 msgs, 38 reactions
 - **David Michael Roberts**: 14 msgs, 32 reactions
-- **Chris Birkbeck**: 40 msgs, 28 reactions
 - **Jack McCarthy**: 27 msgs, 26 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
-- **Devin Watson**: 11 msgs, 21 reactions
+- **Chris Birkbeck**: 39 msgs, 25 reactions
+- **Devin Watson**: 10 msgs, 17 reactions
 - **Michael Righi**: 6 msgs, 16 reactions
 - **Luke B**: 4 msgs, 13 reactions
 - **Snir Broshi**: 17 msgs, 12 reactions
@@ -54,7 +56,6 @@
 - **Barinder S Banwait**: 4 msgs, 6 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
-- [New proof in 300k lines] **Luke Sernau** (rx:115): Hi all, over the past few days I've been sprinting with a few colleagues at Anthropic on a much shorter version of the proof. We've been able to reduce it by about two orders of magnitude, from about 15 million lines to ~76,000. Also remove
 - [New proof in 300k lines] **Kim Morrison** (rx:36): con-leche passes!
 - [New proof in 300k lines] **Thomas Murrills** (rx:28): @**Luke Sernau** First off, as one of the community repo maintainers here congrats and thanks! :tada: This is a massive step towards our goals of accessibility of the proof, readability, and integrating this proof with the community :)  @_*
 - [Discussion: Alpöge Proves the Riemann Hypothesis] **Andrew Sutherland** (rx:24): `lake comparator` has finished: "Your solution is okay!", exit 0 at 4:49 PM EST on 25 November. That was the last check running, nothing is pending on https://math.mit.edu/~drew/grh/
@@ -79,3 +80,4 @@
 - [New proof in 300k lines] **Kim Morrison** (rx:9): Ooh, interesting, my agent says that in a number of places where the new proof is simpler, the required material is already in Tau Ceti... :-)
 - [New proof in 300k lines] **Riccardo Brasca** (rx:9): Anyway please don't start a fight mathlib vs Tau Ceti here.
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
+- [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
