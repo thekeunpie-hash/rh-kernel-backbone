@@ -1,23 +1,23 @@
-# Community Context Brief (Auto-generated 2026-11-29T16:05:31Z)
+# Community Context Brief (Auto-generated 2026-11-29T17:10:43Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:14, labeled:5], merged PRs=26 (#11356, #11310, #11224, #11170, #11148, #11130, #11124, #11097), main commits=22
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:169, unlabeled:2], merged PRs=0 (none), main commits=0
-- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=61 (#11158, #11156, #11132, #11129, #11128, #11119, #11113, #11111), main commits=72
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:14, labeled:5], merged PRs=28 (#11417, #11398, #11367, #11356, #11310, #11224, #11170, #11148), main commits=22
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:161], merged PRs=0 (none), main commits=0
+- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=64 (#11226, #11182, #11169, #11158, #11156, #11133, #11132, #11129), main commits=73
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
 - **sangxsh** (`CONTRIBUTOR`): merged=52 [#11122, #11114, #11103, #11072, #11070], batch_queue=0 [], opened=65
-- **rohanarun** (`CONTRIBUTOR`): merged=45 [#11164, #11152, #11144, #11139, #10444], batch_queue=0 [], opened=601
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=27 [#11137, #11126, #11116, #11108, #11106], batch_queue=0 [], opened=38
-- **mathiasbynens** (`CONTRIBUTOR`): merged=19 [#11102, #11100, #11096, #11095, #11093], batch_queue=0 [], opened=46
-- **haytmnjwgyge** (`CONTRIBUTOR`): merged=16 [#11118, #11109, #11107, #11087, #10999], batch_queue=0 [], opened=21
-- **Sheape** (`CONTRIBUTOR`): merged=11 [#11123, #11091, #11028, #10973, #10938], batch_queue=0 [], opened=14
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=27 [#11236, #11137, #11126, #11116, #11108], batch_queue=0 [], opened=40
+- **mathiasbynens** (`CONTRIBUTOR`): merged=26 [#11222, #11213, #11197, #11194, #11193], batch_queue=0 [], opened=46
+- **rohanarun** (`CONTRIBUTOR`): merged=20 [#11164, #11152, #11144, #11139, #10444], batch_queue=0 [], opened=585
+- **haytmnjwgyge** (`CONTRIBUTOR`): merged=15 [#11118, #11109, #11107, #11087, #10999], batch_queue=0 [], opened=20
+- **Sheape** (`CONTRIBUTOR`): merged=11 [#11138, #11123, #11091, #11028, #10973], batch_queue=0 [], opened=13
 - **gathre** (`CONTRIBUTOR`): merged=10 [#11020, #11019, #10961, #10960, #10958], batch_queue=0 [], opened=40
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=5 [#11115, #11105, #11098, #11086, #11078], batch_queue=0 [], opened=6
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=2 [#11141, #10476], batch_queue=0 [], opened=13
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=5 [#11115, #11105, #11098, #11086, #11078], batch_queue=0 [], opened=9
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=3 [#11141, #11136, #10476], batch_queue=0 [], opened=18
 - **Grativy6** (`CONTRIBUTOR`): merged=2 [#11007, #10714], batch_queue=0 [], opened=5
 - **roy7** (`CONTRIBUTOR`): merged=2 [#10695, #10450], batch_queue=0 [], opened=5
 - **nayoime** (`CONTRIBUTOR`): merged=2 [#11079, #10998], batch_queue=0 [], opened=4
@@ -29,17 +29,17 @@
 ## 3. Most Active Zulip Participants (RH Threads)
 - **Kim Morrison**: 91 msgs, 185 reactions
 - **Luke Sernau**: 9 msgs, 153 reactions
-- **David Loeffler**: 52 msgs, 93 reactions
+- **David Loeffler**: 53 msgs, 94 reactions
 - **Riccardo Brasca**: 39 msgs, 70 reactions
-- **Jonathan Roy**: 241 msgs, 60 reactions
+- **Jonathan Roy**: 244 msgs, 61 reactions
 - **Andrew Sutherland**: 6 msgs, 56 reactions
 - **Thomas Murrills**: 29 msgs, 40 reactions
 - **David Michael Roberts**: 14 msgs, 32 reactions
 - **Chris Birkbeck**: 40 msgs, 28 reactions
+- **Jack McCarthy**: 27 msgs, 26 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
-- **Jack McCarthy**: 24 msgs, 25 reactions
 - **Devin Watson**: 11 msgs, 21 reactions
-- **Michael Righi**: 8 msgs, 16 reactions
+- **Michael Righi**: 6 msgs, 16 reactions
 - **Luke B**: 4 msgs, 13 reactions
 - **Snir Broshi**: 17 msgs, 12 reactions
 - **Arthur Paulino**: 1 msgs, 12 reactions
