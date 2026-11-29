@@ -2,15 +2,15 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "e452aff4efa37571",
-  "updated_at": "2026-11-29T12:10:35.547409+08:00",
+  "revision": "145221b430d69b7c",
+  "updated_at": "2026-11-29T12:21:06.540654+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T04:12:48Z",
+  "generated_at": "2026-11-29T04:23:00Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2606,
-    "scored_submissions": 1832,
+    "submissions": 2607,
+    "scored_submissions": 1833,
     "evaluating": 3,
     "core_evaluating": 3,
     "challenges_total": 49,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1831,
+    "total_runs": 1832,
     "kept_count": 693,
     "current_best_score": 2873.94,
     "current_best_pct": 33.59,
@@ -27423,7 +27423,7 @@
         "ts": "2026-11-28T21:52:25+00:00",
         "key": "core32",
         "score": 55.27,
-        "compression_pct": 9.34,
+        "compression_pct": 41.87,
         "best": 2873.64,
         "best_pct": 33.59,
         "kept": false,
@@ -27506,6 +27506,21 @@
         "model": "Claude Opus, Codex, RH edit transformers",
         "harness": "Claude Code, Codex, Lean 4.33.1",
         "method": "Core 28 · Fast: Inline 175 helpers + grind automation"
+      },
+      {
+        "i": 1832,
+        "id": 123354,
+        "ts": "2026-11-29T02:25:33+00:00",
+        "key": "core32",
+        "score": 55.33,
+        "compression_pct": 9.75,
+        "best": 2873.94,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Emanuel Barbosa de Moura",
+        "model": null,
+        "harness": "Claude Code",
+        "method": null
       }
     ]
   },
@@ -28782,10 +28797,10 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 109,
-      "scored_attempts": 83,
+      "attempts": 110,
+      "scored_attempts": 84,
       "participants": 16,
-      "runs": 83,
+      "runs": 84,
       "kept_runs": 15,
       "leader": {
         "author": "Andrew Pullin",
@@ -29546,9 +29561,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2107,
+    "labeled_scored_runs": 2108,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2156,
+    "total_scored_runs": 2157,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30144,15 +30159,15 @@
     },
     {
       "id": "core32_simplify_477",
-      "attempt_id": 123133,
+      "attempt_id": 123354,
       "challenge_key": "core32",
       "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 477 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Emanuel Barbosa de Moura",
       "model": "",
       "harness": "Claude Code",
-      "metric": "−9.3% tokens",
-      "primary_pct": 9.3
+      "metric": "−9.8% tokens",
+      "primary_pct": 9.8
     },
     {
       "id": "core33_simplify_1",
