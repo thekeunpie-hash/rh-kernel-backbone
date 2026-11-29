@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "012ee21abca93a5b",
-  "updated_at": "2026-11-29T19:12:58.069193+08:00",
+  "revision": "ca8263d716299b75",
+  "updated_at": "2026-11-29T19:24:52.440157+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T11:14:43Z",
+  "generated_at": "2026-11-29T11:28:30Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
     "submissions": 2621,
-    "scored_submissions": 1846,
-    "evaluating": 4,
-    "core_evaluating": 4,
+    "scored_submissions": 1847,
+    "evaluating": 3,
+    "core_evaluating": 3,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1845,
+    "total_runs": 1846,
     "kept_count": 700,
     "current_best_score": 2875.08,
     "current_best_pct": 33.59,
@@ -27689,6 +27689,21 @@
       },
       {
         "i": 1844,
+        "id": 125574,
+        "ts": "2026-11-29T09:52:01+00:00",
+        "key": "core28",
+        "score": 68.6,
+        "compression_pct": 93.46,
+        "best": 2874.76,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Daniel Ferrara",
+        "model": "Claude Opus, Codex, RH edit transformers",
+        "harness": "Claude Code, Codex, Lean 4.33.1",
+        "method": null
+      },
+      {
+        "i": 1845,
         "id": 125590,
         "ts": "2026-11-29T09:55:26+00:00",
         "key": "core28",
@@ -27703,7 +27718,7 @@
         "method": "Core 28 · Fast: Inline 35 helpers + grind automation"
       },
       {
-        "i": 1845,
+        "i": 1846,
         "id": 125699,
         "ts": "2026-11-29T10:31:19+00:00",
         "key": "core28",
@@ -28817,9 +28832,9 @@
       "reduction_factor": 17.29,
       "score": 69.1159,
       "attempts": 95,
-      "scored_attempts": 88,
+      "scored_attempts": 89,
       "participants": 10,
-      "runs": 88,
+      "runs": 89,
       "kept_runs": 57,
       "leader": {
         "author": "Andrew Pullin",
@@ -29756,9 +29771,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2121,
+    "labeled_scored_runs": 2122,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2170,
+    "total_scored_runs": 2171,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30258,15 +30273,15 @@
     },
     {
       "id": "core28_simplify_6",
-      "attempt_id": 124663,
+      "attempt_id": 125574,
       "challenge_key": "core28",
       "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 6 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Daniel Ferrara",
       "model": "Claude Opus, Codex, RH edit transformers",
       "harness": "Claude Code, Codex, Lean 4.33.1",
-      "metric": "408→6 files · −93.2% tokens",
-      "primary_pct": 93.2
+      "metric": "408→6 files · −93.5% tokens",
+      "primary_pct": 93.5
     },
     {
       "id": "core29_simplify_1",
