@@ -2,15 +2,15 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "0df059133b1634fc",
-  "updated_at": "2026-11-29T10:21:17.857476+08:00",
+  "revision": "35e8084724d74f82",
+  "updated_at": "2026-11-29T10:32:04.632901+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T02:23:36Z",
+  "generated_at": "2026-11-29T02:34:34Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2604,
-    "scored_submissions": 1830,
+    "submissions": 2605,
+    "scored_submissions": 1831,
     "evaluating": 3,
     "core_evaluating": 3,
     "challenges_total": 49,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1829,
+    "total_runs": 1830,
     "kept_count": 692,
     "current_best_score": 2873.73,
     "current_best_pct": 33.59,
@@ -27476,6 +27476,21 @@
         "model": "Claude Opus, Codex, RH edit transformers",
         "harness": "Claude Code, Codex, Lean 4.33.1",
         "method": null
+      },
+      {
+        "i": 1830,
+        "id": 123282,
+        "ts": "2026-11-29T01:54:20+00:00",
+        "key": "core28",
+        "score": 67.69,
+        "compression_pct": 91.97,
+        "best": 2873.73,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Daniel Ferrara",
+        "model": "Claude Opus, Codex, RH edit transformers",
+        "harness": "Claude Code, Codex, Lean 4.33.1",
+        "method": null
       }
     ]
   },
@@ -28577,9 +28592,9 @@
       "reduction_factor": 12.65,
       "score": 67.7653,
       "attempts": 83,
-      "scored_attempts": 76,
+      "scored_attempts": 77,
       "participants": 10,
-      "runs": 76,
+      "runs": 77,
       "kept_runs": 49,
       "leader": {
         "author": "Andrew Pullin",
@@ -28752,7 +28767,7 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 108,
+      "attempts": 109,
       "scored_attempts": 83,
       "participants": 16,
       "runs": 83,
@@ -29516,9 +29531,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2105,
+    "labeled_scored_runs": 2106,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2154,
+    "total_scored_runs": 2155,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30018,15 +30033,15 @@
     },
     {
       "id": "core28_simplify_12",
-      "attempt_id": 123174,
+      "attempt_id": 123282,
       "challenge_key": "core28",
       "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 12 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Daniel Ferrara",
       "model": "Claude Opus, Codex, RH edit transformers",
       "harness": "Claude Code, Codex, Lean 4.33.1",
-      "metric": "408→12 files · −91.8% tokens",
-      "primary_pct": 91.8
+      "metric": "408→12 files · −92.0% tokens",
+      "primary_pct": 92.0
     },
     {
       "id": "core29_simplify_1",
@@ -30484,12 +30499,32 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-29T01:59:18Z",
+      "ts": "2026-11-29T02:29:34Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-10095",
+      "ts": "2026-11-29T02:16:49Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #10095",
+      "title": "refactor(Lib/GaloisRep/BaseChange/CommutingHeckeFamilies): shorten the case splits in exists_remaining_places",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by sangxsh.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10095",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-10123",
+      "ts": "2026-11-29T02:00:46Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #10123",
+      "title": "refactor(Lib/Adelic/TraceFormula): use Mathlib to find a nonzero fibre integrand",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by alkor2000.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10123",
       "highlight": true
     },
     {
@@ -30500,26 +30535,6 @@
       "title": "refactor(New/UpperBound): use Mathlib for nonzero images under injective ring maps",
       "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10113",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-10096",
-      "ts": "2026-11-29T01:28:55Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #10096",
-      "title": "refactor(Lib/PadicHodge/Kisin): use Mathlib to map subtraction in Weierstrass division",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10096",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-10077",
-      "ts": "2026-11-29T00:55:39Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #10077",
-      "title": "refactor(New/UpperBound): use Mathlib for sums under ring homomorphisms",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10077",
       "highlight": true
     },
     {
