@@ -2,10 +2,10 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "71882775d5ffb1d3",
-  "updated_at": "2026-11-29T21:23:25.425434+08:00",
+  "revision": "de662249e51bda0d",
+  "updated_at": "2026-11-29T21:34:21.042264+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T13:26:59Z",
+  "generated_at": "2026-11-29T13:37:04Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
@@ -30784,12 +30784,22 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-29T12:59:35Z",
+      "ts": "2026-11-29T13:29:10Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-11078",
+      "ts": "2026-11-29T13:22:39Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #11078",
+      "title": "refactor(Lib/Weil): use Mathlib to map subtraction in coordinate transport",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/11078",
       "highlight": true
     },
     {
@@ -30831,16 +30841,6 @@
       "summary": "Osgood001 submitted a 28-file simplification PR directly to leanprover-community/riemann-hypothesis (−824 lines, zero warnings, 23,008 build jobs passing).",
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/95",
       "highlight": true
-    },
-    {
-      "id": "seed-upstream-pr68",
-      "ts": "2026-11-22T07:25:46Z",
-      "source": "lean_community",
-      "tag": "Proof Cleanup",
-      "title": "Shared GL finiteness rank-induction proof cuts 9,010 Lean lines (PR #68)",
-      "summary": "antoshashakov deduplicated GL finiteness proofs (−9,010 lines) alongside CapelliIdentities typeclass dump cleanups merged in PRs #57, #60, and #65.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/68",
-      "highlight": false
     },
     {
       "id": "seed-upstream-pr45",
