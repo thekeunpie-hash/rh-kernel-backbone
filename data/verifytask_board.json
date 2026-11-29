@@ -2,15 +2,15 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "9254fde9e860586e",
-  "updated_at": "2026-11-29T18:19:03.140822+08:00",
+  "revision": "7a4aa5b05839c31d",
+  "updated_at": "2026-11-29T18:32:23.981900+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T10:20:53Z",
+  "generated_at": "2026-11-29T10:34:16Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2618,
-    "scored_submissions": 1844,
+    "submissions": 2619,
+    "scored_submissions": 1845,
     "evaluating": 3,
     "core_evaluating": 3,
     "challenges_total": 49,
@@ -25,10 +25,10 @@
   },
   "progress": {
     "baseline_tokens": 611228972,
-    "best_tokens": 405918926,
+    "best_tokens": 405917426,
     "saved_tokens_pct": 33.59,
     "baseline_chars": 2086571119,
-    "best_chars": 1406553284,
+    "best_chars": 1406546264,
     "saved_chars_pct": 32.59,
     "solved": 42,
     "challenges": 48,
@@ -37,9 +37,9 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1843,
-    "kept_count": 698,
-    "current_best_score": 2874.76,
+    "total_runs": 1844,
+    "kept_count": 699,
+    "current_best_score": 2874.88,
     "current_best_pct": 33.59,
     "points": [
       {
@@ -27686,6 +27686,21 @@
         "model": null,
         "harness": "Claude Code",
         "method": null
+      },
+      {
+        "i": 1844,
+        "id": 125590,
+        "ts": "2026-11-29T09:55:26+00:00",
+        "key": "core28",
+        "score": 68.92,
+        "compression_pct": 93.93,
+        "best": 2874.88,
+        "best_pct": 33.59,
+        "kept": true,
+        "author": "Andrew Pullin",
+        "model": "The Council",
+        "harness": "pi",
+        "method": "Core 28 · Fast: Inline 35 helpers + grind automation"
       }
     ]
   },
@@ -28779,21 +28794,21 @@
       "metric": "tokens",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-fast-sub-pillar-28-fundamen-7b3737ce",
       "baseline_tokens": 920317,
-      "best_tokens": 57320,
+      "best_tokens": 55820,
       "baseline_chars": 2996580,
-      "best_chars": 202559,
-      "token_saved_pct": 93.77,
-      "char_saved_pct": 93.24,
-      "reduction_factor": 16.06,
-      "score": 68.8049,
-      "attempts": 93,
-      "scored_attempts": 86,
+      "best_chars": 195539,
+      "token_saved_pct": 93.93,
+      "char_saved_pct": 93.47,
+      "reduction_factor": 16.49,
+      "score": 68.9166,
+      "attempts": 94,
+      "scored_attempts": 87,
       "participants": 10,
-      "runs": 86,
-      "kept_runs": 55,
+      "runs": 87,
+      "kept_runs": 56,
       "leader": {
         "author": "Andrew Pullin",
-        "score": 68.8,
+        "score": 68.92,
         "model": "The Council",
         "harness": "pi",
         "axiom_status": "verified_clean",
@@ -28803,15 +28818,15 @@
       "last_update": null,
       "technique": {
         "id": "core28_simplify_1",
-        "attempt_id": 125136,
+        "attempt_id": 125590,
         "challenge_key": "core28",
         "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 1 Files)",
         "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
         "author": "Andrew Pullin",
         "model": "The Council",
         "harness": "pi",
-        "metric": "408→1 files · −93.8% tokens",
-        "primary_pct": 93.8
+        "metric": "408→1 files · −93.9% tokens",
+        "primary_pct": 93.9
       }
     },
     {
@@ -29726,9 +29741,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2119,
+    "labeled_scored_runs": 2120,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2168,
+    "total_scored_runs": 2169,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -29740,7 +29755,7 @@
         "index_score": 59.88,
         "tasks_solved": 42,
         "tasks_total": 48,
-        "mean_score": 65.31,
+        "mean_score": 65.32,
         "mean_compression_pct": 77.8,
         "pass_rate_pct": 85.2,
         "distinct_authors": 1
@@ -30216,15 +30231,15 @@
     },
     {
       "id": "core28_simplify_1",
-      "attempt_id": 125136,
+      "attempt_id": 125590,
       "challenge_key": "core28",
       "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 1 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Andrew Pullin",
       "model": "The Council",
       "harness": "pi",
-      "metric": "408→1 files · −93.8% tokens",
-      "primary_pct": 93.8
+      "metric": "408→1 files · −93.9% tokens",
+      "primary_pct": 93.9
     },
     {
       "id": "core28_simplify_6",
@@ -30694,32 +30709,12 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-29T09:59:25Z",
+      "ts": "2026-11-29T10:29:37Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-10873",
-      "ts": "2026-11-29T09:05:37Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #10873",
-      "title": "refactor(Lib/Analytic): reuse the half-plane identity theorem",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by alkor2000.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10873",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-10866",
-      "ts": "2026-11-29T09:05:37Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #10866",
-      "title": "refactor(Lib/Shimura): use the closed-immersion theorem for zero sections",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by alkor2000.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10866",
       "highlight": true
     },
     {
@@ -30763,6 +30758,26 @@
       "highlight": true
     },
     {
+      "id": "seed-upstream-pr68",
+      "ts": "2026-11-22T07:25:46Z",
+      "source": "lean_community",
+      "tag": "Proof Cleanup",
+      "title": "Shared GL finiteness rank-induction proof cuts 9,010 Lean lines (PR #68)",
+      "summary": "antoshashakov deduplicated GL finiteness proofs (−9,010 lines) alongside CapelliIdentities typeclass dump cleanups merged in PRs #57, #60, and #65.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/68",
+      "highlight": false
+    },
+    {
+      "id": "seed-upstream-pr45",
+      "ts": "2026-11-21T20:54:20Z",
+      "source": "lean_community",
+      "tag": "Repo Pruning",
+      "title": "Upstream prunes 11,163 unreachable dead modules (PR #45)",
+      "summary": "rohanarun removed unused top-level imports and 11,163 unreachable modules from leanprover-community/riemann-hypothesis in the first large-scale structural cleanup.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/45",
+      "highlight": false
+    },
+    {
       "id": "seed-core15-launch",
       "ts": "2026-11-21T08:00:00Z",
       "source": "playground",
@@ -30787,7 +30802,7 @@
       "ts": "2026-11-20T00:00:00Z",
       "source": "lean_community",
       "tag": "Origin Archive",
-      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1583★ on GitHub)",
+      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1585★ on GitHub)",
       "summary": "Levent Alpöge publishes remark.pdf and a 17.37M-line Lean v4.33.1 formalization claiming RH and GRH; leanprover-community establishes the open Comparator verification mirror.",
       "url": "https://github.com/leanprover-community/riemann-hypothesis",
       "highlight": true
