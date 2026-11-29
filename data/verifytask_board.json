@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "27fd1b13f602f4fe",
-  "updated_at": "2026-11-29T09:27:18.248237+08:00",
+  "revision": "b63999985b09b847",
+  "updated_at": "2026-11-29T09:36:15.237555+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T01:29:52Z",
+  "generated_at": "2026-11-29T01:39:07Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2601,
+    "submissions": 2602,
     "scored_submissions": 1830,
-    "evaluating": 1,
-    "core_evaluating": 1,
+    "evaluating": 2,
+    "core_evaluating": 2,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -28752,7 +28752,7 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 107,
+      "attempts": 108,
       "scored_attempts": 83,
       "participants": 16,
       "runs": 83,
@@ -30484,12 +30484,22 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-29T00:59:12Z",
+      "ts": "2026-11-29T01:28:55Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-10096",
+      "ts": "2026-11-29T01:28:55Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #10096",
+      "title": "refactor(Lib/PadicHodge/Kisin): use Mathlib to map subtraction in Weierstrass division",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/10096",
       "highlight": true
     },
     {
@@ -30543,16 +30553,6 @@
       "highlight": true
     },
     {
-      "id": "seed-upstream-pr45",
-      "ts": "2026-11-21T20:54:20Z",
-      "source": "lean_community",
-      "tag": "Repo Pruning",
-      "title": "Upstream prunes 11,163 unreachable dead modules (PR #45)",
-      "summary": "rohanarun removed unused top-level imports and 11,163 unreachable modules from leanprover-community/riemann-hypothesis in the first large-scale structural cleanup.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/45",
-      "highlight": false
-    },
-    {
       "id": "seed-core15-launch",
       "ts": "2026-11-21T08:00:00Z",
       "source": "playground",
@@ -30577,7 +30577,7 @@
       "ts": "2026-11-20T00:00:00Z",
       "source": "lean_community",
       "tag": "Origin Archive",
-      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1567★ on GitHub)",
+      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1568★ on GitHub)",
       "summary": "Levent Alpöge publishes remark.pdf and a 17.37M-line Lean v4.33.1 formalization claiming RH and GRH; leanprover-community establishes the open Comparator verification mirror.",
       "url": "https://github.com/leanprover-community/riemann-hypothesis",
       "highlight": true
