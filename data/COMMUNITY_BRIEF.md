@@ -1,27 +1,27 @@
-# Community Context Brief (Auto-generated 2026-11-29T14:54:48Z)
+# Community Context Brief (Auto-generated 2026-11-29T16:05:31Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:16, labeled:11], merged PRs=28 (#11170, #11148, #11130, #11124, #11097, #11084, #11081, #11034), main commits=20
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:178, unlabeled:2], merged PRs=0 (none), main commits=0
-- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=68 (#11132, #11129, #11128, #11119, #11113, #11111, #11104, #11101), main commits=71
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:14, labeled:5], merged PRs=26 (#11356, #11310, #11224, #11170, #11148, #11130, #11124, #11097), main commits=22
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:169, unlabeled:2], merged PRs=0 (none), main commits=0
+- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=61 (#11158, #11156, #11132, #11129, #11128, #11119, #11113, #11111), main commits=72
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **sangxsh** (`CONTRIBUTOR`): merged=78 [#11122, #11114, #11103, #11072, #11070], batch_queue=0 [], opened=96
-- **rohanarun** (`CONTRIBUTOR`): merged=54 [#10444, #10442, #10440, #10439, #10438], batch_queue=0 [], opened=585
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=29 [#11126, #11116, #11108, #11106, #11036], batch_queue=0 [], opened=38
-- **mathiasbynens** (`CONTRIBUTOR`): merged=19 [#11102, #11100, #11096, #11095, #11093], batch_queue=0 [], opened=36
-- **haytmnjwgyge** (`CONTRIBUTOR`): merged=18 [#11118, #11109, #11107, #11087, #10999], batch_queue=0 [], opened=21
-- **Sheape** (`CONTRIBUTOR`): merged=12 [#11123, #11091, #11028, #10973, #10938], batch_queue=0 [], opened=14
+- **sangxsh** (`CONTRIBUTOR`): merged=52 [#11122, #11114, #11103, #11072, #11070], batch_queue=0 [], opened=65
+- **rohanarun** (`CONTRIBUTOR`): merged=45 [#11164, #11152, #11144, #11139, #10444], batch_queue=0 [], opened=601
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=27 [#11137, #11126, #11116, #11108, #11106], batch_queue=0 [], opened=38
+- **mathiasbynens** (`CONTRIBUTOR`): merged=19 [#11102, #11100, #11096, #11095, #11093], batch_queue=0 [], opened=46
+- **haytmnjwgyge** (`CONTRIBUTOR`): merged=16 [#11118, #11109, #11107, #11087, #10999], batch_queue=0 [], opened=21
+- **Sheape** (`CONTRIBUTOR`): merged=11 [#11123, #11091, #11028, #10973, #10938], batch_queue=0 [], opened=14
 - **gathre** (`CONTRIBUTOR`): merged=10 [#11020, #11019, #10961, #10960, #10958], batch_queue=0 [], opened=40
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=5 [#11115, #11105, #11098, #11086, #11078], batch_queue=0 [], opened=6
-- **roy7** (`CONTRIBUTOR`): merged=4 [#10695, #10450, #10346, #10269], batch_queue=0 [], opened=7
-- **Grativy6** (`CONTRIBUTOR`): merged=2 [#11007, #10714], batch_queue=0 [], opened=6
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=2 [#11141, #10476], batch_queue=0 [], opened=13
+- **Grativy6** (`CONTRIBUTOR`): merged=2 [#11007, #10714], batch_queue=0 [], opened=5
+- **roy7** (`CONTRIBUTOR`): merged=2 [#10695, #10450], batch_queue=0 [], opened=5
 - **nayoime** (`CONTRIBUTOR`): merged=2 [#11079, #10998], batch_queue=0 [], opened=4
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=1 [#10476], batch_queue=0 [], opened=7
-- **AprilCrystal** (`CONTRIBUTOR`): merged=1 [#11018], batch_queue=0 [], opened=3
+- **AprilCrystal** (`CONTRIBUTOR`): merged=1 [#11018], batch_queue=0 [], opened=4
 - **maaz7409** (`CONTRIBUTOR`): merged=1 [#11033], batch_queue=0 [], opened=2
 - **Tachy** (`CONTRIBUTOR`): merged=1 [#11080], batch_queue=0 [], opened=1
 - **weiwensangsang** (`CONTRIBUTOR`): merged=1 [#10925], batch_queue=0 [], opened=1
@@ -31,18 +31,17 @@
 - **Luke Sernau**: 9 msgs, 153 reactions
 - **David Loeffler**: 52 msgs, 93 reactions
 - **Riccardo Brasca**: 39 msgs, 70 reactions
-- **Jonathan Roy**: 240 msgs, 60 reactions
+- **Jonathan Roy**: 241 msgs, 60 reactions
 - **Andrew Sutherland**: 6 msgs, 56 reactions
-- **Thomas Murrills**: 29 msgs, 39 reactions
+- **Thomas Murrills**: 29 msgs, 40 reactions
 - **David Michael Roberts**: 14 msgs, 32 reactions
 - **Chris Birkbeck**: 40 msgs, 28 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
-- **Jack McCarthy**: 24 msgs, 23 reactions
+- **Jack McCarthy**: 24 msgs, 25 reactions
 - **Devin Watson**: 11 msgs, 21 reactions
 - **Michael Righi**: 8 msgs, 16 reactions
 - **Luke B**: 4 msgs, 13 reactions
 - **Snir Broshi**: 17 msgs, 12 reactions
-- **Vasily Ilin**: 3 msgs, 12 reactions
 - **Arthur Paulino**: 1 msgs, 12 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
@@ -52,6 +51,7 @@
 - **Maxime Rinoldo**: 7 msgs, 7 reactions
 - **Daniel Ang**: 4 msgs, 7 reactions
 - **Ashley Holman**: 2 msgs, 7 reactions
+- **Barinder S Banwait**: 4 msgs, 6 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New proof in 300k lines] **Luke Sernau** (rx:115): Hi all, over the past few days I've been sprinting with a few colleagues at Anthropic on a much shorter version of the proof. We've been able to reduce it by about two orders of magnitude, from about 15 million lines to ~76,000. Also remove
@@ -76,6 +76,6 @@
 - [New proof in 300k lines] **Kim Morrison** (rx:10): @_**Luke B|1243347** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643866599): ```quote as is how quickly Tau Ceti manages merges ```  It's only the last 48 hour
 - [New proof in 300k lines] **Riccardo Brasca** (rx:10): A reasonable goal is to move out of the repo, to for example to Tau Ceti, everything that was mathematically already known so that at the end we can have a proof written in the usual way, with citations but without duplications.
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
-- [New proof in 300k lines] **Riccardo Brasca** (rx:9): Anyway please don't start a fight mathlib vs Tau Ceti here.
 - [New proof in 300k lines] **Kim Morrison** (rx:9): Ooh, interesting, my agent says that in a number of places where the new proof is simpler, the required material is already in Tau Ceti... :-)
+- [New proof in 300k lines] **Riccardo Brasca** (rx:9): Anyway please don't start a fight mathlib vs Tau Ceti here.
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2

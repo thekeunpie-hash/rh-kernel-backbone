@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "055f8d96d1afafd0",
-  "updated_at": "2026-11-29T23:47:47.941647+08:00",
+  "revision": "d44c123f7d5106a7",
+  "updated_at": "2026-11-30T00:02:35.153974+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-29T15:49:48Z",
+  "generated_at": "2026-11-29T16:05:48Z",
   "summary": {
     "participants": 123,
     "scored_participants": 99,
-    "submissions": 2630,
-    "scored_submissions": 1855,
-    "evaluating": 4,
-    "core_evaluating": 4,
+    "submissions": 2631,
+    "scored_submissions": 1857,
+    "evaluating": 3,
+    "core_evaluating": 3,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1854,
+    "total_runs": 1856,
     "kept_count": 705,
     "current_best_score": 2875.84,
     "current_best_pct": 33.59,
@@ -27798,7 +27798,7 @@
         "ts": "2026-11-29T13:52:26+00:00",
         "key": "core32",
         "score": 55.63,
-        "compression_pct": 11.72,
+        "compression_pct": 44.25,
         "best": 2875.57,
         "best_pct": 33.59,
         "kept": false,
@@ -27851,6 +27851,36 @@
         "model": "The Council",
         "harness": "pi",
         "method": "Core 28 · Fast: Inline 5 helpers + grind automation"
+      },
+      {
+        "i": 1855,
+        "id": 126988,
+        "ts": "2026-11-29T14:57:01+00:00",
+        "key": "core32",
+        "score": 55.68,
+        "compression_pct": 12.04,
+        "best": 2875.84,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Emanuel Barbosa de Moura",
+        "model": null,
+        "harness": "Claude Code",
+        "method": null
+      },
+      {
+        "i": 1856,
+        "id": 127149,
+        "ts": "2026-11-29T15:40:28+00:00",
+        "key": "core28",
+        "score": 69.05,
+        "compression_pct": 94.13,
+        "best": 2875.84,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Daniel Ferrara",
+        "model": "Claude Opus, Codex, RH edit transformers",
+        "harness": "Claude Code, Codex, Lean 4.33.1",
+        "method": null
       }
     ]
   },
@@ -28952,9 +28982,9 @@
       "reduction_factor": 20.9,
       "score": 69.88,
       "attempts": 102,
-      "scored_attempts": 95,
+      "scored_attempts": 96,
       "participants": 10,
-      "runs": 95,
+      "runs": 96,
       "kept_runs": 62,
       "leader": {
         "author": "Andrew Pullin",
@@ -29127,10 +29157,10 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 115,
-      "scored_attempts": 89,
+      "attempts": 116,
+      "scored_attempts": 90,
       "participants": 16,
-      "runs": 89,
+      "runs": 90,
       "kept_runs": 15,
       "leader": {
         "author": "Andrew Pullin",
@@ -29891,9 +29921,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2130,
+    "labeled_scored_runs": 2132,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2179,
+    "total_scored_runs": 2181,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30393,15 +30423,15 @@
     },
     {
       "id": "core28_simplify_6",
-      "attempt_id": 126859,
+      "attempt_id": 127149,
       "challenge_key": "core28",
       "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 6 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Daniel Ferrara",
       "model": "Claude Opus, Codex, RH edit transformers",
       "harness": "Claude Code, Codex, Lean 4.33.1",
-      "metric": "408→6 files · −93.8% tokens",
-      "primary_pct": 93.8
+      "metric": "408→6 files · −94.1% tokens",
+      "primary_pct": 94.1
     },
     {
       "id": "core29_simplify_1",
@@ -30488,16 +30518,16 @@
       "primary_pct": 49.3
     },
     {
-      "id": "core32_simplify_478",
-      "attempt_id": 126743,
+      "id": "core32_simplify_479",
+      "attempt_id": 126988,
       "challenge_key": "core32",
-      "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 478 Files)",
+      "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 479 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Emanuel Barbosa de Moura",
       "model": "",
       "harness": "Claude Code",
-      "metric": "−11.7% tokens",
-      "primary_pct": 11.7
+      "metric": "−12.0% tokens",
+      "primary_pct": 12.0
     },
     {
       "id": "core33_simplify_1",
@@ -30859,7 +30889,7 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-29T15:29:26Z",
+      "ts": "2026-11-29T15:59:36Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
@@ -30952,7 +30982,7 @@
       "ts": "2026-11-20T00:00:00Z",
       "source": "lean_community",
       "tag": "Origin Archive",
-      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1590★ on GitHub)",
+      "title": "Alpöge releases 175,187-file Lean 4 RH & GRH formalization (1593★ on GitHub)",
       "summary": "Levent Alpöge publishes remark.pdf and a 17.37M-line Lean v4.33.1 formalization claiming RH and GRH; leanprover-community establishes the open Comparator verification mirror.",
       "url": "https://github.com/leanprover-community/riemann-hypothesis",
       "highlight": true
