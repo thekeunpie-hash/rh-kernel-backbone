@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-11-30T14:05:50Z)
+# Community Context Brief (Auto-generated 2026-11-30T15:07:19Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:22, labeled:18], merged PRs=44 (#12025, #12007, #11997, #11979, #11977, #11960, #11956, #11937), main commits=25
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:190, unlabeled:27], merged PRs=1 (#11492), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:23, labeled:16], merged PRs=46 (#12048, #12046, #12025, #12007, #11997, #11979, #11977, #11960), main commits=25
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:194, unlabeled:38], merged PRs=1 (#11492), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=104 [#12015, #12012, #12005, #11987, #11985], batch_queue=0 [], opened=149
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=84 [#12004, #12003, #12000, #11993, #11992], batch_queue=0 [], opened=133
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=75 [#12016, #12009, #12001, #11989, #11986], batch_queue=0 [], opened=80
+- **alkor2000** (`CONTRIBUTOR`): merged=105 [#12015, #12012, #12011, #12005, #11987], batch_queue=0 [], opened=149
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=97 [#12004, #12003, #12000, #11993, #11992], batch_queue=0 [], opened=133
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=77 [#12044, #12017, #12016, #12009, #12001], batch_queue=0 [], opened=81
 - **mathiasbynens** (`CONTRIBUTOR`): merged=47 [#11900, #11899, #11898, #11897, #11896], batch_queue=0 [], opened=51
 - **sangxsh** (`CONTRIBUTOR`): merged=28 [#11615, #11601, #11596, #11595, #11592], batch_queue=0 [], opened=30
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=22 [#11998, #11953, #11942, #11940, #11842], batch_queue=0 [], opened=33
@@ -22,8 +22,8 @@
 - **Sheape** (`CONTRIBUTOR`): merged=5 [#11584, #11351, #11138, #11123, #11091], batch_queue=0 [], opened=6
 - **rohanarun** (`CONTRIBUTOR`): merged=4 [#11164, #11152, #11144, #11139], batch_queue=0 [], opened=221
 - **norhh** (`CONTRIBUTOR`): merged=4 [#11591, #11590, #11313, #11252], batch_queue=0 [], opened=6
+- **ktakamatu** (`CONTRIBUTOR`): merged=4 [#12045, #11967, #11933, #11672], batch_queue=0 [], opened=5
 - **AprilCrystal** (`CONTRIBUTOR`): merged=3 [#11476, #11121, #11112], batch_queue=0 [], opened=5
-- **ktakamatu** (`CONTRIBUTOR`): merged=3 [#11967, #11933, #11672], batch_queue=0 [], opened=4
 - **maaz7409** (`CONTRIBUTOR`): merged=3 [#11973, #11938, #11929], batch_queue=0 [], opened=3
 - **roy7** (`CONTRIBUTOR`): merged=2 [#11597, #11131], batch_queue=0 [], opened=87
 - **yidakra** (`CONTRIBUTOR`): merged=2 [#11716, #11410], batch_queue=0 [], opened=3
@@ -33,15 +33,15 @@
 - **Tachy** (`CONTRIBUTOR`): merged=1 [#11080], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **Kim Morrison**: 83 msgs, 158 reactions
-- **David Loeffler**: 57 msgs, 99 reactions
+- **Kim Morrison**: 81 msgs, 117 reactions
+- **David Loeffler**: 58 msgs, 101 reactions
 - **Riccardo Brasca**: 35 msgs, 68 reactions
 - **Jonathan Roy**: 268 msgs, 52 reactions
 - **Thomas Murrills**: 29 msgs, 40 reactions
 - **David Michael Roberts**: 14 msgs, 33 reactions
 - **Andrew Sutherland**: 5 msgs, 32 reactions
+- **Chris Birkbeck**: 41 msgs, 29 reactions
 - **Jack McCarthy**: 29 msgs, 29 reactions
-- **Chris Birkbeck**: 40 msgs, 27 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Luke Sernau**: 5 msgs, 17 reactions
 - **Devin Watson**: 8 msgs, 15 reactions
@@ -54,13 +54,12 @@
 - **Marc Huisinga**: 2 msgs, 8 reactions
 - **Ashley Holman**: 2 msgs, 7 reactions
 - **Joseph Richey**: 8 msgs, 6 reactions
+- **Kevin Buzzard**: 5 msgs, 6 reactions
 - **Barinder S Banwait**: 4 msgs, 6 reactions
 - **Michael Rubinstein**: 1 msgs, 6 reactions
 - **Michael Stoll**: 1 msgs, 6 reactions
-- **Filippo A. E. Nuccio**: 12 msgs, 5 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
-- [New proof in 300k lines] **Kim Morrison** (rx:36): con-leche passes!
 - [New proof in 300k lines] **Thomas Murrills** (rx:28): @**Luke Sernau** First off, as one of the community repo maintainers here congrats and thanks! :tada: This is a massive step towards our goals of accessibility of the proof, readability, and integrating this proof with the community :)  @_*
 - [New proof in 300k lines] **Andrew Sutherland** (rx:22): `lake comparator --paranoid` passed
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
@@ -79,9 +78,10 @@
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:9): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
+- [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
 - [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
 - [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
 - [New proof in 300k lines] **Artie Khovanov** (rx:8): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643730955): ```quote Presumably as the AIs improve, Tau Ceti must eventually > Mathlib q
-- [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
+- [Semantic alignment with literature] **David Loeffler** (rx:7): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
