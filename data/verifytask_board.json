@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "6a846571b31a682e",
-  "updated_at": "2026-11-30T21:52:09.567332+08:00",
+  "revision": "a4e551f12e7526c4",
+  "updated_at": "2026-11-30T22:03:43.111988+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-30T13:54:52Z",
+  "generated_at": "2026-11-30T14:06:08Z",
   "summary": {
     "participants": 124,
     "scored_participants": 99,
-    "submissions": 2650,
+    "submissions": 2651,
     "scored_submissions": 1877,
-    "evaluating": 1,
-    "core_evaluating": 1,
+    "evaluating": 2,
+    "core_evaluating": 2,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -29457,7 +29457,7 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 127,
+      "attempts": 128,
       "scored_attempts": 102,
       "participants": 16,
       "runs": 102,
@@ -31189,32 +31189,12 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-30T13:27:18Z",
+      "ts": "2026-11-30T13:59:03Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-11945",
-      "ts": "2026-11-30T09:52:33Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #11945",
-      "title": "refactor(Lib/CM): use the kernel of squaring on the class group",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by CollinYuanjieRen.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/11945",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-466",
-      "ts": "2026-11-24T09:08:13Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #466",
-      "title": "Remove vacuous anyGeometry / GeoP / GeoCl / Prm scaffolding (−109 lines, #96)",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by Visio-Vanitas.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/466",
       "highlight": true
     },
     {
@@ -31256,6 +31236,26 @@
       "summary": "Osgood001 submitted a 28-file simplification PR directly to leanprover-community/riemann-hypothesis (−824 lines, zero warnings, 23,008 build jobs passing).",
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/95",
       "highlight": true
+    },
+    {
+      "id": "seed-upstream-pr68",
+      "ts": "2026-11-22T07:25:46Z",
+      "source": "lean_community",
+      "tag": "Proof Cleanup",
+      "title": "Shared GL finiteness rank-induction proof cuts 9,010 Lean lines (PR #68)",
+      "summary": "antoshashakov deduplicated GL finiteness proofs (−9,010 lines) alongside CapelliIdentities typeclass dump cleanups merged in PRs #57, #60, and #65.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/68",
+      "highlight": false
+    },
+    {
+      "id": "seed-upstream-pr45",
+      "ts": "2026-11-21T20:54:20Z",
+      "source": "lean_community",
+      "tag": "Repo Pruning",
+      "title": "Upstream prunes 11,163 unreachable dead modules (PR #45)",
+      "summary": "rohanarun removed unused top-level imports and 11,163 unreachable modules from leanprover-community/riemann-hypothesis in the first large-scale structural cleanup.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/45",
+      "highlight": false
     },
     {
       "id": "seed-core15-launch",
