@@ -2,15 +2,15 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "48a13e83ee7e7e9f",
-  "updated_at": "2026-12-01T02:41:02.245304+08:00",
+  "revision": "bfe4c5d3dda20466",
+  "updated_at": "2026-12-01T03:01:09.122692+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-30T18:43:52Z",
+  "generated_at": "2026-11-30T19:03:11Z",
   "summary": {
     "participants": 124,
     "scored_participants": 99,
-    "submissions": 2654,
-    "scored_submissions": 1880,
+    "submissions": 2655,
+    "scored_submissions": 1881,
     "evaluating": 2,
     "core_evaluating": 2,
     "challenges_total": 49,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1879,
+    "total_runs": 1880,
     "kept_count": 706,
     "current_best_score": 2875.85,
     "current_best_pct": 33.59,
@@ -28203,7 +28203,7 @@
         "ts": "2026-11-30T14:46:01+00:00",
         "key": "core32",
         "score": 56.28,
-        "compression_pct": 15.85,
+        "compression_pct": 48.38,
         "best": 2875.85,
         "best_pct": 33.59,
         "kept": false,
@@ -28225,6 +28225,21 @@
         "author": "Daniel Ferrara",
         "model": "Claude Opus, Codex, RH edit transformers",
         "harness": "Claude Code, Codex, Lean 4.33.1",
+        "method": null
+      },
+      {
+        "i": 1880,
+        "id": 130698,
+        "ts": "2026-11-30T17:10:09+00:00",
+        "key": "core32",
+        "score": 56.32,
+        "compression_pct": 16.11,
+        "best": 2875.85,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Emanuel Barbosa de Moura",
+        "model": null,
+        "harness": "Claude Code",
         "method": null
       }
     ]
@@ -29502,10 +29517,10 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 130,
-      "scored_attempts": 104,
+      "attempts": 131,
+      "scored_attempts": 105,
       "participants": 16,
-      "runs": 104,
+      "runs": 105,
       "kept_runs": 15,
       "leader": {
         "author": "Andrew Pullin",
@@ -30266,9 +30281,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2155,
+    "labeled_scored_runs": 2156,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2204,
+    "total_scored_runs": 2205,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30863,16 +30878,16 @@
       "primary_pct": 49.3
     },
     {
-      "id": "core32_simplify_481",
-      "attempt_id": 130288,
+      "id": "core32_simplify_482",
+      "attempt_id": 130698,
       "challenge_key": "core32",
-      "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 481 Files)",
+      "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 482 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Emanuel Barbosa de Moura",
       "model": "",
       "harness": "Claude Code",
-      "metric": "−15.8% tokens",
-      "primary_pct": 15.8
+      "metric": "−16.1% tokens",
+      "primary_pct": 16.1
     },
     {
       "id": "core33_simplify_1",
@@ -31234,7 +31249,7 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-30T18:29:35Z",
+      "ts": "2026-11-30T18:59:17Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
