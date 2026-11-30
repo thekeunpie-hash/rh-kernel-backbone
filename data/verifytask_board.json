@@ -2,15 +2,15 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "f30713e3c1b6636c",
-  "updated_at": "2026-12-01T05:55:12.173227+08:00",
+  "revision": "659cb98c0af882cf",
+  "updated_at": "2026-12-01T06:05:02.828779+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-30T21:57:54Z",
+  "generated_at": "2026-11-30T22:07:08Z",
   "summary": {
     "participants": 124,
     "scored_participants": 99,
-    "submissions": 2675,
-    "scored_submissions": 1897,
+    "submissions": 2676,
+    "scored_submissions": 1898,
     "evaluating": 4,
     "core_evaluating": 4,
     "challenges_total": 49,
@@ -25,10 +25,10 @@
   },
   "progress": {
     "baseline_tokens": 611228972,
-    "best_tokens": 405856390,
+    "best_tokens": 405848279,
     "saved_tokens_pct": 33.6,
     "baseline_chars": 2086571119,
-    "best_chars": 1406310889,
+    "best_chars": 1406286030,
     "saved_chars_pct": 32.6,
     "solved": 42,
     "challenges": 48,
@@ -37,9 +37,9 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1896,
-    "kept_count": 716,
-    "current_best_score": 2879.61,
+    "total_runs": 1897,
+    "kept_count": 717,
+    "current_best_score": 2879.85,
     "current_best_pct": 33.6,
     "points": [
       {
@@ -28481,6 +28481,21 @@
         "model": "The Council",
         "harness": "pi",
         "method": "Core 10: Inline 2 helpers + grind automation"
+      },
+      {
+        "i": 1897,
+        "id": 130849,
+        "ts": "2026-11-30T21:44:26+00:00",
+        "key": "core32",
+        "score": 57.82,
+        "compression_pct": 57.44,
+        "best": 2879.85,
+        "best_pct": 33.6,
+        "kept": true,
+        "author": "Andrew Pullin",
+        "model": "The Council",
+        "harness": "pi",
+        "method": "Core 32 · Fast: Inline 67 helpers + grind automation"
       }
     ]
   },
@@ -29581,7 +29596,7 @@
       "char_saved_pct": 95.11,
       "reduction_factor": 22.64,
       "score": 70.1929,
-      "attempts": 115,
+      "attempts": 116,
       "scored_attempts": 110,
       "participants": 10,
       "runs": 110,
@@ -29750,21 +29765,21 @@
       "metric": "tokens",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-fast-sub-pillar-32-curve-dv-48a58707",
       "baseline_tokens": 607551,
-      "best_tokens": 266680,
+      "best_tokens": 258569,
       "baseline_chars": 2090710,
-      "best_chars": 914813,
-      "token_saved_pct": 56.11,
-      "char_saved_pct": 56.24,
-      "reduction_factor": 2.28,
-      "score": 57.5838,
+      "best_chars": 889954,
+      "token_saved_pct": 57.44,
+      "char_saved_pct": 57.43,
+      "reduction_factor": 2.35,
+      "score": 57.8238,
       "attempts": 138,
-      "scored_attempts": 110,
+      "scored_attempts": 111,
       "participants": 16,
-      "runs": 110,
-      "kept_runs": 17,
+      "runs": 111,
+      "kept_runs": 18,
       "leader": {
         "author": "Andrew Pullin",
-        "score": 57.58,
+        "score": 57.82,
         "model": "The Council",
         "harness": "pi",
         "axiom_status": "verified_clean",
@@ -29773,16 +29788,16 @@
       "last_kept": null,
       "last_update": null,
       "technique": {
-        "id": "core32_simplify_43",
-        "attempt_id": 130828,
+        "id": "core32_simplify_45",
+        "attempt_id": 130849,
         "challenge_key": "core32",
-        "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 43 Files)",
+        "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 45 Files)",
         "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
         "author": "Andrew Pullin",
         "model": "The Council",
         "harness": "pi",
-        "metric": "383→43 files · −56.1% tokens",
-        "primary_pct": 56.1
+        "metric": "383→45 files · −57.4% tokens",
+        "primary_pct": 57.4
       }
     },
     {
@@ -30521,9 +30536,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2174,
+    "labeled_scored_runs": 2175,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2223,
+    "total_scored_runs": 2224,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30532,11 +30547,11 @@
         "model": "The Council",
         "harness": "pi",
         "provider": "other",
-        "index_score": 59.98,
+        "index_score": 59.99,
         "tasks_solved": 42,
         "tasks_total": 48,
-        "mean_score": 65.42,
-        "mean_compression_pct": 78.3,
+        "mean_score": 65.4,
+        "mean_compression_pct": 78.2,
         "pass_rate_pct": 85.4,
         "distinct_authors": 1
       },
@@ -31106,16 +31121,16 @@
       "primary_pct": 32.8
     },
     {
-      "id": "core32_simplify_43",
-      "attempt_id": 130828,
+      "id": "core32_simplify_45",
+      "attempt_id": 130849,
       "challenge_key": "core32",
-      "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 43 Files)",
+      "title": "DVR Curve Deformation Propagation: Proof Compression (383 → 45 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Andrew Pullin",
       "model": "The Council",
       "harness": "pi",
-      "metric": "383→43 files · −56.1% tokens",
-      "primary_pct": 56.1
+      "metric": "383→45 files · −57.4% tokens",
+      "primary_pct": 57.4
     },
     {
       "id": "core32_simplify_482",
@@ -31489,32 +31504,12 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-30T21:29:39Z",
+      "ts": "2026-11-30T21:59:44Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-9934",
-      "ts": "2026-11-30T20:30:13Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #9934",
-      "title": "refactor: use Tau Ceti for continuity from an open kernel",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/9934",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-9872",
-      "ts": "2026-11-30T20:30:13Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #9872",
-      "title": "refactor: use TauCeti for the prime-degree Hasse norm theorem",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/9872",
       "highlight": true
     },
     {
@@ -31556,6 +31551,26 @@
       "summary": "Osgood001 submitted a 28-file simplification PR directly to leanprover-community/riemann-hypothesis (−824 lines, zero warnings, 23,008 build jobs passing).",
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/95",
       "highlight": true
+    },
+    {
+      "id": "seed-upstream-pr68",
+      "ts": "2026-11-22T07:25:46Z",
+      "source": "lean_community",
+      "tag": "Proof Cleanup",
+      "title": "Shared GL finiteness rank-induction proof cuts 9,010 Lean lines (PR #68)",
+      "summary": "antoshashakov deduplicated GL finiteness proofs (−9,010 lines) alongside CapelliIdentities typeclass dump cleanups merged in PRs #57, #60, and #65.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/68",
+      "highlight": false
+    },
+    {
+      "id": "seed-upstream-pr45",
+      "ts": "2026-11-21T20:54:20Z",
+      "source": "lean_community",
+      "tag": "Repo Pruning",
+      "title": "Upstream prunes 11,163 unreachable dead modules (PR #45)",
+      "summary": "rohanarun removed unused top-level imports and 11,163 unreachable modules from leanprover-community/riemann-hypothesis in the first large-scale structural cleanup.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/45",
+      "highlight": false
     },
     {
       "id": "seed-core15-launch",
