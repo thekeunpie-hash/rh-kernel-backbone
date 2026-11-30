@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "cf4fdd58207dad87",
-  "updated_at": "2026-12-01T04:52:19.364076+08:00",
+  "revision": "53602871a748a464",
+  "updated_at": "2026-12-01T05:01:12.003993+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-30T20:54:15Z",
+  "generated_at": "2026-11-30T21:03:25Z",
   "summary": {
     "participants": 124,
     "scored_participants": 99,
-    "submissions": 2665,
-    "scored_submissions": 1887,
-    "evaluating": 5,
-    "core_evaluating": 5,
+    "submissions": 2667,
+    "scored_submissions": 1888,
+    "evaluating": 6,
+    "core_evaluating": 6,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -25,10 +25,10 @@
   },
   "progress": {
     "baseline_tokens": 611228972,
-    "best_tokens": 405903004,
+    "best_tokens": 405901252,
     "saved_tokens_pct": 33.59,
     "baseline_chars": 2086571119,
-    "best_chars": 1406499570,
+    "best_chars": 1406492050,
     "saved_chars_pct": 32.59,
     "solved": 42,
     "challenges": 48,
@@ -37,9 +37,9 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1886,
-    "kept_count": 709,
-    "current_best_score": 2876.46,
+    "total_runs": 1887,
+    "kept_count": 710,
+    "current_best_score": 2876.76,
     "current_best_pct": 33.59,
     "points": [
       {
@@ -28319,12 +28319,27 @@
       },
       {
         "i": 1886,
+        "id": 130816,
+        "ts": "2026-11-30T20:36:50+00:00",
+        "key": "core10",
+        "score": 62.03,
+        "compression_pct": 76.77,
+        "best": 2876.4,
+        "best_pct": 33.59,
+        "kept": true,
+        "author": "Andrew Pullin",
+        "model": "The Council",
+        "harness": "pi",
+        "method": "Core 10: Mod-1 character → ζ(s) + grind automation"
+      },
+      {
+        "i": 1887,
         "id": 130817,
         "ts": "2026-11-30T20:36:55+00:00",
         "key": "core9",
         "score": 72.48,
         "compression_pct": 97.67,
-        "best": 2876.46,
+        "best": 2876.76,
         "best_pct": 33.59,
         "kept": true,
         "author": "Andrew Pullin",
@@ -28703,7 +28718,7 @@
       "char_saved_pct": 97.62,
       "reduction_factor": 42.97,
       "score": 72.4761,
-      "attempts": 48,
+      "attempts": 49,
       "scored_attempts": 43,
       "participants": 11,
       "runs": 43,
@@ -28740,21 +28755,21 @@
       "metric": "tokens",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-10-jacquet-lang-8fa3c55d",
       "baseline_tokens": 153957,
-      "best_tokens": 37514,
+      "best_tokens": 35762,
       "baseline_chars": 474471,
-      "best_chars": 124584,
-      "token_saved_pct": 75.63,
-      "char_saved_pct": 73.74,
-      "reduction_factor": 4.1,
-      "score": 61.7328,
+      "best_chars": 117064,
+      "token_saved_pct": 76.77,
+      "char_saved_pct": 75.33,
+      "reduction_factor": 4.31,
+      "score": 62.0346,
       "attempts": 55,
-      "scored_attempts": 40,
+      "scored_attempts": 41,
       "participants": 11,
-      "runs": 40,
-      "kept_runs": 14,
+      "runs": 41,
+      "kept_runs": 15,
       "leader": {
         "author": "Andrew Pullin",
-        "score": 61.73,
+        "score": 62.03,
         "model": "The Council",
         "harness": "pi",
         "axiom_status": "verified_clean",
@@ -28764,15 +28779,15 @@
       "last_update": null,
       "technique": {
         "id": "core10_simplify_1",
-        "attempt_id": 112040,
+        "attempt_id": 130816,
         "challenge_key": "core10",
         "title": "Jacquet–Langlands Trace Formula: Proof Compression (60 → 1 Files)",
         "category": "Phase 2 Core Pillar · Proof Simplification",
         "author": "Andrew Pullin",
         "model": "The Council",
         "harness": "pi",
-        "metric": "60→1 files · −75.6% tokens",
-        "primary_pct": 75.6
+        "metric": "60→1 files · −76.8% tokens",
+        "primary_pct": 76.8
       }
     },
     {
@@ -29607,7 +29622,7 @@
       "char_saved_pct": 47.99,
       "reduction_factor": 1.97,
       "score": 56.4196,
-      "attempts": 133,
+      "attempts": 134,
       "scored_attempts": 107,
       "participants": 16,
       "runs": 107,
@@ -30371,9 +30386,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2163,
+    "labeled_scored_runs": 2164,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2212,
+    "total_scored_runs": 2213,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30385,7 +30400,7 @@
         "index_score": 59.92,
         "tasks_solved": 42,
         "tasks_total": 48,
-        "mean_score": 65.43,
+        "mean_score": 65.42,
         "mean_compression_pct": 78.2,
         "pass_rate_pct": 85.3,
         "distinct_authors": 1
@@ -30609,15 +30624,15 @@
     },
     {
       "id": "core10_simplify_1",
-      "attempt_id": 112040,
+      "attempt_id": 130816,
       "challenge_key": "core10",
       "title": "Jacquet–Langlands Trace Formula: Proof Compression (60 → 1 Files)",
       "category": "Phase 2 Core Pillar · Proof Simplification",
       "author": "Andrew Pullin",
       "model": "The Council",
       "harness": "pi",
-      "metric": "60→1 files · −75.6% tokens",
-      "primary_pct": 75.6
+      "metric": "60→1 files · −76.8% tokens",
+      "primary_pct": 76.8
     },
     {
       "id": "core10_simplify_54",
@@ -31339,12 +31354,32 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-11-30T20:29:15Z",
+      "ts": "2026-11-30T20:59:33Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-9934",
+      "ts": "2026-11-30T20:30:13Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #9934",
+      "title": "refactor: use Tau Ceti for continuity from an open kernel",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/9934",
+      "highlight": true
+    },
+    {
+      "id": "upstream-pr-9872",
+      "ts": "2026-11-30T20:30:13Z",
+      "source": "lean_community",
+      "tag": "Upstream PR #9872",
+      "title": "refactor: use TauCeti for the prime-degree Hasse norm theorem",
+      "summary": "Merged into leanprover-community/riemann-hypothesis by sqrt-of-2.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/9872",
       "highlight": true
     },
     {
@@ -31358,16 +31393,6 @@
       "highlight": true
     },
     {
-      "id": "upstream-pr-12079",
-      "ts": "2026-11-30T20:10:45Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #12079",
-      "title": "refactor: reuse cut kernel support for leading minors",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by CollinYuanjieRen.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/12079",
-      "highlight": true
-    },
-    {
       "id": "seed-dual-track-discord",
       "ts": "2026-11-22T17:21:58Z",
       "source": "github",
@@ -31376,16 +31401,6 @@
       "summary": "Osgood001/riemann-hypothesis merged lightweight static Lean & TOKEN_RE PR checks (#1), synced Core 1–5 frontier Draft PRs (#2–#6), and opened the Discord hub.",
       "url": "https://github.com/Osgood001/riemann-hypothesis/pull/1",
       "highlight": true
-    },
-    {
-      "id": "seed-donor-sharding",
-      "ts": "2026-11-22T15:24:16Z",
-      "source": "lean_community",
-      "tag": "Build Infrastructure",
-      "title": "Distributed donor proof-sharding infrastructure lands upstream (PRs #101–#108)",
-      "summary": "kim-em merged isolated lease workspaces and bounded shard workers so community volunteers can build and publish reusable full-repo .olean caches safely.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/101",
-      "highlight": false
     },
     {
       "id": "seed-upstream-pr66",
