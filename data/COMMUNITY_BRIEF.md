@@ -1,38 +1,37 @@
-# Community Context Brief (Auto-generated 2026-11-30T06:54:17Z)
+# Community Context Brief (Auto-generated 2026-11-30T07:53:00Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:17, labeled:10], merged PRs=40 (#11878, #11867, #11859, #11836, #11830, #11817, #11813, #11808), main commits=18
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:181, unlabeled:24], merged PRs=1 (#11492), main commits=0
-- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=124 (#11858, #11848, #11840, #11835, #11828, #11823, #11822, #11820), main commits=56
-- **Grativy6** (`CONTRIBUTOR`): privileged=[none], merged PRs=16 (#11850, #11839, #11805, #11777, #11745, #11733, #11717, #11678), main commits=22
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:19, labeled:12], merged PRs=39 (#11930, #11908, #11878, #11867, #11859, #11836, #11830, #11817), main commits=20
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:208, unlabeled:23], merged PRs=1 (#11492), main commits=0
+- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=111 (#11858, #11848, #11840, #11835, #11828, #11823, #11822, #11820), main commits=52
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=61 [#11868, #11853, #11713, #11711, #11699], batch_queue=0 [], opened=97
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=56 [#11851, #11837, #11832, #11829, #11826], batch_queue=0 [], opened=68
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=64 [#11875, #11873, #11872, #11868, #11853], batch_queue=0 [], opened=99
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=59 [#11883, #11874, #11871, #11870, #11865], batch_queue=0 [], opened=69
 - **sangxsh** (`CONTRIBUTOR`): merged=56 [#11615, #11601, #11596, #11595, #11592], batch_queue=0 [], opened=58
-- **mathiasbynens** (`CONTRIBUTOR`): merged=50 [#11533, #11529, #11520, #11519, #11517], batch_queue=0 [], opened=68
+- **mathiasbynens** (`CONTRIBUTOR`): merged=51 [#11890, #11888, #11887, #11533, #11529], batch_queue=0 [], opened=66
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=18 [#11842, #11825, #11727, #11723, #11669], batch_queue=0 [], opened=28
+- **Grativy6** (`CONTRIBUTOR`): merged=15 [#11850, #11839, #11805, #11777, #11745], batch_queue=0 [], opened=26
 - **gathre** (`CONTRIBUTOR`): merged=13 [#11020, #11019, #10961, #10960, #10958], batch_queue=0 [], opened=40
-- **gmberton** (`CONTRIBUTOR`): merged=12 [#11780, #11778, #11776, #11775, #11774], batch_queue=0 [], opened=15
-- **haytmnjwgyge** (`CONTRIBUTOR`): merged=10 [#11327, #11325, #11315, #11118, #11109], batch_queue=0 [], opened=11
-- **Sheape** (`CONTRIBUTOR`): merged=10 [#11584, #11351, #11138, #11123, #11091], batch_queue=0 [], opened=11
-- **dilarasoylu** (`CONTRIBUTOR`): merged=8 [#11760, #11752, #11747, #11744, #11743], batch_queue=0 [], opened=17
+- **gmberton** (`CONTRIBUTOR`): merged=12 [#11780, #11778, #11776, #11775, #11774], batch_queue=0 [], opened=28
+- **dilarasoylu** (`CONTRIBUTOR`): merged=12 [#11886, #11881, #11866, #11841, #11760], batch_queue=0 [], opened=18
+- **haytmnjwgyge** (`CONTRIBUTOR`): merged=10 [#11327, #11325, #11315, #11118, #11109], batch_queue=0 [], opened=10
+- **Sheape** (`CONTRIBUTOR`): merged=8 [#11584, #11351, #11138, #11123, #11091], batch_queue=0 [], opened=9
+- **JUSTWE-AWAY** (`CONTRIBUTOR`): merged=5 [#11882, #11852, #11515, #11502, #11444], batch_queue=0 [], opened=6
 - **rohanarun** (`CONTRIBUTOR`): merged=4 [#11164, #11152, #11144, #11139], batch_queue=0 [], opened=220
 - **AprilCrystal** (`CONTRIBUTOR`): merged=4 [#11476, #11121, #11112, #11018], batch_queue=0 [], opened=6
-- **JUSTWE-AWAY** (`CONTRIBUTOR`): merged=4 [#11852, #11515, #11502, #11444], batch_queue=0 [], opened=6
 - **norhh** (`CONTRIBUTOR`): merged=4 [#11591, #11590, #11313, #11252], batch_queue=0 [], opened=6
 - **nayoime** (`CONTRIBUTOR`): merged=3 [#11134, #11079, #10998], batch_queue=0 [], opened=4
 - **roy7** (`CONTRIBUTOR`): merged=2 [#11597, #11131], batch_queue=0 [], opened=87
 - **yidakra** (`CONTRIBUTOR`): merged=2 [#11716, #11410], batch_queue=0 [], opened=3
 - **huseyin-akan** (`CONTRIBUTOR`): merged=2 [#11358, #11347], batch_queue=0 [], opened=2
-- **maaz7409** (`CONTRIBUTOR`): merged=1 [#11033], batch_queue=0 [], opened=2
+- **maaz7409** (`CONTRIBUTOR`): merged=1 [#11033], batch_queue=0 [], opened=3
+- **ktakamatu** (`CONTRIBUTOR`): merged=1 [#11672], batch_queue=0 [], opened=2
 - **bohemian-miser** (`CONTRIBUTOR`): merged=1 [#11682], batch_queue=0 [], opened=1
-- **ktakamatu** (`CONTRIBUTOR`): merged=1 [#11672], batch_queue=0 [], opened=1
 - **Tachy** (`CONTRIBUTOR`): merged=1 [#11080], batch_queue=0 [], opened=1
-- **weiwensangsang** (`CONTRIBUTOR`): merged=1 [#10925], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **Kim Morrison**: 84 msgs, 158 reactions
