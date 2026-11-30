@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "6557ac566509c053",
-  "updated_at": "2026-12-01T03:33:13.182665+08:00",
+  "revision": "b1b34e46ed18ff91",
+  "updated_at": "2026-12-01T03:56:01.138191+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-11-30T19:34:51Z",
+  "generated_at": "2026-11-30T19:57:50Z",
   "summary": {
     "participants": 124,
     "scored_participants": 99,
     "submissions": 2657,
-    "scored_submissions": 1881,
-    "evaluating": 4,
-    "core_evaluating": 4,
+    "scored_submissions": 1883,
+    "evaluating": 2,
+    "core_evaluating": 2,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -25,10 +25,10 @@
   },
   "progress": {
     "baseline_tokens": 611228972,
-    "best_tokens": 405905562,
+    "best_tokens": 405905195,
     "saved_tokens_pct": 33.59,
     "baseline_chars": 2086571119,
-    "best_chars": 1406506792,
+    "best_chars": 1406505750,
     "saved_chars_pct": 32.59,
     "solved": 42,
     "challenges": 48,
@@ -37,9 +37,9 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1880,
-    "kept_count": 706,
-    "current_best_score": 2875.85,
+    "total_runs": 1882,
+    "kept_count": 707,
+    "current_best_score": 2875.93,
     "current_best_pct": 33.59,
     "points": [
       {
@@ -28241,6 +28241,36 @@
         "model": null,
         "harness": "Claude Code",
         "method": null
+      },
+      {
+        "i": 1881,
+        "id": 130780,
+        "ts": "2026-11-30T19:13:05+00:00",
+        "key": "core27",
+        "score": 69.94,
+        "compression_pct": 95.28,
+        "best": 2875.93,
+        "best_pct": 33.59,
+        "kept": true,
+        "author": "Andrew Pullin",
+        "model": "The Council",
+        "harness": "pi",
+        "method": "Core 27 · Fast: grind automation (−95%)"
+      },
+      {
+        "i": 1882,
+        "id": 130785,
+        "ts": "2026-11-30T19:24:15+00:00",
+        "key": "core28",
+        "score": 69.78,
+        "compression_pct": 95.09,
+        "best": 2875.93,
+        "best_pct": 33.59,
+        "kept": false,
+        "author": "Daniel Ferrara",
+        "model": "Claude Opus, Codex, RH edit transformers",
+        "harness": "Claude Code, Codex, Lean 4.33.1",
+        "method": null
       }
     ]
   },
@@ -29290,21 +29320,21 @@
       "metric": "tokens",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-fast-sub-pillar-27-tale-coh-2fe2e505",
       "baseline_tokens": 380133,
-      "best_tokens": 18299,
+      "best_tokens": 17932,
       "baseline_chars": 1308094,
-      "best_chars": 59218,
-      "token_saved_pct": 95.19,
-      "char_saved_pct": 95.47,
-      "reduction_factor": 20.77,
-      "score": 69.8569,
+      "best_chars": 58176,
+      "token_saved_pct": 95.28,
+      "char_saved_pct": 95.55,
+      "reduction_factor": 21.2,
+      "score": 69.9366,
       "attempts": 40,
-      "scored_attempts": 30,
+      "scored_attempts": 31,
       "participants": 12,
-      "runs": 30,
-      "kept_runs": 18,
+      "runs": 31,
+      "kept_runs": 19,
       "leader": {
         "author": "Andrew Pullin",
-        "score": 69.86,
+        "score": 69.94,
         "model": "The Council",
         "harness": "pi",
         "axiom_status": "verified_clean",
@@ -29314,15 +29344,15 @@
       "last_update": null,
       "technique": {
         "id": "core27_simplify_1",
-        "attempt_id": 114029,
+        "attempt_id": 130780,
         "challenge_key": "core27",
         "title": "Étale Integral Surjective Descent: Proof Compression (363 → 1 Files)",
         "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
         "author": "Andrew Pullin",
         "model": "The Council",
         "harness": "pi",
-        "metric": "363→1 files · −95.2% tokens",
-        "primary_pct": 95.2
+        "metric": "363→1 files · −95.3% tokens",
+        "primary_pct": 95.3
       }
     },
     {
@@ -29342,9 +29372,9 @@
       "reduction_factor": 20.94,
       "score": 69.8879,
       "attempts": 111,
-      "scored_attempts": 105,
+      "scored_attempts": 106,
       "participants": 10,
-      "runs": 105,
+      "runs": 106,
       "kept_runs": 63,
       "leader": {
         "author": "Andrew Pullin",
@@ -30281,9 +30311,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2156,
+    "labeled_scored_runs": 2158,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2205,
+    "total_scored_runs": 2207,
     "pairs_total": 74,
     "top_pairs": [
       {
@@ -30292,10 +30322,10 @@
         "model": "The Council",
         "harness": "pi",
         "provider": "other",
-        "index_score": 59.9,
+        "index_score": 59.91,
         "tasks_solved": 42,
         "tasks_total": 48,
-        "mean_score": 65.39,
+        "mean_score": 65.4,
         "mean_compression_pct": 78.1,
         "pass_rate_pct": 85.4,
         "distinct_authors": 1
@@ -30747,15 +30777,15 @@
     },
     {
       "id": "core27_simplify_1",
-      "attempt_id": 114029,
+      "attempt_id": 130780,
       "challenge_key": "core27",
       "title": "Étale Integral Surjective Descent: Proof Compression (363 → 1 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Andrew Pullin",
       "model": "The Council",
       "harness": "pi",
-      "metric": "363→1 files · −95.2% tokens",
-      "primary_pct": 95.2
+      "metric": "363→1 files · −95.3% tokens",
+      "primary_pct": 95.3
     },
     {
       "id": "core27_simplify_314",
@@ -30783,15 +30813,15 @@
     },
     {
       "id": "core28_simplify_6",
-      "attempt_id": 130440,
+      "attempt_id": 130785,
       "challenge_key": "core28",
       "title": "Unitary Fundamental Domain Bound: Proof Compression (408 → 6 Files)",
       "category": "Phase 3.5 Fast Sub-Pillar · Proof Simplification",
       "author": "Daniel Ferrara",
       "model": "Claude Opus, Codex, RH edit transformers",
       "harness": "Claude Code, Codex, Lean 4.33.1",
-      "metric": "408→6 files · −95.0% tokens",
-      "primary_pct": 95.0
+      "metric": "408→6 files · −95.1% tokens",
+      "primary_pct": 95.1
     },
     {
       "id": "core29_simplify_1",
