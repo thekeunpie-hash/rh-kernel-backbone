@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-11-30T18:34:31Z)
+# Community Context Brief (Auto-generated 2026-11-30T19:34:36Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:22, labeled:16], merged PRs=45 (#12076, #12064, #12054, #12048, #12046, #12025, #12007, #11997), main commits=26
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:176, unlabeled:37], merged PRs=1 (#11492), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:21, labeled:15], merged PRs=45 (#12136, #12076, #12064, #12054, #12048, #12046, #12025, #12007), main commits=26
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:176, unlabeled:33], merged PRs=1 (#11492), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=101 [#12004, #12003, #12000, #11993, #11992], batch_queue=0 [], opened=143
-- **alkor2000** (`CONTRIBUTOR`): merged=89 [#12015, #12012, #12011, #12005, #11987], batch_queue=0 [], opened=152
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=75 [#12061, #12056, #12055, #12053, #12052], batch_queue=0 [], opened=85
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=101 [#12004, #12003, #12000, #11993, #11992], batch_queue=0 [], opened=150
+- **alkor2000** (`CONTRIBUTOR`): merged=90 [#12077, #12074, #12072, #12015, #12012], batch_queue=0 [], opened=154
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=76 [#12075, #12073, #12061, #12056, #12055], batch_queue=0 [], opened=86
 - **mathiasbynens** (`CONTRIBUTOR`): merged=37 [#11900, #11899, #11898, #11897, #11896], batch_queue=0 [], opened=50
 - **gmberton** (`CONTRIBUTOR`): merged=21 [#11923, #11922, #11921, #11917, #11915], batch_queue=0 [], opened=28
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=17 [#11998, #11953, #11942, #11940, #11842], batch_queue=0 [], opened=29
@@ -20,22 +20,21 @@
 - **norhh** (`CONTRIBUTOR`): merged=6 [#11763, #11746, #11591, #11590, #11313], batch_queue=0 [], opened=6
 - **JUSTWE-AWAY** (`CONTRIBUTOR`): merged=5 [#11882, #11852, #11515, #11502, #11444], batch_queue=0 [], opened=6
 - **ktakamatu** (`CONTRIBUTOR`): merged=5 [#12049, #12045, #11967, #11933, #11672], batch_queue=0 [], opened=5
-- **rohanarun** (`CONTRIBUTOR`): merged=4 [#11164, #11152, #11144, #11139], batch_queue=0 [], opened=223
 - **haytmnjwgyge** (`CONTRIBUTOR`): merged=3 [#11327, #11325, #11315], batch_queue=0 [], opened=3
 - **maaz7409** (`CONTRIBUTOR`): merged=3 [#11973, #11938, #11929], batch_queue=0 [], opened=3
-- **Sheape** (`CONTRIBUTOR`): merged=3 [#11584, #11351, #11138], batch_queue=0 [], opened=3
-- **roy7** (`CONTRIBUTOR`): merged=2 [#11597, #11131], batch_queue=0 [], opened=86
+- **rohanarun** (`CONTRIBUTOR`): merged=2 [#11164, #11152], batch_queue=0 [], opened=215
 - **yidakra** (`CONTRIBUTOR`): merged=2 [#11716, #11410], batch_queue=0 [], opened=3
 - **huseyin-akan** (`CONTRIBUTOR`): merged=2 [#11358, #11347], batch_queue=0 [], opened=2
+- **Sheape** (`CONTRIBUTOR`): merged=2 [#11584, #11351], batch_queue=0 [], opened=2
+- **roy7** (`CONTRIBUTOR`): merged=1 [#11597], batch_queue=0 [], opened=85
 - **AprilCrystal** (`CONTRIBUTOR`): merged=1 [#11476], batch_queue=0 [], opened=3
 - **bohemian-miser** (`CONTRIBUTOR`): merged=1 [#11682], batch_queue=0 [], opened=1
-- **nayoime** (`CONTRIBUTOR`): merged=1 [#11134], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **Kim Morrison**: 81 msgs, 118 reactions
-- **David Loeffler**: 58 msgs, 104 reactions
+- **David Loeffler**: 59 msgs, 107 reactions
 - **Riccardo Brasca**: 34 msgs, 68 reactions
-- **Jonathan Roy**: 267 msgs, 52 reactions
+- **Jonathan Roy**: 268 msgs, 52 reactions
 - **Thomas Murrills**: 29 msgs, 40 reactions
 - **David Michael Roberts**: 14 msgs, 33 reactions
 - **Andrew Sutherland**: 5 msgs, 32 reactions
