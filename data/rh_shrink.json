@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 148,
+  "commits_measured": 149,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "dbb25ecf7b0c7ddb2f7ee5c49069149b07b53cff",
-    "date": "2026-11-30T01:21:43Z",
-    "subject": "Merge pull request #11758 from leanprover-community/batch/m123-on-main",
-    "pr": 11758,
+    "sha": "42f7c24e0276d1bebc0fb0cbf7d54bca71b9269e",
+    "date": "2026-11-30T01:36:02Z",
+    "subject": "Merge pull request #11764 from leanprover-community/batch/m124-on-main",
+    "pr": 11764,
     "files": 806,
-    "lines": 479889,
-    "code": 296094,
-    "theorems": 17953,
+    "lines": 479880,
+    "code": 296090,
+    "theorems": 17952,
     "defs": 5605,
     "imports": 4506,
     "heartbeats": 0,
     "repeats": 60,
-    "statements": 17406
+    "statements": 17405
   },
   "code_left_pct": 99.31,
-  "code_removed": 2066,
+  "code_removed": 2070,
   "recent_changes": [
+    {
+      "sha": "42f7c24e0276d1bebc0fb0cbf7d54bca71b9269e",
+      "date": "2026-11-30T01:36:02Z",
+      "subject": "Merge pull request #11764 from leanprover-community/batch/m124-on-main",
+      "pr": 11764,
+      "code": 296090,
+      "code_delta": -4,
+      "theorems_delta": -1
+    },
     {
       "sha": "dbb25ecf7b0c7ddb2f7ee5c49069149b07b53cff",
       "date": "2026-11-30T01:21:43Z",
@@ -138,15 +147,6 @@
       "code": 296234,
       "code_delta": -32,
       "theorems_delta": 1
-    },
-    {
-      "sha": "57f226f2836f0ae52baf2ec349daec5e0f8e328a",
-      "date": "2026-11-29T16:08:18Z",
-      "subject": "Merge pull request #11367 from leanprover-community/batch/m112-on-main",
-      "pr": 11367,
-      "code": 296266,
-      "code_delta": 196,
-      "theorems_delta": 19
     }
   ],
   "series": [
@@ -741,6 +741,10 @@
     [
       "2026-11-30T01:21:43Z",
       296094
+    ],
+    [
+      "2026-11-30T01:36:02Z",
+      296090
     ]
   ]
 }
