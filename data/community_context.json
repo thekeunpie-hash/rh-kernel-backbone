@@ -1,10 +1,16 @@
 {
-  "generated_at": "2026-11-30T12:04:49Z",
+  "generated_at": "2026-11-30T13:04:45Z",
   "github": {
     "CollinYuanjieRen": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 12022,
+          "title": "refactor: evaluate the congruence determinant as a matrix",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 12017,
           "title": "refactor: conjugate the Bessel kernel row identity directly",
@@ -937,10 +943,1401 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
+    "rohanarun": {
+      "association": "CONTRIBUTOR",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 12021,
+          "title": "refactor(Lib/Weil/Periods): use simp only for eichlerMap in BesselIntegral",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11640,
+          "title": "refactor(Lib/Weil/Periods): fuse gradeOf_stringReversal in h_iso of BesselIntegral",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11639,
+          "title": "refactor(Lib/General/Algebra): clarify hunit determinant step in multivariate_hensel",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11638,
+          "title": "refactor(Lib/Weil/Periods): chain one_apply rewrite in BesselIntegral",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11636,
+          "title": "refactor(New/UpperBound/Seesaw): use simp only and ext1 in LatticeSplitsAt.conj",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11493,
+          "title": "refactor(New/Appendix/DiscreteSeries/Localization): fold h_shift into simp only",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11491,
+          "title": "refactor(New/UpperBound/Seesaw): use simpa in h_piM_mul_star in LevelIdeles",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11490,
+          "title": "refactor(Lib/Weil/Periods): fuse gradeOf_stringReversal in h_orth of BesselIntegral",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11486,
+          "title": "refactor(Lib/Weil/Periods): fuse ha and simp in second branch",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11485,
+          "title": "refactor(Lib/General/Algebra): split interpolation rewrites in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11474,
+          "title": "refactor(Lib/Weil/Periods): fuse gradeOf_stringReversal and omega",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11473,
+          "title": "refactor(New/Determinant/AuxiliaryForms): fuse natAbs rewrite in RegularParameters",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11472,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simpa only in h_diff",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11449,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): compact hL in unit steps",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11448,
+          "title": "refactor(Lib/Adelic/TraceFormula): drop unused h_diag in forall_entries",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11443,
+          "title": "refactor(Lib/Adelic/AutomorphicForms): drop redundant hc in exists_le_rev_and_mul_rev_lt",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11441,
+          "title": "refactor(Lib/GaloisRep/BaseChange): tighten both simp calls after hypothesis necessity check",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11434,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse gamma rewrites into simp only",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11430,
+          "title": "refactor(New/UpperBound/Size): use simp only in localPrimeSum_eq_tsum",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11429,
+          "title": "refactor(Lib/Weil/Periods): remove redundant hm from besselRow_mul_of_mem_unipotent",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11428,
+          "title": "refactor(Lib/GaloisRep/BaseChange): tighten both simp calls to simp only in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11425,
+          "title": "refactor(Lib/Weil/Periods): use simp only in h_x of besselRow_eq_of_ratCoordMatrix_eq_eichlerMap",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11407,
+          "title": "refactor(Lib/General/Algebra): split product positivity bullets in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11406,
+          "title": "refactor(Lib/General/Algebra): inline h_dvd into choose! in SeriesBounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11403,
+          "title": "refactor(New/OneLift/HeckeValues/PeriodAtOne): combine rewrites into simp only",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11402,
+          "title": "refactor(Lib/General/Algebra): apply smul_eq_C_mul inside mul_left subgoal",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11401,
+          "title": "refactor(Lib/General/Algebra): separate sum_neg_distrib in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11400,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simp only in zero branch",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11396,
+          "title": "refactor(New/Reduction): combine simp only and sum rewrite in PrimeSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11395,
+          "title": "refactor(New/UpperBound/Seesaw): fuse rw and exact in mulVec_mem_of_homogeneous",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11394,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse linarith in h_disc",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11393,
+          "title": "refactor(New/Derivatives/Vacuum): use simp only in norm_jet_jetSeries_le_pow",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11392,
+          "title": "refactor(Lib/General/Algebra): deduplicate range_comp in mem_rename_range_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11391,
+          "title": "refactor(Lib/General/Algebra): combine Lagrange sum steps in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11390,
+          "title": "refactor(Lib/GaloisRep/BaseChange): combine adeleMap_id into simp only in adeleMap_pow_finrank_eq_one",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11389,
+          "title": "refactor(Lib/DiscreteSeries/Haar): combine simp only and rw in TotalMass",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11386,
+          "title": "refactor(New/UpperBound/Seesaw): combine simp only in smul_mem_cutPoints_iff",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11385,
+          "title": "refactor(Lib/General/Algebra): drop redundant type annotation on obtain ⟨e⟩",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11384,
+          "title": "refactor(Lib/DiscreteSeries/Haar): combine simp only and rw in GramCoordinates",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11382,
+          "title": "refactor(Lib/General/Algebra): unfold S via dsimp only in SharpMinors",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11381,
+          "title": "refactor(New/UpperBound/Objects): use simp only in rank_insert",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11380,
+          "title": "refactor(Lib/General/Algebra): simplify h_deg in exists_pow_sub_mul_eq",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11379,
+          "title": "refactor(Lib/Cohomology/PointClass): combine simp only and rw in hw1",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11378,
+          "title": "refactor(Lib/DiscreteSeries/Character): combine simp only and rw in MultiplicityOrbitalIntegral",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11377,
+          "title": "refactor(Lib/Weil/Periods): simplify inj step in exists_equiv_constTerm_eq_theta_slice",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11376,
+          "title": "refactor(New/OneLift/FalseLifts/PeriodsOfFalseLifts): use dsimp only in h_kernel",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11375,
+          "title": "refactor(Lib/Adelic/TraceFormula): combine simp only and integral swap in geometricSide_coe_finset",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11374,
+          "title": "refactor(Lib/Adelic/TraceFormula): combine simp only and rw in ChangingSigns",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11373,
+          "title": "refactor(Lib/General/Algebra): fold index rewrites into simpa only in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11372,
+          "title": "refactor(Lib/General/NumberTheory): condense contradiction step in norm_eq_one_of_pow_eq_self_of_dvd",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11371,
+          "title": "refactor(New/UpperBound/Seesaw): fuse rw and exact in idem_smul_sub_stringProj_mem",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11370,
+          "title": "refactor(New/UpperBound/Divisibility): use simp only in hb_fix of upOperator_mem_sourceForm",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11369,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse exp_neg and field in Tauberian",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11368,
+          "title": "refactor(Lib/GaloisRep/BaseChange): combine or_comm into simp only in star_mem_placesAbove",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11366,
+          "title": "refactor(New/Determinant/Twist): clarify turnRatio product bounds in exists_span_isAuxiliaryForm_eq_top",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11365,
+          "title": "refactor(New/Spanning/RemainingTerms): clarify fiber sum bound in tsum_le_tsum_mul_of_encard_le",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11341,
+          "title": "refactor(New/Appendix/DiscreteSeries/Positions): combine rewrites into simp only",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11340,
+          "title": "refactor(New/OneLift/FalseLifts/HyperbolicPlaneStep): combine rewrites into simp only",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11338,
+          "title": "refactor(Lib/Adelic/TraceFormula): use simpa only in posDef_mul_interpolate_iff",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11337,
+          "title": "refactor(New/UpperBound/Objects): use simp only for levelTrace_apply in PoincareMap",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11336,
+          "title": "refactor(New/UpperBound/Seesaw): clarify mem_levelOf_bot equivalence step in GluedLevel",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11335,
+          "title": "refactor(Lib/GaloisRep/BaseChange): restrict function bullet to simp only in heckeFun_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11334,
+          "title": "refactor(New/Spanning/RemainingTerms): combine simp only and rw in h_maps",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11333,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse sqrt bound and variance rewrite",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11332,
+          "title": "refactor(Lib/General/Algebra): rewrite nodalWeight before grind in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11331,
+          "title": "refactor(Lib/General/NumberTheory): use rcases in length_eq_top_of_infinite",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11330,
+          "title": "refactor(Lib/Weil/Periods): format simp only in tsum_integral_classTerm_agreeingClasses",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11329,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat): combine simp only and rw in BigCell",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11323,
+          "title": "refactor(New/OneLift/ComparisonOperator/ProductsSpan): combine rewrites into simp only",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11322,
+          "title": "refactor(New/UpperBound/Objects): use simp only for lift_sub cancellation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11321,
+          "title": "refactor(Lib/ClassField/HeckeL): combine simp only and rw in ContinuationAtOne",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11320,
+          "title": "refactor(New/UpperBound/Divisibility): clarify matrix entry bound in integralFormsAt_one_le",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11319,
+          "title": "refactor(Lib/GaloisRep/BaseChange): tighten both bullets to simp only in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11318,
+          "title": "refactor(Lib/General/Algebra): compact iff direction projections in ValuativeIntegrality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11317,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simp only in h_norm",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11316,
+          "title": "refactor(Lib/General/NumberTheory): fold addVal_pow step in addVal_ell_le_finrank",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11314,
+          "title": "refactor(Lib/General/Algebra): use simp only for neg_sub in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11309,
+          "title": "refactor(Lib/Adelic/TraceFormula): simplify support finiteness in LineDeterminant",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11308,
+          "title": "refactor(New/OneLift/HeckeValues/TwistedValueHeights): combine sum_comm into simp only",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11307,
+          "title": "refactor(Lib/Weil/Periods): use simp only in phase step of constTerm_congr_rat",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11306,
+          "title": "refactor(Lib/General/NumberTheory): combine rw and exact in one_le_rootDiscr",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11305,
+          "title": "refactor(Lib/GaloisRep/BaseChange): use simp only with heckeFun_eq_sum_toFinset, hT, hF in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11304,
+          "title": "refactor(Lib/Adelic/TraceFormula): close coe_offAction_apply with exact asAlgebraHom_mapDomain",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11303,
+          "title": "refactor(Lib/ClassField/HeckeCharacter): combine rw into simp only in HasWeight.mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11302,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): tighten positivity proof in h_log",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11301,
+          "title": "refactor(Lib/Cohomology/Etale): combine simp only and rw in FilteredLimits",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11300,
+          "title": "refactor(New/Determinant/Exchange): clarify rank-zero datum step in pairTheta_of_isEmpty",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11298,
+          "title": "refactor(Lib/General/Algebra): separate map composition in relLength_comap",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11297,
+          "title": "refactor(Lib/General/NumberTheory): fold geometric sum map step in CoefficientInclusion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11296,
+          "title": "refactor(Lib/Weil/Periods): use simp only in thetaTerm_mul_ratEmbed_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11295,
+          "title": "refactor(Lib/GaloisRep/BaseChange): use simp only with hF, heckeFun_eq_sum_toFinset, hT in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11294,
+          "title": "refactor(Lib/ClassField/GaloisCohomology): combine simp only and rw in π₁",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11293,
+          "title": "refactor(Lib/Adelic/QuotientMeasure): combine simp only and lintegral_tsum in IwasawaUnfolding",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11292,
+          "title": "refactor(New/Reduction/Lattices): unfold IsOntoUpToColength via simp only in prod",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11291,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simp only in h_norm",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11290,
+          "title": "refactor(Lib/Adelic/TraceFormula): inline unit character rewrite in CoprimeFactors",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11288,
+          "title": "refactor(Lib/Adelic/Hecke): combine simp only and rw in classSum_conj",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11287,
+          "title": "refactor(Lib/General/Algebra): clarify valuation subring integral closure step",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11286,
+          "title": "refactor(Lib/General/Algebra): simplify h_top branch in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11285,
+          "title": "refactor(Lib/General/NumberTheory): use Nat.lcm_pos in totient_mul_totient_le_finrank",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11284,
+          "title": "refactor(New/UpperBound/Divisibility): combine simp only in exists_mul_dualPointN_mem_integralAbove",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11283,
+          "title": "refactor(Lib/GaloisRep/BaseChange): order simp only lemmas in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11282,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse nlinarith in h_exp_le",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11281,
+          "title": "refactor(Lib/Weil/Periods): use apply in J_inv_eq_gradedGram in Grading",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11280,
+          "title": "refactor(New/Derivatives/FormalGroup): use simp only in h_rescale of rescale_mem_multiSeriesRing",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11279,
+          "title": "refactor(New/OneLift/ComparisonOperator/ThreeExchanges): simplify bilinear sum step",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11278,
+          "title": "refactor(Lib/Adelic/TraceFormula): prove commute directly in LevelCut",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11277,
+          "title": "refactor(Lib/General/Algebra): clarify integral closure step in ValuativeIntegrality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11276,
+          "title": "refactor(New/UpperBound/Seesaw): use ext before omega in eq_of_eq_rev",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11275,
+          "title": "refactor(Lib/General/NumberTheory): simplify h_le in isCMField_intermediateField",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11274,
+          "title": "refactor(Lib/Weil/Periods): use simp only in h_col in PointLattice",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11273,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simp only in h_succ",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11272,
+          "title": "refactor(New/Derivatives/Vacuum): combine rw and simp only in jet_jetSeries_of_isHomogeneous",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11271,
+          "title": "refactor(Lib/Adelic/AutomorphicForms): combine simp only and rw in sum_deltaForm_apply_rep",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11270,
+          "title": "refactor(Lib/GaloisRep/BaseChange): use simp only with hT in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11269,
+          "title": "refactor(Lib/General/NumberTheory): simplify h_le in isCMField_intermediateField",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11268,
+          "title": "refactor(New/Spanning/Unfolding): combine simp only and prod_comm in prod_frameMass_eq_mul_prod",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11267,
+          "title": "refactor(Lib/General/Groups): combine character norm bound in CharacterTheory",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11266,
+          "title": "refactor(Lib/General/Algebra): name reversed sign bound in ResidueSums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11265,
+          "title": "refactor(New/Determinant/Norms): rewrite basis expansion directly in gramForm_vectorKernel",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11264,
+          "title": "refactor(Lib/Weil/Periods): use simp only in sourceFn_inclX in Equivariant",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11263,
+          "title": "refactor(Lib/GaloisRep/BaseChange): restrict function simp to simp only in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11262,
+          "title": "refactor(Lib/General/NumberTheory): simplify two_ne step in FrobeniusOrbits",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11261,
+          "title": "refactor(Lib/Adelic/TraceFormula): combine simp only and rw in sum_coeff_tupleIdem_radicalHom",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11260,
+          "title": "refactor(New/Reduction): fold error budget step into calc bound in star_inequality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11259,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse integral_const_mul and gcongr",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11258,
+          "title": "refactor(New/OneLift/ComparisonOperator/GluingMaps): combine sum_comm into simp only",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11257,
+          "title": "refactor(Lib/GaloisRep/BaseChange): tighten operator simp to simp only in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11256,
+          "title": "refactor(New/Determinant/Chain): clarify blockTriangularGroup cardinality step in TriangleNorms",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11255,
+          "title": "refactor(Lib/CM/Integrality): combine simp only and rw in translateHeight_pow_four_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11254,
+          "title": "refactor(Lib/SiegelWeil/RallisInner): combine simp only and rw in summable_norm_vacuumCoeff",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11253,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse centering rewrite in Tauberian",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11251,
+          "title": "refactor(Lib/Adelic/TraceFormula): combine nested refine in CuspidalComparison",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11250,
+          "title": "refactor(New/UpperBound/Seesaw): split zero simplification in NeighbourVacuum",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11249,
+          "title": "refactor(Lib/General/Groups): call integrable_of_hasCompactSupport directly",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11248,
+          "title": "refactor(Lib/General/Algebra): compact iff direction projections in ValuativeIntegrality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11247,
+          "title": "refactor(Lib/Adelic/Adeles): combine simp only and integral swap in StrongApproximation",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11246,
+          "title": "refactor(Lib/Weil/Periods): use exact rw in hJ'_deg in GradedLattice",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11245,
+          "title": "refactor(Lib/Adelic/AutomorphicForms): use Finset.prod_le_prod in prod_opNorm_mul_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11244,
+          "title": "refactor(Lib/GaloisRep/BaseChange): apply hT v via congrArg after simp only in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11243,
+          "title": "refactor(New/OneLift/HeckeValues): clarify insert prime split in residueDatum_singleton_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11242,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse rewrites in hvar",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11240,
+          "title": "refactor(Lib/General/NumberTheory): simplify square cardinality step in card_selfAdjoint",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11239,
+          "title": "refactor(Lib/General/NumberTheory): combine contradiction step in norm_eq_one",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11238,
+          "title": "refactor(Lib/General/NumberTheory): combine length rewrites in CoefficientRings",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11237,
+          "title": "refactor(Lib/GaloisRep/Main/SeedRepresentation): clarify safe place filter step",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11235,
+          "title": "refactor(Lib/Adelic/TraceFormula): simplify sphericalMean_eq_self in LineStabiliser",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11234,
+          "title": "refactor(Lib/ClassField/HeckeCharacter): separate mod-two index step in spaceChar_rankTwist_eq_ite",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11233,
+          "title": "refactor(Lib/GaloisRep/BaseChange): add explicit ext on operator goal in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11232,
+          "title": "refactor(New/Appendix/DiscreteSeries): name PSD factor hypothesis in exists_unitary_mul_posSemidef",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11231,
+          "title": "refactor(Lib/General/NumberTheory): simplify gaussVal_mul proof in GaussValuation",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11230,
+          "title": "refactor(New/UpperBound/Kernels): use angle-bracket pair in blockSumOne_mem_integralAbove",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11229,
+          "title": "refactor(Lib/Weil/Periods): format h_factor in StringPowers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11228,
+          "title": "refactor(Lib/Adelic/TraceFormula): simplify inverse step in orthogonal_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11227,
+          "title": "refactor(Lib/Adelic/TraceFormula): use funext in IsSmoothRep translate",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11225,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify gamma integrand rewrites",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11221,
+          "title": "refactor(Lib/Adelic/TraceFormula): clarify split-place invariance in convIndicator_offPlace",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11220,
+          "title": "refactor(Lib/General/NumberTheory): fold mul_pow rewrite into bound in classNumber_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11219,
+          "title": "refactor(New/UpperBound/Divisibility): chain clog_le_of_le_pow in MarkedPrimes",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11218,
+          "title": "refactor(Lib/Weil/Periods): clarify fst_mem_besselReal in RealAndFinitePoints",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11217,
+          "title": "refactor(New/OneLift/ComparisonOperator): rewrite determinant product directly in twoSidedSubst_stackedDetProd",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11216,
+          "title": "refactor(Lib/General/Algebra): compact iff direction projections in ValuativeIntegrality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11215,
+          "title": "refactor(New/UpperBound/Objects): wrap long change line in Parameters",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11214,
+          "title": "refactor(Lib/Adelic/TraceFormula): extract Units.val in modularCharacter idempotence",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11212,
+          "title": "refactor(Lib/GaloisRep/BaseChange): rewrite hφ and ext g in heckeFun_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11211,
+          "title": "refactor(Lib/Cohomology/ProjectiveLine/TiltedLineFormula): clarify root unit step",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11210,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): clarify variance bound in Tauberian",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11208,
+          "title": "refactor(Lib/Analytic): clarify nonvanishing Euler product step in ZeroSymmetry",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11207,
+          "title": "refactor(New/UpperBound/Size): separate sum integrality step in card_stdClasses_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11206,
+          "title": "refactor(Lib/Analytic): separate induced character equality in ZeroSymmetry",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11205,
+          "title": "refactor(Lib/CM): chain vanishing step in mul_t_mem_of_conj_isogeny_mul_t_mem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11203,
+          "title": "refactor(Lib/General/NumberTheory): condense gcongr branches in classNumber_le",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11202,
+          "title": "refactor(Lib/Adelic/AutomorphicForms): wrap h_int simpa in Basic",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11201,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify local step in Tauberian",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11200,
+          "title": "refactor(Lib/GaloisRep/BaseChange): rewrite T v with hT v before simp in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11199,
+          "title": "refactor(Lib/Weil/Periods): format hom_J_eq_zero h_entry in ConstantTerm",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11198,
+          "title": "refactor(New/UpperBound/Seesaw): rewrite unit product directly in v_gradingY_genericConst_eq_ideleA_mul_star",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11196,
+          "title": "refactor(Lib/Adelic/TraceFormula): inline coset membership step in OffPlace",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11195,
+          "title": "refactor(New/Derivatives/Vacuum/ShortVectors): clarify prime factor decomposition",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11192,
+          "title": "refactor(Lib/General/Algebra): clarify sign positivity step in derivative_nodal_sign_of_strictAnti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11191,
+          "title": "refactor(Lib/Analytic): separate induced character equality in ZeroSymmetry",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11190,
+          "title": "refactor(Lib/Weil/Periods): simplify term_smul in Unfolding",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11189,
+          "title": "refactor(Lib/General/NumberTheory): chain index divisibility in LatticeCovolumes",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11188,
+          "title": "refactor(Lib/Adelic/AutomorphicForms): remove unused h_cont in toAlgFormFun_ofAlgForm",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11187,
+          "title": "refactor(Lib/Adelic/Witt): structure exists_hasLeftInv_colSpan_eq goals",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11186,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): compact ratio bound in Tauberian",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11185,
+          "title": "refactor(New/UpperBound/Seesaw): clarify lattice and off-place steps in conj_scalarFin_mem",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11184,
+          "title": "refactor(Lib/GaloisRep/BaseChange): use simp only with hT in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11181,
+          "title": "refactor(Lib/Analytic): separate induced character equality in ZeroSymmetry",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11180,
+          "title": "refactor(Lib/Weil/Periods): simplify componentOn congruence in LatticeBounds",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11179,
+          "title": "refactor(Lib/GaloisRep/BaseChange): separate restriction expansion before hT simp in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11178,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify gain step in Tauberian",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11177,
+          "title": "refactor(New/UpperBound/Objects): make right-translation invariance explicit in integral_levelTrace_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11176,
+          "title": "refactor(Lib/GaloisRep/Hilbert90/UnitaryGroups): rewrite with commute_iff_eq",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11175,
+          "title": "refactor(Lib/General/Algebra): rewrite nodalWeight before grinding in ResidueSums",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11174,
+          "title": "refactor(Lib/General/NumberTheory): simplify norm bound in SUnitsAndClassNumber",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11173,
+          "title": "refactor(Lib/Adelic/TraceFormula): streamline norm_mul_inv_sub_one_le bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11172,
+          "title": "doc(Lib/Adelic/Reduction): add docstring for Core.isCompact_unitBoxGL in FiniteVolume",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11171,
+          "title": "refactor(New/UpperBound/Seesaw): simplify matrix steps in GluedLevel",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11166,
+          "title": "refactor(Lib/ClassField/GreenbergWiles): simplify invariants cardinality in RelationClasses",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 11165,
+          "title": "refactor(New/UpperBound/Divisibility): wrap simp list in ValuationAtLevel",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11164,
+          "title": "refactor(New/Determinant/AuxiliaryForms): name intermediate hypotheses in exists_isHCParam_of_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11163,
+          "title": "refactor(Lib/Weil/MixedModel/RealTheta): simplify real bicharacter step",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11162,
+          "title": "refactor(New/UpperBound/Seesaw): simplify calc and coercion steps in LevelIdeles",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11161,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify H bounds in Tauberian",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11160,
+          "title": "refactor(Lib/General/NumberTheory): simplify gaussVal_mul proof in GaussValuation",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11159,
+          "title": "refactor(Lib/GaloisRep/BaseChange): rewrite T v before simp in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11155,
+          "title": "refactor(Lib/GLn/Branching/IntegralMap): clarify block factorization step",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11154,
+          "title": "refactor(Lib/Adelic/Adeles): wrap long simp line in LocalFactors",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11152,
+          "title": "refactor(Lib/General/Groups): streamline cardinality rewrite in IndexOfProduct",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11151,
+          "title": "refactor(Lib/Adelic/TraceFormula): simplify product norm bound in Stretch",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11150,
+          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify right_edge bound",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11149,
+          "title": "refactor(Lib/Adelic/TraceFormula): simplify coset equivalence in LineCount",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11147,
+          "title": "refactor(Lib/Adelic/TraceFormula): simplify majorant_le_pow_mul step",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11146,
+          "title": "refactor(Lib/General/NumberTheory): drop redundant rewrite target in LargeResidueField",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11145,
+          "title": "refactor(New/UpperBound/Objects): factor unramified character in liftKernel_omega_scaling",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11144,
+          "title": "refactor(Lib/General/Algebra): name uncountability of ℂ in exists_ringHom_complex_extend",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11143,
+          "title": "refactor(Lib/GaloisRep/BaseChange): rewrite outer equalities before simp in heckeFun_mul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11142,
+          "title": "refactor(Lib/General/Algebra): simplify Lagrange sum rewrite in ResidueSums",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11140,
+          "title": "refactor(New/UpperBound/Seesaw): simplify proof steps in Cut",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11139,
+          "title": "refactor(Lib/Weil/Periods): simplify unitriangular sum proof in BesselIntegral",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 11164,
+          "title": "refactor(New/Determinant/AuxiliaryForms): name intermediate hypotheses in exists_isHCParam_of_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11152,
+          "title": "refactor(Lib/General/Groups): streamline cardinality rewrite in IndexOfProduct",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11144,
+          "title": "refactor(Lib/General/Algebra): name uncountability of ℂ in exists_ringHom_complex_extend",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 11139,
+          "title": "refactor(Lib/Weil/Periods): simplify unitriangular sum proof in BesselIntegral",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "tarasdanty-glitch": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 12020,
+          "title": "perf(New/UpperBound/Size/ArchimedeanSize): close the scale comparison in sqrt_weylNormSq_jetMap_le by grind",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
+        {
+          "number": 12019,
+          "title": "refactor(New/Spanning/Frames/Gains): extract Gauge.enorm_doubleIntegral_partialCorrelation_sq_le",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12018,
+          "title": "refactor(Lib/PadicComparison/Primitive): extract isLerayHirschBasis_of_basis_iff",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 12015,
           "title": "refactor(Lib/PadicComparison/HodgeTate): replace erw in pairRestrictBijective",
@@ -961,7 +2358,7 @@
         },
         {
           "number": 12005,
-          "title": "refactor(Lib/Cohomology): extract projFirst_comp_false and projFirst_comp_true",
+          "title": "refactor(Lib/Cohomology/ProjectiveLine): extract projFirst_comp_false and projFirst_comp_true",
           "state": "open",
           "batch_queue": false
         },
@@ -4536,7 +5933,7 @@
       "main_commits": 25,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 24,
+        "merged": 23,
         "labeled": 19
       }
     },
@@ -6846,12 +8243,6 @@
           "title": "refactor(New/Appendix): share the Laplace scale lower bound",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11018,
-          "title": "refactor(New/Spanning/Frames): reuse inclusion matrix Gram identity",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6870,12 +8261,6 @@
         {
           "number": 11112,
           "title": "refactor(New/Appendix): share the Laplace scale lower bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11018,
-          "title": "refactor(New/Spanning/Frames): reuse inclusion matrix Gram identity",
           "state": "closed",
           "batch_queue": false
         }
@@ -7037,1362 +8422,6 @@
       ],
       "prs_batch_queue": [],
       "main_commits": 1,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "rohanarun": {
-      "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 11640,
-          "title": "refactor(Lib/Weil/Periods): fuse gradeOf_stringReversal in h_iso of BesselIntegral",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11639,
-          "title": "refactor(Lib/General/Algebra): clarify hunit determinant step in multivariate_hensel",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11638,
-          "title": "refactor(Lib/Weil/Periods): chain one_apply rewrite in BesselIntegral",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11636,
-          "title": "refactor(New/UpperBound/Seesaw): use simp only and ext1 in LatticeSplitsAt.conj",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11493,
-          "title": "refactor(New/Appendix/DiscreteSeries/Localization): fold h_shift into simp only",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11491,
-          "title": "refactor(New/UpperBound/Seesaw): use simpa in h_piM_mul_star in LevelIdeles",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11490,
-          "title": "refactor(Lib/Weil/Periods): fuse gradeOf_stringReversal in h_orth of BesselIntegral",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11486,
-          "title": "refactor(Lib/Weil/Periods): fuse ha and simp in second branch",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11485,
-          "title": "refactor(Lib/General/Algebra): split interpolation rewrites in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11474,
-          "title": "refactor(Lib/Weil/Periods): fuse gradeOf_stringReversal and omega",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11473,
-          "title": "refactor(New/Determinant/AuxiliaryForms): fuse natAbs rewrite in RegularParameters",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11472,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simpa only in h_diff",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11449,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): compact hL in unit steps",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11448,
-          "title": "refactor(Lib/Adelic/TraceFormula): drop unused h_diag in forall_entries",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11443,
-          "title": "refactor(Lib/Adelic/AutomorphicForms): drop redundant hc in exists_le_rev_and_mul_rev_lt",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11441,
-          "title": "refactor(Lib/GaloisRep/BaseChange): tighten both simp calls after hypothesis necessity check",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11434,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse gamma rewrites into simp only",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11430,
-          "title": "refactor(New/UpperBound/Size): use simp only in localPrimeSum_eq_tsum",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11429,
-          "title": "refactor(Lib/Weil/Periods): remove redundant hm from besselRow_mul_of_mem_unipotent",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11428,
-          "title": "refactor(Lib/GaloisRep/BaseChange): tighten both simp calls to simp only in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11425,
-          "title": "refactor(Lib/Weil/Periods): use simp only in h_x of besselRow_eq_of_ratCoordMatrix_eq_eichlerMap",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11407,
-          "title": "refactor(Lib/General/Algebra): split product positivity bullets in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11406,
-          "title": "refactor(Lib/General/Algebra): inline h_dvd into choose! in SeriesBounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11403,
-          "title": "refactor(New/OneLift/HeckeValues/PeriodAtOne): combine rewrites into simp only",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11402,
-          "title": "refactor(Lib/General/Algebra): apply smul_eq_C_mul inside mul_left subgoal",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11401,
-          "title": "refactor(Lib/General/Algebra): separate sum_neg_distrib in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11400,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simp only in zero branch",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11396,
-          "title": "refactor(New/Reduction): combine simp only and sum rewrite in PrimeSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11395,
-          "title": "refactor(New/UpperBound/Seesaw): fuse rw and exact in mulVec_mem_of_homogeneous",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11394,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse linarith in h_disc",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11393,
-          "title": "refactor(New/Derivatives/Vacuum): use simp only in norm_jet_jetSeries_le_pow",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11392,
-          "title": "refactor(Lib/General/Algebra): deduplicate range_comp in mem_rename_range_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11391,
-          "title": "refactor(Lib/General/Algebra): combine Lagrange sum steps in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11390,
-          "title": "refactor(Lib/GaloisRep/BaseChange): combine adeleMap_id into simp only in adeleMap_pow_finrank_eq_one",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11389,
-          "title": "refactor(Lib/DiscreteSeries/Haar): combine simp only and rw in TotalMass",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11386,
-          "title": "refactor(New/UpperBound/Seesaw): combine simp only in smul_mem_cutPoints_iff",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11385,
-          "title": "refactor(Lib/General/Algebra): drop redundant type annotation on obtain ⟨e⟩",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11384,
-          "title": "refactor(Lib/DiscreteSeries/Haar): combine simp only and rw in GramCoordinates",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11382,
-          "title": "refactor(Lib/General/Algebra): unfold S via dsimp only in SharpMinors",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11381,
-          "title": "refactor(New/UpperBound/Objects): use simp only in rank_insert",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11380,
-          "title": "refactor(Lib/General/Algebra): simplify h_deg in exists_pow_sub_mul_eq",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11379,
-          "title": "refactor(Lib/Cohomology/PointClass): combine simp only and rw in hw1",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11378,
-          "title": "refactor(Lib/DiscreteSeries/Character): combine simp only and rw in MultiplicityOrbitalIntegral",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11377,
-          "title": "refactor(Lib/Weil/Periods): simplify inj step in exists_equiv_constTerm_eq_theta_slice",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11376,
-          "title": "refactor(New/OneLift/FalseLifts/PeriodsOfFalseLifts): use dsimp only in h_kernel",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11375,
-          "title": "refactor(Lib/Adelic/TraceFormula): combine simp only and integral swap in geometricSide_coe_finset",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11374,
-          "title": "refactor(Lib/Adelic/TraceFormula): combine simp only and rw in ChangingSigns",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11373,
-          "title": "refactor(Lib/General/Algebra): fold index rewrites into simpa only in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11372,
-          "title": "refactor(Lib/General/NumberTheory): condense contradiction step in norm_eq_one_of_pow_eq_self_of_dvd",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11371,
-          "title": "refactor(New/UpperBound/Seesaw): fuse rw and exact in idem_smul_sub_stringProj_mem",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11370,
-          "title": "refactor(New/UpperBound/Divisibility): use simp only in hb_fix of upOperator_mem_sourceForm",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11369,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse exp_neg and field in Tauberian",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11368,
-          "title": "refactor(Lib/GaloisRep/BaseChange): combine or_comm into simp only in star_mem_placesAbove",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11366,
-          "title": "refactor(New/Determinant/Twist): clarify turnRatio product bounds in exists_span_isAuxiliaryForm_eq_top",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11365,
-          "title": "refactor(New/Spanning/RemainingTerms): clarify fiber sum bound in tsum_le_tsum_mul_of_encard_le",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11341,
-          "title": "refactor(New/Appendix/DiscreteSeries/Positions): combine rewrites into simp only",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11340,
-          "title": "refactor(New/OneLift/FalseLifts/HyperbolicPlaneStep): combine rewrites into simp only",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11338,
-          "title": "refactor(Lib/Adelic/TraceFormula): use simpa only in posDef_mul_interpolate_iff",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11337,
-          "title": "refactor(New/UpperBound/Objects): use simp only for levelTrace_apply in PoincareMap",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11336,
-          "title": "refactor(New/UpperBound/Seesaw): clarify mem_levelOf_bot equivalence step in GluedLevel",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11335,
-          "title": "refactor(Lib/GaloisRep/BaseChange): restrict function bullet to simp only in heckeFun_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11334,
-          "title": "refactor(New/Spanning/RemainingTerms): combine simp only and rw in h_maps",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11333,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse sqrt bound and variance rewrite",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11332,
-          "title": "refactor(Lib/General/Algebra): rewrite nodalWeight before grind in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11331,
-          "title": "refactor(Lib/General/NumberTheory): use rcases in length_eq_top_of_infinite",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11330,
-          "title": "refactor(Lib/Weil/Periods): format simp only in tsum_integral_classTerm_agreeingClasses",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11329,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat): combine simp only and rw in BigCell",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11323,
-          "title": "refactor(New/OneLift/ComparisonOperator/ProductsSpan): combine rewrites into simp only",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11322,
-          "title": "refactor(New/UpperBound/Objects): use simp only for lift_sub cancellation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11321,
-          "title": "refactor(Lib/ClassField/HeckeL): combine simp only and rw in ContinuationAtOne",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11320,
-          "title": "refactor(New/UpperBound/Divisibility): clarify matrix entry bound in integralFormsAt_one_le",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11319,
-          "title": "refactor(Lib/GaloisRep/BaseChange): tighten both bullets to simp only in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11318,
-          "title": "refactor(Lib/General/Algebra): compact iff direction projections in ValuativeIntegrality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11317,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simp only in h_norm",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11316,
-          "title": "refactor(Lib/General/NumberTheory): fold addVal_pow step in addVal_ell_le_finrank",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11314,
-          "title": "refactor(Lib/General/Algebra): use simp only for neg_sub in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11309,
-          "title": "refactor(Lib/Adelic/TraceFormula): simplify support finiteness in LineDeterminant",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11308,
-          "title": "refactor(New/OneLift/HeckeValues/TwistedValueHeights): combine sum_comm into simp only",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11307,
-          "title": "refactor(Lib/Weil/Periods): use simp only in phase step of constTerm_congr_rat",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11306,
-          "title": "refactor(Lib/General/NumberTheory): combine rw and exact in one_le_rootDiscr",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11305,
-          "title": "refactor(Lib/GaloisRep/BaseChange): use simp only with heckeFun_eq_sum_toFinset, hT, hF in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11304,
-          "title": "refactor(Lib/Adelic/TraceFormula): close coe_offAction_apply with exact asAlgebraHom_mapDomain",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11303,
-          "title": "refactor(Lib/ClassField/HeckeCharacter): combine rw into simp only in HasWeight.mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11302,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): tighten positivity proof in h_log",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11301,
-          "title": "refactor(Lib/Cohomology/Etale): combine simp only and rw in FilteredLimits",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11300,
-          "title": "refactor(New/Determinant/Exchange): clarify rank-zero datum step in pairTheta_of_isEmpty",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11298,
-          "title": "refactor(Lib/General/Algebra): separate map composition in relLength_comap",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11297,
-          "title": "refactor(Lib/General/NumberTheory): fold geometric sum map step in CoefficientInclusion",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11296,
-          "title": "refactor(Lib/Weil/Periods): use simp only in thetaTerm_mul_ratEmbed_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11295,
-          "title": "refactor(Lib/GaloisRep/BaseChange): use simp only with hF, heckeFun_eq_sum_toFinset, hT in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11294,
-          "title": "refactor(Lib/ClassField/GaloisCohomology): combine simp only and rw in π₁",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11293,
-          "title": "refactor(Lib/Adelic/QuotientMeasure): combine simp only and lintegral_tsum in IwasawaUnfolding",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11292,
-          "title": "refactor(New/Reduction/Lattices): unfold IsOntoUpToColength via simp only in prod",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11291,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simp only in h_norm",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11290,
-          "title": "refactor(Lib/Adelic/TraceFormula): inline unit character rewrite in CoprimeFactors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11288,
-          "title": "refactor(Lib/Adelic/Hecke): combine simp only and rw in classSum_conj",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11287,
-          "title": "refactor(Lib/General/Algebra): clarify valuation subring integral closure step",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11286,
-          "title": "refactor(Lib/General/Algebra): simplify h_top branch in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11285,
-          "title": "refactor(Lib/General/NumberTheory): use Nat.lcm_pos in totient_mul_totient_le_finrank",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11284,
-          "title": "refactor(New/UpperBound/Divisibility): combine simp only in exists_mul_dualPointN_mem_integralAbove",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11283,
-          "title": "refactor(Lib/GaloisRep/BaseChange): order simp only lemmas in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11282,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse nlinarith in h_exp_le",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11281,
-          "title": "refactor(Lib/Weil/Periods): use apply in J_inv_eq_gradedGram in Grading",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11280,
-          "title": "refactor(New/Derivatives/FormalGroup): use simp only in h_rescale of rescale_mem_multiSeriesRing",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11279,
-          "title": "refactor(New/OneLift/ComparisonOperator/ThreeExchanges): simplify bilinear sum step",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11278,
-          "title": "refactor(Lib/Adelic/TraceFormula): prove commute directly in LevelCut",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11277,
-          "title": "refactor(Lib/General/Algebra): clarify integral closure step in ValuativeIntegrality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11276,
-          "title": "refactor(New/UpperBound/Seesaw): use ext before omega in eq_of_eq_rev",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11275,
-          "title": "refactor(Lib/General/NumberTheory): simplify h_le in isCMField_intermediateField",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11274,
-          "title": "refactor(Lib/Weil/Periods): use simp only in h_col in PointLattice",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11273,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): use simp only in h_succ",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11272,
-          "title": "refactor(New/Derivatives/Vacuum): combine rw and simp only in jet_jetSeries_of_isHomogeneous",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11271,
-          "title": "refactor(Lib/Adelic/AutomorphicForms): combine simp only and rw in sum_deltaForm_apply_rep",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11270,
-          "title": "refactor(Lib/GaloisRep/BaseChange): use simp only with hT in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11269,
-          "title": "refactor(Lib/General/NumberTheory): simplify h_le in isCMField_intermediateField",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11268,
-          "title": "refactor(New/Spanning/Unfolding): combine simp only and prod_comm in prod_frameMass_eq_mul_prod",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11267,
-          "title": "refactor(Lib/General/Groups): combine character norm bound in CharacterTheory",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11266,
-          "title": "refactor(Lib/General/Algebra): name reversed sign bound in ResidueSums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11265,
-          "title": "refactor(New/Determinant/Norms): rewrite basis expansion directly in gramForm_vectorKernel",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11264,
-          "title": "refactor(Lib/Weil/Periods): use simp only in sourceFn_inclX in Equivariant",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11263,
-          "title": "refactor(Lib/GaloisRep/BaseChange): restrict function simp to simp only in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11262,
-          "title": "refactor(Lib/General/NumberTheory): simplify two_ne step in FrobeniusOrbits",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11261,
-          "title": "refactor(Lib/Adelic/TraceFormula): combine simp only and rw in sum_coeff_tupleIdem_radicalHom",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11260,
-          "title": "refactor(New/Reduction): fold error budget step into calc bound in star_inequality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11259,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse integral_const_mul and gcongr",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11258,
-          "title": "refactor(New/OneLift/ComparisonOperator/GluingMaps): combine sum_comm into simp only",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11257,
-          "title": "refactor(Lib/GaloisRep/BaseChange): tighten operator simp to simp only in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11256,
-          "title": "refactor(New/Determinant/Chain): clarify blockTriangularGroup cardinality step in TriangleNorms",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11255,
-          "title": "refactor(Lib/CM/Integrality): combine simp only and rw in translateHeight_pow_four_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11254,
-          "title": "refactor(Lib/SiegelWeil/RallisInner): combine simp only and rw in summable_norm_vacuumCoeff",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11253,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse centering rewrite in Tauberian",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11251,
-          "title": "refactor(Lib/Adelic/TraceFormula): combine nested refine in CuspidalComparison",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11250,
-          "title": "refactor(New/UpperBound/Seesaw): split zero simplification in NeighbourVacuum",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11249,
-          "title": "refactor(Lib/General/Groups): call integrable_of_hasCompactSupport directly",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11248,
-          "title": "refactor(Lib/General/Algebra): compact iff direction projections in ValuativeIntegrality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11247,
-          "title": "refactor(Lib/Adelic/Adeles): combine simp only and integral swap in StrongApproximation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11246,
-          "title": "refactor(Lib/Weil/Periods): use exact rw in hJ'_deg in GradedLattice",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11245,
-          "title": "refactor(Lib/Adelic/AutomorphicForms): use Finset.prod_le_prod in prod_opNorm_mul_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11244,
-          "title": "refactor(Lib/GaloisRep/BaseChange): apply hT v via congrArg after simp only in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11243,
-          "title": "refactor(New/OneLift/HeckeValues): clarify insert prime split in residueDatum_singleton_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11242,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): fuse rewrites in hvar",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11240,
-          "title": "refactor(Lib/General/NumberTheory): simplify square cardinality step in card_selfAdjoint",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11239,
-          "title": "refactor(Lib/General/NumberTheory): combine contradiction step in norm_eq_one",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11238,
-          "title": "refactor(Lib/General/NumberTheory): combine length rewrites in CoefficientRings",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11237,
-          "title": "refactor(Lib/GaloisRep/Main/SeedRepresentation): clarify safe place filter step",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11235,
-          "title": "refactor(Lib/Adelic/TraceFormula): simplify sphericalMean_eq_self in LineStabiliser",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11234,
-          "title": "refactor(Lib/ClassField/HeckeCharacter): separate mod-two index step in spaceChar_rankTwist_eq_ite",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11233,
-          "title": "refactor(Lib/GaloisRep/BaseChange): add explicit ext on operator goal in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11232,
-          "title": "refactor(New/Appendix/DiscreteSeries): name PSD factor hypothesis in exists_unitary_mul_posSemidef",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11231,
-          "title": "refactor(Lib/General/NumberTheory): simplify gaussVal_mul proof in GaussValuation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11230,
-          "title": "refactor(New/UpperBound/Kernels): use angle-bracket pair in blockSumOne_mem_integralAbove",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11229,
-          "title": "refactor(Lib/Weil/Periods): format h_factor in StringPowers",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11228,
-          "title": "refactor(Lib/Adelic/TraceFormula): simplify inverse step in orthogonal_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11227,
-          "title": "refactor(Lib/Adelic/TraceFormula): use funext in IsSmoothRep translate",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11225,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify gamma integrand rewrites",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11221,
-          "title": "refactor(Lib/Adelic/TraceFormula): clarify split-place invariance in convIndicator_offPlace",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11220,
-          "title": "refactor(Lib/General/NumberTheory): fold mul_pow rewrite into bound in classNumber_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11219,
-          "title": "refactor(New/UpperBound/Divisibility): chain clog_le_of_le_pow in MarkedPrimes",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11218,
-          "title": "refactor(Lib/Weil/Periods): clarify fst_mem_besselReal in RealAndFinitePoints",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11217,
-          "title": "refactor(New/OneLift/ComparisonOperator): rewrite determinant product directly in twoSidedSubst_stackedDetProd",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11216,
-          "title": "refactor(Lib/General/Algebra): compact iff direction projections in ValuativeIntegrality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11215,
-          "title": "refactor(New/UpperBound/Objects): wrap long change line in Parameters",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11214,
-          "title": "refactor(Lib/Adelic/TraceFormula): extract Units.val in modularCharacter idempotence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11212,
-          "title": "refactor(Lib/GaloisRep/BaseChange): rewrite hφ and ext g in heckeFun_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11211,
-          "title": "refactor(Lib/Cohomology/ProjectiveLine/TiltedLineFormula): clarify root unit step",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11210,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): clarify variance bound in Tauberian",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11208,
-          "title": "refactor(Lib/Analytic): clarify nonvanishing Euler product step in ZeroSymmetry",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11207,
-          "title": "refactor(New/UpperBound/Size): separate sum integrality step in card_stdClasses_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11206,
-          "title": "refactor(Lib/Analytic): separate induced character equality in ZeroSymmetry",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11205,
-          "title": "refactor(Lib/CM): chain vanishing step in mul_t_mem_of_conj_isogeny_mul_t_mem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11203,
-          "title": "refactor(Lib/General/NumberTheory): condense gcongr branches in classNumber_le",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11202,
-          "title": "refactor(Lib/Adelic/AutomorphicForms): wrap h_int simpa in Basic",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11201,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify local step in Tauberian",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11200,
-          "title": "refactor(Lib/GaloisRep/BaseChange): rewrite T v with hT v before simp in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11199,
-          "title": "refactor(Lib/Weil/Periods): format hom_J_eq_zero h_entry in ConstantTerm",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11198,
-          "title": "refactor(New/UpperBound/Seesaw): rewrite unit product directly in v_gradingY_genericConst_eq_ideleA_mul_star",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11196,
-          "title": "refactor(Lib/Adelic/TraceFormula): inline coset membership step in OffPlace",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11195,
-          "title": "refactor(New/Derivatives/Vacuum/ShortVectors): clarify prime factor decomposition",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11192,
-          "title": "refactor(Lib/General/Algebra): clarify sign positivity step in derivative_nodal_sign_of_strictAnti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11191,
-          "title": "refactor(Lib/Analytic): separate induced character equality in ZeroSymmetry",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11190,
-          "title": "refactor(Lib/Weil/Periods): simplify term_smul in Unfolding",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11189,
-          "title": "refactor(Lib/General/NumberTheory): chain index divisibility in LatticeCovolumes",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11188,
-          "title": "refactor(Lib/Adelic/AutomorphicForms): remove unused h_cont in toAlgFormFun_ofAlgForm",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11187,
-          "title": "refactor(Lib/Adelic/Witt): structure exists_hasLeftInv_colSpan_eq goals",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11186,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): compact ratio bound in Tauberian",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11185,
-          "title": "refactor(New/UpperBound/Seesaw): clarify lattice and off-place steps in conj_scalarFin_mem",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11184,
-          "title": "refactor(Lib/GaloisRep/BaseChange): use simp only with hT in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11181,
-          "title": "refactor(Lib/Analytic): separate induced character equality in ZeroSymmetry",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11180,
-          "title": "refactor(Lib/Weil/Periods): simplify componentOn congruence in LatticeBounds",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11179,
-          "title": "refactor(Lib/GaloisRep/BaseChange): separate restriction expansion before hT simp in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11178,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify gain step in Tauberian",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11177,
-          "title": "refactor(New/UpperBound/Objects): make right-translation invariance explicit in integral_levelTrace_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11176,
-          "title": "refactor(Lib/GaloisRep/Hilbert90/UnitaryGroups): rewrite with commute_iff_eq",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11175,
-          "title": "refactor(Lib/General/Algebra): rewrite nodalWeight before grinding in ResidueSums",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11174,
-          "title": "refactor(Lib/General/NumberTheory): simplify norm bound in SUnitsAndClassNumber",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11173,
-          "title": "refactor(Lib/Adelic/TraceFormula): streamline norm_mul_inv_sub_one_le bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11172,
-          "title": "doc(Lib/Adelic/Reduction): add docstring for Core.isCompact_unitBoxGL in FiniteVolume",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11171,
-          "title": "refactor(New/UpperBound/Seesaw): simplify matrix steps in GluedLevel",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11166,
-          "title": "refactor(Lib/ClassField/GreenbergWiles): simplify invariants cardinality in RelationClasses",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11165,
-          "title": "refactor(New/UpperBound/Divisibility): wrap simp list in ValuationAtLevel",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11164,
-          "title": "refactor(New/Determinant/AuxiliaryForms): name intermediate hypotheses in exists_isHCParam_of_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11163,
-          "title": "refactor(Lib/Weil/MixedModel/RealTheta): simplify real bicharacter step",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11162,
-          "title": "refactor(New/UpperBound/Seesaw): simplify calc and coercion steps in LevelIdeles",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11161,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify H bounds in Tauberian",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11160,
-          "title": "refactor(Lib/General/NumberTheory): simplify gaussVal_mul proof in GaussValuation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11159,
-          "title": "refactor(Lib/GaloisRep/BaseChange): rewrite T v before simp in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11155,
-          "title": "refactor(Lib/GLn/Branching/IntegralMap): clarify block factorization step",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11154,
-          "title": "refactor(Lib/Adelic/Adeles): wrap long simp line in LocalFactors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11152,
-          "title": "refactor(Lib/General/Groups): streamline cardinality rewrite in IndexOfProduct",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11151,
-          "title": "refactor(Lib/Adelic/TraceFormula): simplify product norm bound in Stretch",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11150,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem): simplify right_edge bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11149,
-          "title": "refactor(Lib/Adelic/TraceFormula): simplify coset equivalence in LineCount",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11147,
-          "title": "refactor(Lib/Adelic/TraceFormula): simplify majorant_le_pow_mul step",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11146,
-          "title": "refactor(Lib/General/NumberTheory): drop redundant rewrite target in LargeResidueField",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11145,
-          "title": "refactor(New/UpperBound/Objects): factor unramified character in liftKernel_omega_scaling",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11144,
-          "title": "refactor(Lib/General/Algebra): name uncountability of ℂ in exists_ringHom_complex_extend",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11143,
-          "title": "refactor(Lib/GaloisRep/BaseChange): rewrite outer equalities before simp in heckeFun_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11142,
-          "title": "refactor(Lib/General/Algebra): simplify Lagrange sum rewrite in ResidueSums",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11140,
-          "title": "refactor(New/UpperBound/Seesaw): simplify proof steps in Cut",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11139,
-          "title": "refactor(Lib/Weil/Periods): simplify unitriangular sum proof in BesselIntegral",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 11164,
-          "title": "refactor(New/Determinant/AuxiliaryForms): name intermediate hypotheses in exists_isHCParam_of_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11152,
-          "title": "refactor(Lib/General/Groups): streamline cardinality rewrite in IndexOfProduct",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11144,
-          "title": "refactor(Lib/General/Algebra): name uncountability of ℂ in exists_ringHom_complex_extend",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11139,
-          "title": "refactor(Lib/Weil/Periods): simplify unitriangular sum proof in BesselIntegral",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -9006,8 +9035,8 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "unlabeled": 20,
-        "labeled": 206
+        "unlabeled": 26,
+        "labeled": 215
       }
     },
     "xsoc1": {
@@ -9250,7 +9279,7 @@
     },
     "gathre": {
       "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
+      "tier": "contributor",
       "prs_opened": [
         {
           "number": 11055,
@@ -9329,46 +9358,9 @@
           "title": "doc(New/Spanning/Unfolding): document second moments, scales, and parameter bounds",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 11020,
-          "title": "doc(Lib/Weil/Construction): document vacuum projections and idempotents in Fock models",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11019,
-          "title": "doc(Lib/SiegelWeil/SingularForms): document adelic integers, idempotents, and determinants",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11017,
-          "title": "doc(New/UpperBound/ElementaryDivisors): document valued submodules, regrouping, and precision bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11016,
-          "title": "doc(New/Spanning/Unfolding): document term structure, isotropic frames, and flags",
-          "state": "open",
-          "batch_queue": false
         }
       ],
-      "prs_merged": [
-        {
-          "number": 11020,
-          "title": "doc(Lib/Weil/Construction): document vacuum projections and idempotents in Fock models",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11019,
-          "title": "doc(Lib/SiegelWeil/SingularForms): document adelic integers, idempotents, and determinants",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
+      "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 0,
       "merge_commits_authored": 0,
@@ -9462,18 +9454,18 @@
         "Library design discrepancies between RH/Mathlib/TauCeti": 12,
         "maxHeartbeats for RH repo": 1,
         "Tracking #adaptation_note use in RH": 1,
-        "Preserving formalisations no longer needed for GRH": 1,
         "Danger of reversing the human–tool relationship": 1,
+        "Preserving formalisations no longer needed for GRH": 1,
         "idea: upstreaming-extension for vscode": 1,
         "Structural metrics: 17.37M vs. grh (300k) & grh-compact": 2
       }
     },
     "Chris Birkbeck": {
-      "messages": 39,
+      "messages": 38,
       "reactions_received": 25,
       "topics": {
         "Semantic alignment with literature": 5,
-        "New proof in 300k lines": 17,
+        "New proof in 300k lines": 16,
         "Library design discrepancies between RH/Mathlib/TauCeti": 4,
         "TauCeti: analytic number theory roadmaps and GRH": 2,
         "Preserving formalisations no longer needed for GRH": 11
@@ -9481,7 +9473,7 @@
     },
     "Riccardo Brasca": {
       "messages": 36,
-      "reactions_received": 68,
+      "reactions_received": 69,
       "topics": {
         "Semantic alignment with literature": 7,
         "New proof in 300k lines": 23,
@@ -9520,6 +9512,14 @@
         "Preserving formalisations no longer needed for GRH": 1
       }
     },
+    "Michael Righi": {
+      "messages": 4,
+      "reactions_received": 2,
+      "topics": {
+        "New proof in 300k lines": 3,
+        "Cleaning up Levent's proof": 1
+      }
+    },
     "Jonathan Roy": {
       "messages": 269,
       "reactions_received": 52,
@@ -9533,14 +9533,6 @@
         "Can generalization go too far? How much is too much?": 20,
         "Tracking #adaptation_note use in RH": 2,
         "Cleaning up Levent's proof": 4
-      }
-    },
-    "Michael Righi": {
-      "messages": 4,
-      "reactions_received": 2,
-      "topics": {
-        "New proof in 300k lines": 3,
-        "Cleaning up Levent's proof": 1
       }
     },
     "Kim Morrison :bot:": {
@@ -9594,17 +9586,17 @@
       }
     },
     "Rohan Arun": {
-      "messages": 9,
+      "messages": 11,
       "reactions_received": 5,
       "topics": {
-        "New proof in 300k lines": 9
+        "New proof in 300k lines": 11
       }
     },
     "Kevin Buzzard": {
-      "messages": 2,
-      "reactions_received": 2,
+      "messages": 4,
+      "reactions_received": 3,
       "topics": {
-        "New proof in 300k lines": 1,
+        "New proof in 300k lines": 3,
         "Axiom conditional ERH announcement": 1
       }
     },
@@ -9706,11 +9698,11 @@
         "Library design discrepancies between RH/Mathlib/TauCeti": 1
       }
     },
-    "Violeta Hernández": {
-      "messages": 1,
-      "reactions_received": 11,
+    "Tom Gracey": {
+      "messages": 23,
+      "reactions_received": 4,
       "topics": {
-        "New proof in 300k lines": 1
+        "New proof in 300k lines": 23
       }
     },
     "Artie Khovanov": {
@@ -9718,13 +9710,6 @@
       "reactions_received": 26,
       "topics": {
         "New proof in 300k lines": 11
-      }
-    },
-    "Tom Gracey": {
-      "messages": 23,
-      "reactions_received": 4,
-      "topics": {
-        "New proof in 300k lines": 23
       }
     },
     "Devin Watson": {
@@ -9802,13 +9787,6 @@
     "Aarre Lisakki": {
       "messages": 1,
       "reactions_received": 1,
-      "topics": {
-        "New proof in 300k lines": 1
-      }
-    },
-    "Eric Astor": {
-      "messages": 1,
-      "reactions_received": 0,
       "topics": {
         "New proof in 300k lines": 1
       }
@@ -9925,6 +9903,13 @@
         "New proof in 300k lines": 1
       }
     },
+    "Violeta Hernández": {
+      "messages": 1,
+      "reactions_received": 11,
+      "topics": {
+        "New proof in 300k lines": 1
+      }
+    },
     "Yury G. Kudryashov": {
       "messages": 1,
       "reactions_received": 0,
@@ -9995,13 +9980,6 @@
         "Axiom conditional ERH announcement": 1
       }
     },
-    "Toby Gee": {
-      "messages": 1,
-      "reactions_received": 10,
-      "topics": {
-        "Preserving formalisations no longer needed for GRH": 1
-      }
-    },
     "Josiah Park": {
       "messages": 7,
       "reactions_received": 0,
@@ -10022,6 +10000,13 @@
       "reactions_received": 1,
       "topics": {
         "Danger of reversing the human–tool relationship": 1
+      }
+    },
+    "Toby Gee": {
+      "messages": 1,
+      "reactions_received": 10,
+      "topics": {
+        "Preserving formalisations no longer needed for GRH": 1
       }
     },
     "Matthew Bolan": {
@@ -10129,15 +10114,15 @@
     },
     {
       "topic": "New proof in 300k lines",
-      "sender": "Violeta Hernández",
-      "reactions": 11,
-      "snippet": "@_**Joseph Richey|494829** [dijo](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643740697): ```quote Lean 4.37 port is up: RH#5768 ``` Every time I see a PR number for "
-    },
-    {
-      "topic": "New proof in 300k lines",
       "sender": "Luke Sernau",
       "reactions": 11,
       "snippet": "@_**Jake Levinson|391579** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643714455): ```quote @**Luke Sernau** Can you say a bit more about what else was removed"
+    },
+    {
+      "topic": "New proof in 300k lines",
+      "sender": "Violeta Hernández",
+      "reactions": 11,
+      "snippet": "@_**Joseph Richey|494829** [dijo](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643740697): ```quote Lean 4.37 port is up: RH#5768 ``` Every time I see a PR number for "
     },
     {
       "topic": "New proof in 300k lines",
@@ -10152,16 +10137,16 @@
       "snippet": "A reasonable goal is to move out of the repo, to for example to Tau Ceti, everything that was mathematically already known so that at the end we can have a proof written in the usual way, with citations but without duplications."
     },
     {
+      "topic": "New proof in 300k lines",
+      "sender": "Riccardo Brasca",
+      "reactions": 10,
+      "snippet": "Anyway please don't start a fight mathlib vs Tau Ceti here."
+    },
+    {
       "topic": "Preserving formalisations no longer needed for GRH",
       "sender": "Toby Gee",
       "reactions": 10,
       "snippet": "It's maybe also worth noting (apologies if it already has been) that even some of the results that are \"standard\" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a"
-    },
-    {
-      "topic": "New proof in 300k lines",
-      "sender": "Riccardo Brasca",
-      "reactions": 9,
-      "snippet": "Anyway please don't start a fight mathlib vs Tau Ceti here."
     },
     {
       "topic": "Library design discrepancies between RH/Mathlib/TauCeti",
