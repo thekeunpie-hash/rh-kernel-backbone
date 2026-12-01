@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 189,
+  "commits_measured": 190,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "e4d5ceb8945bd92b93276653b351e76c8a99de38",
-    "date": "2026-11-30T23:17:36Z",
-    "subject": "Merge pull request #12231 from leanprover-community/batch/m165-on-main",
-    "pr": 12231,
+    "sha": "4642721dcf4cd8c0d5b818c3546f687255c78844",
+    "date": "2026-11-30T23:49:35Z",
+    "subject": "Merge pull request #12252 from leanprover-community/batch/m166-on-main",
+    "pr": 12252,
     "files": 806,
-    "lines": 481191,
-    "code": 296643,
-    "theorems": 18091,
+    "lines": 481329,
+    "code": 296718,
+    "theorems": 18097,
     "defs": 5611,
     "imports": 4560,
     "heartbeats": 0,
     "repeats": 60,
-    "statements": 17543
+    "statements": 17549
   },
-  "code_left_pct": 99.49,
-  "code_removed": 1517,
+  "code_left_pct": 99.52,
+  "code_removed": 1442,
   "recent_changes": [
+    {
+      "sha": "4642721dcf4cd8c0d5b818c3546f687255c78844",
+      "date": "2026-11-30T23:49:35Z",
+      "subject": "Merge pull request #12252 from leanprover-community/batch/m166-on-main",
+      "pr": 12252,
+      "code": 296718,
+      "code_delta": 75,
+      "theorems_delta": 6
+    },
     {
       "sha": "e4d5ceb8945bd92b93276653b351e76c8a99de38",
       "date": "2026-11-30T23:17:36Z",
@@ -138,15 +147,6 @@
       "code": 296298,
       "code_delta": -87,
       "theorems_delta": -2
-    },
-    {
-      "sha": "df9d94b99c322d4d4fd5ccab6dd8b8fb978a8670",
-      "date": "2026-11-30T20:07:04Z",
-      "subject": "Merge pull request #12157 from leanprover-community/batch/m154-on-main",
-      "pr": 12157,
-      "code": 296385,
-      "code_delta": 236,
-      "theorems_delta": 21
     }
   ],
   "series": [
@@ -905,6 +905,10 @@
     [
       "2026-11-30T23:17:36Z",
       296643
+    ],
+    [
+      "2026-11-30T23:49:35Z",
+      296718
     ]
   ]
 }
