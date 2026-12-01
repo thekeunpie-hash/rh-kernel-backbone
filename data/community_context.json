@@ -1,146 +1,284 @@
 {
-  "generated_at": "2026-12-01T21:18:04Z",
+  "generated_at": "2026-12-01T22:20:00Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 12936,
+          "title": "refactor(Lib/Shimura/ThetaModuli/FamilyFromPoints): scope IsReduced, IsLocallyNoetherian, and Finite",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12935,
+          "title": "refactor(Lib/Cohomology/Hodge/FixedPointFormula): scope CharZero k in FixedPointFormula",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12934,
+          "title": "refactor(Lib/Shimura/GoodReduction/MultiplicativeNorm): scope IsDomain and IsFullRankLattice",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12933,
+          "title": "refactor(Lib/Shimura/GoodReduction/GaussSums): scope IsDomain and Module.Finite in HermitianAction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12932,
+          "title": "refactor(New/Derivatives/Vacuum/StandardDataProducts): scope V.IsStd to the two lemmas that use it",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12931,
+          "title": "refactor(New/OneLift/ComparisonOperator/GluedLattices): scope Fintype a in GluedForms",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12929,
+          "title": "refactor(New/Spanning/Frames/FiniteShells): scope IsLargeLatticeData to remove omit directives",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12928,
+          "title": "refactor(Lib/SiegelWeil/Tower/TestVector): drop unused WeilData from DetVector and scope in Frame",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12926,
+          "title": "refactor(New/Spanning/RemainingTerms/OrthogonalLifts): weaken eStarCols to Zero and One",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12925,
+          "title": "refactor(Lib/ClassField/GreenbergWiles/RelationsModL): weaken Fact ℓ.Prime to NeZero ℓ on torsionAction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12924,
+          "title": "refactor(New/Congruences/Selmer/SelmerData): weaken algebraic hypotheses in Values and Eligible",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12923,
+          "title": "refactor(Lib/General/Algebra/BlockFittingBound): weaken DVR to IsDomain for DivisibleQuot and divQuot lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12920,
+          "title": "refactor(New/Spanning/MainTerm/GlobalSieve): drop unused WeilData and StarStable section variables",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12918,
+          "title": "refactor(Lib/ClassField/GaloisCohomology/Cohomology): drop IsTopologicalGroup from resZ1 and scope section variables",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12917,
+          "title": "refactor(New/Congruences/FirstOrder/RibetLemma): weaken Group and CommRing hypotheses in Steps",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12905,
+          "title": "refactor(New/Congruences/Selmer/AuxiliaryPrimes): weaken algebraic hypotheses on auxiliary prime definitions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12904,
+          "title": "refactor(New/Determinant/Chain/NormOfChain): weaken range_tupleIdem_le to a complex module",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12903,
+          "title": "refactor(New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem): weaken ring hypotheses in LinearAlgebra and Edgewise sections",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12901,
+          "title": "refactor(New/Determinant/Exchange/ExplicitMatching): generalize differentiable_apply_bind₁_pow_smul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12900,
+          "title": "refactor(New/Congruences/FirstOrder/RibetMatrices): weaken polyAction, polyChar, and coordRows to semirings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12898,
+          "title": "refactor(New/UpperBound/Objects/PoincareMap): generalize rieszMap to RCLike scalars",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12897,
+          "title": "refactor(New/Determinant/Exchange/RealVectors): generalize matrix inversion and unitary span lemmas",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12896,
+          "title": "refactor(Lib/GaloisRep/Main/AttachedRepresentations): generalize norm_coeff_le_of_mul_monic and exists_character_of_eigenvalues",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 12895,
           "title": "refactor(New/Congruences/FirstOrder/HeckeStrings): generalize ultrametric polynomial lemmas",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12894,
           "title": "refactor(Lib/Cohomology/PointClass/NoetherNormalization): weaken IsHomogeneousSolution and evalForms to semirings",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12893,
           "title": "refactor(Lib/Adelic/TraceFormula/IsotropicStabiliser): weaken field hypotheses to commutative rings",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12892,
           "title": "refactor(Lib/Adelic/TraceFormula/LevelCut): weaken offRep and localRep to semirings",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12885,
           "title": "refactor(New/UpperBound/Kernels/ThetaLiftGauge): weaken diagonalWeight to seminormed groups and rings",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12875,
           "title": "refactor(New/Appendix/DiscreteSeries/Periods): weaken isProperMap_sum to Monoid",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12873,
           "title": "refactor(Lib/SiegelWeil/Tower/PrincipalIdeles): generalize log-norm integrability to Haar measures",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12872,
           "title": "refactor(New/Spanning/Frames/TopFloor): generalize sum_indicator_mul_le_of_inv_mul_mem",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12871,
           "title": "refactor(New/Determinant/Chain/SquareLaw): generalize sum_inv_det_mul_eq_card_mul to arbitrary fields",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12869,
           "title": "refactor(New/UpperBound/Kernels/DefiniteKernelSize): generalize norm_map_eval_le_of_isHomogeneous",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12867,
           "title": "refactor(New/Appendix/DiscreteSeries/Localization): generalize inclMatrix block lemmas to star rings",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12865,
           "title": "refactor(Lib/Analytic/QuadraticTwist): generalize norm_jacobiSym_le_one to seminormed rings",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12864,
           "title": "refactor(Lib/Adelic/TraceFormula/Convergence): generalize norm_tsum_le_of_tsum_enorm_le to normed groups",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12863,
           "title": "refactor(New/Spanning/Frames/TopCorrelation): generalize step-function extension helpers to arbitrary codomains",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12862,
           "title": "refactor(New/Congruences/Selmer/OneSystem): weaken universalChar section to CommSemiring",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12861,
           "title": "refactor(New/Congruences/FirstOrder/FittingBlock): weaken exists_forall_eq_one_and_forall_eq_zero to semirings",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12859,
           "title": "refactor(New/Congruences/Selmer/Line): weaken restrictToLine and eval₂_restrictToLine to CommSemiring",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12858,
           "title": "refactor(Lib/Shimura/CongruenceRelation/KernelReduction): weaken section divisibility lemmas to CommSemiring",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12857,
           "title": "refactor(New/Derivatives/Sharpness/Couplings): weaken monomial_mul_prod_X_partner to CommSemiring",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12856,
           "title": "refactor(New/Congruences/FirstOrder/RibetMethod): weaken map_mul_eq_zero_of_blocks to Semiring",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12854,
           "title": "refactor(New/Determinant/AuxiliaryForms/GridFirstColumns): weaken finMean_isUnit_indicator to Semiring",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12853,
           "title": "refactor(New/Congruences/Lifting/CupProductBound): weaken mul_add_pow_mem_of_mul_pow_mem to CommSemiring",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12852,
           "title": "refactor(Lib/GaloisRep/BaseChange/GlobalRoot): weaken exists_isSelfAdjoint_along_orbits to Semiring",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -152,43 +290,43 @@
         {
           "number": 12849,
           "title": "refactor(New/UpperBound/Seesaw/IntegralAsCosetSum): generalize quotient and product-weight integrals",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12848,
           "title": "refactor(Lib/Adelic/TraceFormula/CoprimeFactors): weaken eventually_exists_semiconjBy_of_isIdempotentElem to normed rings",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12846,
           "title": "refactor(Lib/Shimura/Uniformisation/AppellHumbert): generalize doubling lemmas to real seminormed spaces",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12845,
           "title": "refactor(Lib/DiscreteSeries/CuspKernel): weaken eq_zero_of_anticommute to real normed spaces",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12844,
           "title": "refactor(Lib/Shimura/Uniformisation/LieExponential): weaken chart lemmas to AddZeroClass/AddMonoid and normed spaces",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12843,
           "title": "refactor(Lib/General/Geometry/SmoothnessCriterion): generalize eq_zero_of_eventually_eval_eq_zero",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12841,
           "title": "refactor(Lib/Shimura/Transfer/WeightOccurs): weaken asAlgebraHom_prod_map_tauHecke_apply to AddCommMonoid",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -200,7 +338,7 @@
         {
           "number": 12838,
           "title": "refactor(New/OneLift/FalseLifts/BottomOfTower): generalize exists_fixed_forall_linearMap_eq_of_finite to char-zero fields",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -2372,8 +2510,206 @@
       ],
       "prs_merged": [
         {
+          "number": 12900,
+          "title": "refactor(New/Congruences/FirstOrder/RibetMatrices): weaken polyAction, polyChar, and coordRows to semirings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12897,
+          "title": "refactor(New/Determinant/Exchange/RealVectors): generalize matrix inversion and unitary span lemmas",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12896,
+          "title": "refactor(Lib/GaloisRep/Main/AttachedRepresentations): generalize norm_coeff_le_of_mul_monic and exists_character_of_eigenvalues",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12895,
+          "title": "refactor(New/Congruences/FirstOrder/HeckeStrings): generalize ultrametric polynomial lemmas",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12894,
+          "title": "refactor(Lib/Cohomology/PointClass/NoetherNormalization): weaken IsHomogeneousSolution and evalForms to semirings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12893,
+          "title": "refactor(Lib/Adelic/TraceFormula/IsotropicStabiliser): weaken field hypotheses to commutative rings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12892,
+          "title": "refactor(Lib/Adelic/TraceFormula/LevelCut): weaken offRep and localRep to semirings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12875,
+          "title": "refactor(New/Appendix/DiscreteSeries/Periods): weaken isProperMap_sum to Monoid",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12873,
+          "title": "refactor(Lib/SiegelWeil/Tower/PrincipalIdeles): generalize log-norm integrability to Haar measures",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12872,
+          "title": "refactor(New/Spanning/Frames/TopFloor): generalize sum_indicator_mul_le_of_inv_mul_mem",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12871,
+          "title": "refactor(New/Determinant/Chain/SquareLaw): generalize sum_inv_det_mul_eq_card_mul to arbitrary fields",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12869,
+          "title": "refactor(New/UpperBound/Kernels/DefiniteKernelSize): generalize norm_map_eval_le_of_isHomogeneous",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12867,
+          "title": "refactor(New/Appendix/DiscreteSeries/Localization): generalize inclMatrix block lemmas to star rings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12865,
+          "title": "refactor(Lib/Analytic/QuadraticTwist): generalize norm_jacobiSym_le_one to seminormed rings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12864,
+          "title": "refactor(Lib/Adelic/TraceFormula/Convergence): generalize norm_tsum_le_of_tsum_enorm_le to normed groups",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12863,
+          "title": "refactor(New/Spanning/Frames/TopCorrelation): generalize step-function extension helpers to arbitrary codomains",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12862,
+          "title": "refactor(New/Congruences/Selmer/OneSystem): weaken universalChar section to CommSemiring",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12861,
+          "title": "refactor(New/Congruences/FirstOrder/FittingBlock): weaken exists_forall_eq_one_and_forall_eq_zero to semirings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12859,
+          "title": "refactor(New/Congruences/Selmer/Line): weaken restrictToLine and eval₂_restrictToLine to CommSemiring",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12858,
+          "title": "refactor(Lib/Shimura/CongruenceRelation/KernelReduction): weaken section divisibility lemmas to CommSemiring",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12857,
+          "title": "refactor(New/Derivatives/Sharpness/Couplings): weaken monomial_mul_prod_X_partner to CommSemiring",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12856,
+          "title": "refactor(New/Congruences/FirstOrder/RibetMethod): weaken map_mul_eq_zero_of_blocks to Semiring",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12854,
+          "title": "refactor(New/Determinant/AuxiliaryForms/GridFirstColumns): weaken finMean_isUnit_indicator to Semiring",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12853,
+          "title": "refactor(New/Congruences/Lifting/CupProductBound): weaken mul_add_pow_mem_of_mul_pow_mem to CommSemiring",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12852,
+          "title": "refactor(Lib/GaloisRep/BaseChange/GlobalRoot): weaken exists_isSelfAdjoint_along_orbits to Semiring",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12849,
+          "title": "refactor(New/UpperBound/Seesaw/IntegralAsCosetSum): generalize quotient and product-weight integrals",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12848,
+          "title": "refactor(Lib/Adelic/TraceFormula/CoprimeFactors): weaken eventually_exists_semiconjBy_of_isIdempotentElem to normed rings",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12846,
+          "title": "refactor(Lib/Shimura/Uniformisation/AppellHumbert): generalize doubling lemmas to real seminormed spaces",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12845,
+          "title": "refactor(Lib/DiscreteSeries/CuspKernel): weaken eq_zero_of_anticommute to real normed spaces",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12844,
+          "title": "refactor(Lib/Shimura/Uniformisation/LieExponential): weaken chart lemmas to AddZeroClass/AddMonoid and normed spaces",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12843,
+          "title": "refactor(Lib/General/Geometry/SmoothnessCriterion): generalize eq_zero_of_eventually_eval_eq_zero",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12841,
+          "title": "refactor(Lib/Shimura/Transfer/WeightOccurs): weaken asAlgebraHom_prod_map_tauHecke_apply to AddCommMonoid",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 12839,
           "title": "refactor(New/Spanning/Multiplicities/HeckeEigensystems): generalize general level lemmas to arbitrary scalars",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12838,
+          "title": "refactor(New/OneLift/FalseLifts/BottomOfTower): generalize exists_fixed_forall_linearMap_eq_of_finite to char-zero fields",
           "state": "closed",
           "batch_queue": false
         },
@@ -4149,108 +4485,7 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 159,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "roy7": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 12891,
-          "title": "perf(Lib/GaloisRep/BaseChange): qualify the overloaded Injective in IsBaseChangeMaps",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12890,
-          "title": "perf(Lib/PadicHodge): qualify the overloaded mk and mk' in WittCFlat.eventually_smul_sub_mem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12889,
-          "title": "perf(New/OneLift): qualify the overloaded Injective in normDet_sq_mul_det_compression",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12888,
-          "title": "perf(Lib/GaloisRep/Hilbert90): qualify the overloaded of in unitary_hilbert90_at_level",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12887,
-          "title": "perf(Lib/PadicComparison): qualify the overloaded Injective in IsCompletionBijective.of_dvd_sub_of_pow_dvd",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12886,
-          "title": "perf(Lib/DiscreteSeries/Theta): qualify the overloaded map in the Fischer inner product",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12884,
-          "title": "perf(Lib/Adelic/Adeles): qualify the overloaded mk in exists_reduction_and_idele_generator",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12883,
-          "title": "perf(Lib/Shimura/Uniformisation): qualify the overloaded congr in exists_torusModel_of_isPeriodMap",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12882,
-          "title": "perf(Lib/DiscreteSeries/Character): qualify the overloaded mk in MultiplicityOrbitalIntegral",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12881,
-          "title": "perf(Lib/PadicHodge): qualify the overloaded Injective in BlochKato",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12880,
-          "title": "refactor(New/Spanning/RemainingTerms): generalize `tsum_relIndex_range_le_submoduleZeta` to rings",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12879,
-          "title": "refactor(Lib/Adelic/Witt): generalize `rank_le_card_preimage_of_isotropic` to finite column types",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12878,
-          "title": "refactor(New/Spanning/Unfolding): generalize `rank_add_finrank_ker_perp` to finite column types",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12877,
-          "title": "refactor(Lib/General/Groups): generalize `continuous_iff_forall_isOpen_ker_comp` to `ContinuousMul`",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12876,
-          "title": "refactor(New/Reduction/Lattices): generalize `isAlgebraic_of_bounded_real_orbits` to commutative rings",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
+      "main_commits": 178,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -4259,15 +4494,27 @@
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 12930,
+          "title": "Use a product of witnesses for simultaneous character conditions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12899,
+          "title": "refactor: reindex orbit-block sums on their stable index set",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 12874,
           "title": "refactor: use the right stabilizer of a test function in the fibre integral",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 12866,
           "title": "refactor: use the quotient sup norm in the adelic smoothing estimates",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -4719,51 +4966,27 @@
           "title": "refactor(Lib/ClassField): use the restriction kernel in the Chebotarev proof",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11935,
-          "title": "refactor(Lib/Weil): identify theta functions with the span of the vacuum",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11931,
-          "title": "refactor(Lib/Shimura): reduce theta chart coordinates along the residue map",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11926,
-          "title": "refactor(Lib/Cyclotomic): use the core factor of the Stickelberger witness",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11920,
-          "title": "refactor(Lib/Weil): share the split-place determinant character formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11906,
-          "title": "refactor(Lib/Shimura): group the formal sum by its image subspace",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11901,
-          "title": "refactor(Lib/SiegelWeil): use the Levi block formula in rank-one scaling",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11895,
-          "title": "refactor(Lib/Weil): share nonvanishing of Frobenius values",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 12899,
+          "title": "refactor: reindex orbit-block sums on their stable index set",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12874,
+          "title": "refactor: use the right stabilizer of a test function in the fibre integral",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12866,
+          "title": "refactor: use the quotient sup norm in the adelic smoothing estimates",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 12819,
           "title": "refactor(Lib/DiscreteSeries): reuse the two-sided Borel law for weighted minors",
@@ -5135,53 +5358,11 @@
           "title": "refactor(Lib/ClassField): use the restriction kernel in the Chebotarev proof",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11935,
-          "title": "refactor(Lib/Weil): identify theta functions with the span of the vacuum",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11931,
-          "title": "refactor(Lib/Shimura): reduce theta chart coordinates along the residue map",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11926,
-          "title": "refactor(Lib/Cyclotomic): use the core factor of the Stickelberger witness",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11920,
-          "title": "refactor(Lib/Weil): share the split-place determinant character formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11906,
-          "title": "refactor(Lib/Shimura): group the formal sum by its image subspace",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11901,
-          "title": "refactor(Lib/SiegelWeil): use the Levi block formula in rank-one scaling",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11895,
-          "title": "refactor(Lib/Weil): share nonvanishing of Frobenius values",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 22,
-      "merge_commits_authored": 1,
+      "main_commits": 23,
+      "merge_commits_authored": 0,
       "privileged_events": {}
     },
     "kim-em": {
@@ -5189,6 +5370,18 @@
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
         {
+          "number": 12927,
+          "title": "chore: batch m217 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12919,
+          "title": "chore: batch m216 of 30 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 12870,
           "title": "chore: batch m215 of 8 approved small PRs",
           "state": "closed",
@@ -5647,36 +5840,24 @@
         {
           "number": 11937,
           "title": "chore: batch m139 of 19 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11934,
-          "title": "chore: batch m138 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11930,
-          "title": "chore: batch m137 of 13 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11925,
-          "title": "chore: batch m136 of 11 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11908,
-          "title": "chore: batch m135 of 3 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_merged": [
         {
+          "number": 12927,
+          "title": "chore: batch m217 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12919,
+          "title": "chore: batch m216 of 30 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 12870,
           "title": "chore: batch m215 of 8 approved small PRs",
           "state": "closed",
@@ -6137,32 +6318,14 @@
           "title": "chore: batch m139 of 19 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11934,
-          "title": "chore: batch m138 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11930,
-          "title": "chore: batch m137 of 13 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11908,
-          "title": "chore: batch m135 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 12,
+      "main_commits": 11,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 12,
-        "labeled": 13
+        "merged": 13,
+        "labeled": 14
       }
     },
     "sqrt-of-2": {
@@ -6170,9 +6333,21 @@
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 12922,
+          "title": "refactor(New/Spanning): use Tau Ceti's Frobenius seminorm",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12921,
+          "title": "refactor: state the ramified coefficient estimate at the ramified prime",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 12868,
           "title": "refactor: drop s-finiteness from two fibre integral bounds",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -6196,7 +6371,7 @@
         {
           "number": 12840,
           "title": "refactor: infer properness from the projective embedding",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -6862,6 +7037,12 @@
       ],
       "prs_merged": [
         {
+          "number": 12840,
+          "title": "refactor: infer properness from the projective embedding",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 12831,
           "title": "refactor: infer linearity from twisted reductions",
           "state": "closed",
@@ -7433,7 +7614,755 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 31,
+      "main_commits": 23,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "gathre": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 12916,
+          "title": "doc(Lib/LocalGL/Green): document charpoly of simClassOf and pointwise Hall algebra operations",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12915,
+          "title": "doc(Lib/General/LinearAlgebra): document inverses, commutation, determinant of 1 + X, and coordProj",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12914,
+          "title": "doc(Lib/Adelic/Unitary): document nonzero integer unit in finite adeles and trivialOn containment in levelOf",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12913,
+          "title": "doc(New/Determinant/Chain): document lRatioProd nonnegativity, HasAbsUpToNormPower closure, and ramified ratio at 1",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12912,
+          "title": "doc(Lib/General/Algebra): document seriesToCp scaling, mapped pderiv, integer units, and linearSeries constant",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12911,
+          "title": "doc(Lib/PadicComparison/HodgeTate): document Gm extensionality, cocycle short exactness, and contraction of 1",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12910,
+          "title": "doc(Lib/General/Analysis): document taylorAtZero coefficients, constant term, and constant functions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12909,
+          "title": "doc(Lib/General/Groups): document trivial signMatrix, mapped identity matrix, and diagGL entries",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12908,
+          "title": "doc(New/Spanning/Unfolding): document linkSourceEquiv, linkTargetEquiv, and perpToPositive evaluations",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12907,
+          "title": "doc(New/Spanning/Bessel): document open cell, inverse corner adjoint, and diagLast differentiability",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12614,
+          "title": "doc(New/UpperBound/Objects): document rank positivity, liftWeight step identities, and half-gap lower bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12613,
+          "title": "doc(New/Derivatives/Field): document nonvanishing of piM/piMBar, finiteness of chosen places, and orders of local characters",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12612,
+          "title": "doc(Lib/Weil/Unramified): document residueOrZero and basicCosetRep properties",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12611,
+          "title": "doc(New/Reduction/Lattices): document conjugate isomorphism, integral vector membership, index monotonicity, and nonzero volume",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12610,
+          "title": "doc(Lib/General/Measure): document modulus properties and flatChart measurability",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12609,
+          "title": "doc(Lib/General/Groups): document character membership, virtual characters, and class functions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12608,
+          "title": "doc(Lib/Shimura/HeckeTower): document group ring action, marked reflection polynomial, and neat level nonvanishing",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12607,
+          "title": "doc(Lib/Weil/DualPair): document adelic frames of induced source and target splittings",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12606,
+          "title": "doc(Lib/SiegelWeil/Formula): document zero homSlice, column-span orthogonality, and Lagrangian uniqueness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12605,
+          "title": "doc(New/UpperBound/Size): document scaling generator properties and empty ramifying operator",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12604,
+          "title": "doc(Lib/General/LinearAlgebra): document compUpTo, pure tensor, and lift base and step formulas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12603,
+          "title": "doc(New/Spanning/Unfolding): document idOrInvAdjoint, reduceAboveM, and ideleM properties",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12529,
+          "title": "doc(New/UpperBound/ElementaryDivisors): document defect threshold bound and basic Frobenius cycle properties",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12528,
+          "title": "doc(Lib/SiegelWeil/UnramifiedSeries): document cosetRep projection and openness and countability for localLevel",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12527,
+          "title": "doc(Lib/Adelic/Unitary): document componentOn evaluations, support membership, signMatrix negation, and adeleMatrix_neg",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12526,
+          "title": "doc(Lib/SiegelWeil/Tower): document hermitianPart formula, radical element membership, and closedness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12525,
+          "title": "doc(Lib/Weil/DualPair): document matrixToVec linearity, onHom adelic matrix, and continuity of onHom and det",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12524,
+          "title": "doc(Lib/Shimura/ComplexTheta): document Fourier character formula, Riemann form pullback, and theta shift laws",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12523,
+          "title": "doc(Lib/ClassField/HeckeCharacter): document triviality at places and surjectivity of modulus matrix reduction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12522,
+          "title": "doc(Lib/Adelic/AutomorphicForms): document USign left multiplication nonvanishing and IsIntBounded closure laws",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12521,
+          "title": "doc(Lib/CM/Sigma): document weierstrassPMulSq on lattice and basic properties of the sigma function",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12520,
+          "title": "doc(New/Congruences/GaloisRepresentations): document cyclotomic embedding, conjugate places above M, and inverse cyclotomic continuity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12459,
+          "title": "doc(Lib/DiscreteSeries/FlenstedJensen): document matrix inversion analyticity and block-diagonal adjoints",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12458,
+          "title": "doc(New/UpperBound/Objects): document entries and rank after inserting a centre",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12457,
+          "title": "doc(New/UpperBound/Objects): document lift weight gap bound and grid centre stem size",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12456,
+          "title": "doc(Lib/Adelic/AutomorphicForms): document L2 membership, zero form, and height positivity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12455,
+          "title": "doc(New/Appendix/DiscreteSeries): document scalar homogeneity of alternatingSignForm",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12454,
+          "title": "doc(Lib/CM/FormalGroup): document translated parameter Taylor coefficients and inseparable degree powers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12453,
+          "title": "doc(Lib/Adelic/Unitary): document adelic matrix multiplicativity and continuity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12452,
+          "title": "doc(New/Spanning/RemainingTerms): document Eichler shift measurability and kernel bound nonnegativity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12451,
+          "title": "doc(New/Congruences/Lifting): document zero-shifted standard orders and Frobenius unit actions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12450,
+          "title": "doc(Lib/DiscreteSeries/Theta): document Fock dual pair swap involution and row matrix units",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12181,
+          "title": "doc(New/OneLift/ComparisonOperator): document untwisted modulus ideal and positive kernel weights",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12180,
+          "title": "doc(Lib/DiscreteSeries/Bruhat): document opposite index involution and level map continuity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12179,
+          "title": "doc(New/Spanning/Bessel): document dual frame continuity and sphere mass regularity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12177,
+          "title": "doc(Lib/Shimura/TraceFormula): document polynomial evaluation on conjugated units and block membership",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12176,
+          "title": "doc(Lib/ClassField/HeckeCharacter): document circle character inverse and divStar value",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12175,
+          "title": "doc(Lib/General/NumberTheory): document coefficient ring divisibility via ell-adic valuation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12174,
+          "title": "doc(Lib/Weil/Fock): document Fock space moment scaling and integral representation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12173,
+          "title": "doc(New/UpperBound/Objects): document class points agreement and chosen place cardinality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12172,
+          "title": "doc(New/Congruences): document upper bound for geometric log weight sums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12171,
+          "title": "doc(Lib/ClassField/GreenbergWiles): document N-units membership condition",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12112,
+          "title": "doc(Lib/ClassField/GaloisCohomology): document 1-coboundary membership and fractional representative identities",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12111,
+          "title": "doc(Lib/PadicComparison): document derived completeness of products, equivalences, and prime regular action",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12110,
+          "title": "doc(Lib/Cohomology/ProperBaseChange): document subring closure range inclusion and splitting bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12107,
+          "title": "doc(Lib/Shimura/HeckeTower): document unitary and component identities for split place conjugation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12106,
+          "title": "doc(Lib/Cohomology): document single basis evaluation of the Leray-Hirsch map",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12105,
+          "title": "doc(New/Congruences/FirstOrder): document regular scalar multiplication on integral endomorphisms",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12104,
+          "title": "doc(New/UpperBound/Objects): document label property of allowed polynomials",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12103,
+          "title": "doc(New/UpperBound/Divisibility): document norm bound for the conjugate chain element",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12102,
+          "title": "doc(New/Congruences/Selmer): document tied Selmer class cocycle boundary containment",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12101,
+          "title": "doc(Lib/Adelic/AutomorphicForms): document transporter set membership equivalence",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12100,
+          "title": "doc(New/UpperBound/Objects): document reduction surjectivity and GL section identity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12099,
+          "title": "doc(Lib/Weil/Periods): document string power vanishing and string projection on string sums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12098,
+          "title": "doc(New/Determinant/AuxiliaryForms): document self column grid path identity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12069,
+          "title": "doc(Lib/DiscreteSeries/Character): document alternant self-coefficient identity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12068,
+          "title": "doc(Lib/GLn/SchurModule): document interlacing sequence characterization",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12067,
+          "title": "doc(New/Spanning/Unfolding): document unit sphere and total frame mass positivity",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12066,
+          "title": "doc(Lib/CM/FormalGroup): document constant and linear coefficients of formal parameters",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12065,
+          "title": "doc(Lib/Weil/DualPair): document finite action Kronecker products and local evaluations",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12063,
+          "title": "doc(New/Congruences/Lifting): document step back identities and depth operator evaluation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12062,
+          "title": "doc(Lib/ClassField/HeckeCharacter): document AutChar.HasWeight.of_weight_eq",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12060,
+          "title": "doc(Lib/PadicHodge/Crystalline): document period tensor base change and pUnit coercion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12059,
+          "title": "doc(New/Congruences/Selmer): document Euler factor base cases and exponent induction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12058,
+          "title": "doc(Lib/Cohomology/Etale): document monomorphisms and intersections of dense subfunctors",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12057,
+          "title": "doc(Lib/Adelic/Hecke): document level space inclusion for smaller subgroups",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12043,
+          "title": "doc(Lib/CM/Integrality): document Taylor theta exponentials and linear series derivatives",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12042,
+          "title": "doc(New/Congruences/FirstOrder): document modular reductions, weighted sums, and coset norms",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12041,
+          "title": "doc(New/UpperBound/ElementaryDivisors): document tensor orbit actions and dual operators",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12040,
+          "title": "doc(Lib/General/Algebra): document bijectivity bounds in long exact sequences",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12039,
+          "title": "doc(Lib/General/Algebra): document valuation divisibility, shift differences, and Hausdorff separation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12038,
+          "title": "doc(Lib/General/Geometry): document chart locus membership, projective spans, and subfunctor preimages",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12037,
+          "title": "doc(Lib/DiscreteSeries/Bessel): document Eichler vector evaluations and ball closedness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12036,
+          "title": "doc(Lib/DiscreteSeries/Haar): document Gram coordinate continuity and determinant measurability",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12035,
+          "title": "doc(New/Derivatives/Sharpness): document loss products, partner sums, and b-place weights",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12034,
+          "title": "doc(New/Determinant/AuxiliaryForms): document turn grid tuples and matrix inversions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12033,
+          "title": "doc(Lib/GaloisRep/Hilbert90): document tame automorphism orders and identity actions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12032,
+          "title": "doc(Lib/General/Measure): document generalised indices and integral matrix adjugates",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12031,
+          "title": "doc(Lib/PadicHodge/Kisin): document Witt lifts and Frobenius group actions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12030,
+          "title": "doc(Lib/DiscreteSeries/FlenstedJensen): document block determinants, identity blocks, and adjoints",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12029,
+          "title": "doc(New/Congruences/Selmer): document prime power totients, strict monotonicity, and radius exponents",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12028,
+          "title": "doc(Lib/Weil/MixedModel): document section lifts and idempotent evaluations",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12027,
+          "title": "doc(New/Spanning/RemainingTerms): document link vector pairs, injectivity, and source projections",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12026,
+          "title": "doc(Lib/DiscreteSeries/FlenstedJensen): document smooth matrix differentiability and Lie exponentials",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12024,
+          "title": "doc(Lib/Weil/Construction): document Heisenberg form multipliers and conjugation properties",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12023,
+          "title": "doc(New/UpperBound/ElementaryDivisors): document adic filtrations, Gauss filtrations, and rootSL bounds",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "Grativy6": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 12906,
+          "title": "refactor(Spanning): reuse the integral pairing lemma for the split Gram matrix",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 12307,
+          "title": "refactor(SiegelWeil): name the quadric shift and its Hermitian pairing",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 12906,
+          "title": "refactor(Spanning): reuse the integral pairing lemma for the split Gram matrix",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 1,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "gato-guina": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 12902,
+          "title": "fix(scripts): count spaced Lean options in debt report",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12579,
+          "title": "doc(Lib/General/Analysis): clarify Sobolev trace integral",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 12579,
+          "title": "doc(Lib/General/Analysis): clarify Sobolev trace integral",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 1,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "roy7": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 12891,
+          "title": "perf(Lib/GaloisRep/BaseChange): qualify the overloaded Injective in IsBaseChangeMaps",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12890,
+          "title": "perf(Lib/PadicHodge): qualify the overloaded mk and mk' in WittCFlat.eventually_smul_sub_mem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12889,
+          "title": "perf(New/OneLift): qualify the overloaded Injective in normDet_sq_mul_det_compression",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12888,
+          "title": "perf(Lib/GaloisRep/Hilbert90): qualify the overloaded of in unitary_hilbert90_at_level",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12887,
+          "title": "perf(Lib/PadicComparison): qualify the overloaded Injective in IsCompletionBijective.of_dvd_sub_of_pow_dvd",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12886,
+          "title": "perf(Lib/DiscreteSeries/Theta): qualify the overloaded map in the Fischer inner product",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12884,
+          "title": "perf(Lib/Adelic/Adeles): qualify the overloaded mk in exists_reduction_and_idele_generator",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12883,
+          "title": "perf(Lib/Shimura/Uniformisation): qualify the overloaded congr in exists_torusModel_of_isPeriodMap",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12882,
+          "title": "perf(Lib/DiscreteSeries/Character): qualify the overloaded mk in MultiplicityOrbitalIntegral",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12881,
+          "title": "perf(Lib/PadicHodge): qualify the overloaded Injective in BlochKato",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12880,
+          "title": "refactor(New/Spanning/RemainingTerms): generalize `tsum_relIndex_range_le_submoduleZeta` to rings",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12879,
+          "title": "refactor(Lib/Adelic/Witt): generalize `rank_le_card_preimage_of_isotropic` to finite column types",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12878,
+          "title": "refactor(New/Spanning/Unfolding): generalize `rank_add_finrank_ker_perp` to finite column types",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12877,
+          "title": "refactor(Lib/General/Groups): generalize `continuous_iff_forall_isOpen_ker_comp` to `ContinuousMul`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 12876,
+          "title": "refactor(New/Reduction/Lattices): generalize `isAlgebraic_of_bounded_real_orbits` to commutative rings",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -8062,42 +8991,6 @@
           "title": "refactor(Lib/GaloisRep/Main/OddRank): extract exists_monoidHom_eq_of_mul_mem",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11928,
-          "title": "refactor(New/OneLift/HeckeValues/AlgebraicPartSize): extract log_norm_map_integralAlgebraicPart_div_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11924,
-          "title": "refactor(Lib/PadicHodge/PeriodRings/DeRhamPeriods): extract eq_zero_of_frobEnd_eq_mul_of_mu_sq_dvd",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11907,
-          "title": "refactor(New/Spanning/Frames/Depth): extract isOrthogonalBelow_weylElem_mul_mulVec",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11905,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth): extract norm_sub_one_div_mul_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11903,
-          "title": "refactor(Lib/ClassField/GreenbergWiles/RelationsModL): extract exists_relation_sum_eq_of_ker",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11902,
-          "title": "refactor(New/Spanning/Unfolding/ReducedPoints): extract mul_apply_eq_add_of_unitriangular",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8628,46 +9521,10 @@
           "title": "refactor(Lib/GaloisRep/Main/OddRank): extract exists_monoidHom_eq_of_mul_mem",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11928,
-          "title": "refactor(New/OneLift/HeckeValues/AlgebraicPartSize): extract log_norm_map_integralAlgebraicPart_div_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11924,
-          "title": "refactor(Lib/PadicHodge/PeriodRings/DeRhamPeriods): extract eq_zero_of_frobEnd_eq_mul_of_mu_sq_dvd",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11907,
-          "title": "refactor(New/Spanning/Frames/Depth): extract isOrthogonalBelow_weylElem_mul_mulVec",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11905,
-          "title": "refactor(Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth): extract norm_sub_one_div_mul_le",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11903,
-          "title": "refactor(Lib/ClassField/GreenbergWiles/RelationsModL): extract exists_relation_sum_eq_of_ker",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11902,
-          "title": "refactor(New/Spanning/Unfolding/ReducedPoints): extract mul_apply_eq_add_of_unitriangular",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 9,
+      "main_commits": 3,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -8848,84 +9705,6 @@
           "title": "refactor(Weil/CompactLift): use MvPolynomial.rescale in ThetaKernelDefs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11923,
-          "title": "refactor(New/Derivatives/Divisibility): use subst_rescale in NormalForm",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11922,
-          "title": "refactor(GaloisRep/Main): use ncard_primesOver_mul_orderOf_eq_totient in QuadraticStep",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11921,
-          "title": "refactor(Adelic/Unitary): use ContinuousAt.matrix_inv and drop unused imports in WeakApproximation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11919,
-          "title": "refactor(New/Spanning/Bessel): prove measurable_convolutionWeight step with fun_prop in SobolevBound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11918,
-          "title": "refactor(New/Spanning/Bessel): prove continuous_besselIntegrand with fun_prop in LargeFunction",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11917,
-          "title": "refactor(New/Congruences/Lifting): use multiplicity_factorial_le_div in CupProductBound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11916,
-          "title": "refactor(New/Derivatives/Vacuum): use subst_rescale in TightFrames",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11915,
-          "title": "refactor(New/Derivatives/Sharpness): use norm_eq_one_of_norm_one_sub_lt_one in OneCurve",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11914,
-          "title": "refactor(New/UpperBound/Seesaw): scope Fact N.Prime to the final lemma in AdmissibleEvaluation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11913,
-          "title": "refactor(Shimura/AbelianScheme): use IsFirstOrderThickening.SpecMap_iff in TangentCoordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11912,
-          "title": "refactor(DiscreteSeries/Theta): use MvPolynomial.taylor in FockJointHarmonics",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11911,
-          "title": "refactor(ClassField/Places): use eq_one_of_pow_eq_one_of_sub_one_mem in DecompositionCyclotomic",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11910,
-          "title": "refactor(New/Reduction): use Tau Ceti's Nat.modEq_div_two_sub_one_iff in OneSidedBound",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9042,64 +9821,10 @@
           "title": "refactor(General/Topology): use hasBasis_nhds_one_unitsPrincipal in Topology",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11923,
-          "title": "refactor(New/Derivatives/Divisibility): use subst_rescale in NormalForm",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11922,
-          "title": "refactor(GaloisRep/Main): use ncard_primesOver_mul_orderOf_eq_totient in QuadraticStep",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11921,
-          "title": "refactor(Adelic/Unitary): use ContinuousAt.matrix_inv and drop unused imports in WeakApproximation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11917,
-          "title": "refactor(New/Congruences/Lifting): use multiplicity_factorial_le_div in CupProductBound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11915,
-          "title": "refactor(New/Derivatives/Sharpness): use norm_eq_one_of_norm_one_sub_lt_one in OneCurve",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11913,
-          "title": "refactor(Shimura/AbelianScheme): use IsFirstOrderThickening.SpecMap_iff in TangentCoordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11912,
-          "title": "refactor(DiscreteSeries/Theta): use MvPolynomial.taylor in FockJointHarmonics",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11911,
-          "title": "refactor(ClassField/Places): use eq_one_of_pow_eq_one_of_sub_one_mem in DecompositionCyclotomic",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11910,
-          "title": "refactor(New/Reduction): use Tau Ceti's Nat.modEq_div_two_sub_one_iff in OneSidedBound",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 16,
+      "main_commits": 17,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -9224,557 +9949,6 @@
       "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "gathre": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 12614,
-          "title": "doc(New/UpperBound/Objects): document rank positivity, liftWeight step identities, and half-gap lower bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12613,
-          "title": "doc(New/Derivatives/Field): document nonvanishing of piM/piMBar, finiteness of chosen places, and orders of local characters",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12612,
-          "title": "doc(Lib/Weil/Unramified): document residueOrZero and basicCosetRep properties",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12611,
-          "title": "doc(New/Reduction/Lattices): document conjugate isomorphism, integral vector membership, index monotonicity, and nonzero volume",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12610,
-          "title": "doc(Lib/General/Measure): document modulus properties and flatChart measurability",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12609,
-          "title": "doc(Lib/General/Groups): document character membership, virtual characters, and class functions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12608,
-          "title": "doc(Lib/Shimura/HeckeTower): document group ring action, marked reflection polynomial, and neat level nonvanishing",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12607,
-          "title": "doc(Lib/Weil/DualPair): document adelic frames of induced source and target splittings",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12606,
-          "title": "doc(Lib/SiegelWeil/Formula): document zero homSlice, column-span orthogonality, and Lagrangian uniqueness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12605,
-          "title": "doc(New/UpperBound/Size): document scaling generator properties and empty ramifying operator",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12604,
-          "title": "doc(Lib/General/LinearAlgebra): document compUpTo, pure tensor, and lift base and step formulas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12603,
-          "title": "doc(New/Spanning/Unfolding): document idOrInvAdjoint, reduceAboveM, and ideleM properties",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12529,
-          "title": "doc(New/UpperBound/ElementaryDivisors): document defect threshold bound and basic Frobenius cycle properties",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12528,
-          "title": "doc(Lib/SiegelWeil/UnramifiedSeries): document cosetRep projection and openness and countability for localLevel",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12527,
-          "title": "doc(Lib/Adelic/Unitary): document componentOn evaluations, support membership, signMatrix negation, and adeleMatrix_neg",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12526,
-          "title": "doc(Lib/SiegelWeil/Tower): document hermitianPart formula, radical element membership, and closedness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12525,
-          "title": "doc(Lib/Weil/DualPair): document matrixToVec linearity, onHom adelic matrix, and continuity of onHom and det",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12524,
-          "title": "doc(Lib/Shimura/ComplexTheta): document Fourier character formula, Riemann form pullback, and theta shift laws",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12523,
-          "title": "doc(Lib/ClassField/HeckeCharacter): document triviality at places and surjectivity of modulus matrix reduction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12522,
-          "title": "doc(Lib/Adelic/AutomorphicForms): document USign left multiplication nonvanishing and IsIntBounded closure laws",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12521,
-          "title": "doc(Lib/CM/Sigma): document weierstrassPMulSq on lattice and basic properties of the sigma function",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12520,
-          "title": "doc(New/Congruences/GaloisRepresentations): document cyclotomic embedding, conjugate places above M, and inverse cyclotomic continuity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12459,
-          "title": "doc(Lib/DiscreteSeries/FlenstedJensen): document matrix inversion analyticity and block-diagonal adjoints",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12458,
-          "title": "doc(New/UpperBound/Objects): document entries and rank after inserting a centre",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12457,
-          "title": "doc(New/UpperBound/Objects): document lift weight gap bound and grid centre stem size",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12456,
-          "title": "doc(Lib/Adelic/AutomorphicForms): document L2 membership, zero form, and height positivity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12455,
-          "title": "doc(New/Appendix/DiscreteSeries): document scalar homogeneity of alternatingSignForm",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12454,
-          "title": "doc(Lib/CM/FormalGroup): document translated parameter Taylor coefficients and inseparable degree powers",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12453,
-          "title": "doc(Lib/Adelic/Unitary): document adelic matrix multiplicativity and continuity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12452,
-          "title": "doc(New/Spanning/RemainingTerms): document Eichler shift measurability and kernel bound nonnegativity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12451,
-          "title": "doc(New/Congruences/Lifting): document zero-shifted standard orders and Frobenius unit actions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12450,
-          "title": "doc(Lib/DiscreteSeries/Theta): document Fock dual pair swap involution and row matrix units",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12181,
-          "title": "doc(New/OneLift/ComparisonOperator): document untwisted modulus ideal and positive kernel weights",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12180,
-          "title": "doc(Lib/DiscreteSeries/Bruhat): document opposite index involution and level map continuity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12179,
-          "title": "doc(New/Spanning/Bessel): document dual frame continuity and sphere mass regularity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12177,
-          "title": "doc(Lib/Shimura/TraceFormula): document polynomial evaluation on conjugated units and block membership",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12176,
-          "title": "doc(Lib/ClassField/HeckeCharacter): document circle character inverse and divStar value",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12175,
-          "title": "doc(Lib/General/NumberTheory): document coefficient ring divisibility via ell-adic valuation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12174,
-          "title": "doc(Lib/Weil/Fock): document Fock space moment scaling and integral representation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12173,
-          "title": "doc(New/UpperBound/Objects): document class points agreement and chosen place cardinality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12172,
-          "title": "doc(New/Congruences): document upper bound for geometric log weight sums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12171,
-          "title": "doc(Lib/ClassField/GreenbergWiles): document N-units membership condition",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12112,
-          "title": "doc(Lib/ClassField/GaloisCohomology): document 1-coboundary membership and fractional representative identities",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12111,
-          "title": "doc(Lib/PadicComparison): document derived completeness of products, equivalences, and prime regular action",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12110,
-          "title": "doc(Lib/Cohomology/ProperBaseChange): document subring closure range inclusion and splitting bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12107,
-          "title": "doc(Lib/Shimura/HeckeTower): document unitary and component identities for split place conjugation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12106,
-          "title": "doc(Lib/Cohomology): document single basis evaluation of the Leray-Hirsch map",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12105,
-          "title": "doc(New/Congruences/FirstOrder): document regular scalar multiplication on integral endomorphisms",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12104,
-          "title": "doc(New/UpperBound/Objects): document label property of allowed polynomials",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12103,
-          "title": "doc(New/UpperBound/Divisibility): document norm bound for the conjugate chain element",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12102,
-          "title": "doc(New/Congruences/Selmer): document tied Selmer class cocycle boundary containment",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12101,
-          "title": "doc(Lib/Adelic/AutomorphicForms): document transporter set membership equivalence",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12100,
-          "title": "doc(New/UpperBound/Objects): document reduction surjectivity and GL section identity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12099,
-          "title": "doc(Lib/Weil/Periods): document string power vanishing and string projection on string sums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12098,
-          "title": "doc(New/Determinant/AuxiliaryForms): document self column grid path identity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12069,
-          "title": "doc(Lib/DiscreteSeries/Character): document alternant self-coefficient identity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12068,
-          "title": "doc(Lib/GLn/SchurModule): document interlacing sequence characterization",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12067,
-          "title": "doc(New/Spanning/Unfolding): document unit sphere and total frame mass positivity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 12066,
-          "title": "doc(Lib/CM/FormalGroup): document constant and linear coefficients of formal parameters",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12065,
-          "title": "doc(Lib/Weil/DualPair): document finite action Kronecker products and local evaluations",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 12063,
-          "title": "doc(New/Congruences/Lifting): document step back identities and depth operator evaluation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12062,
-          "title": "doc(Lib/ClassField/HeckeCharacter): document AutChar.HasWeight.of_weight_eq",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12060,
-          "title": "doc(Lib/PadicHodge/Crystalline): document period tensor base change and pUnit coercion",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12059,
-          "title": "doc(New/Congruences/Selmer): document Euler factor base cases and exponent induction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12058,
-          "title": "doc(Lib/Cohomology/Etale): document monomorphisms and intersections of dense subfunctors",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12057,
-          "title": "doc(Lib/Adelic/Hecke): document level space inclusion for smaller subgroups",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 12043,
-          "title": "doc(Lib/CM/Integrality): document Taylor theta exponentials and linear series derivatives",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12042,
-          "title": "doc(New/Congruences/FirstOrder): document modular reductions, weighted sums, and coset norms",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12041,
-          "title": "doc(New/UpperBound/ElementaryDivisors): document tensor orbit actions and dual operators",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12040,
-          "title": "doc(Lib/General/Algebra): document bijectivity bounds in long exact sequences",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12039,
-          "title": "doc(Lib/General/Algebra): document valuation divisibility, shift differences, and Hausdorff separation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12038,
-          "title": "doc(Lib/General/Geometry): document chart locus membership, projective spans, and subfunctor preimages",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12037,
-          "title": "doc(Lib/DiscreteSeries/Bessel): document Eichler vector evaluations and ball closedness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12036,
-          "title": "doc(Lib/DiscreteSeries/Haar): document Gram coordinate continuity and determinant measurability",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12035,
-          "title": "doc(New/Derivatives/Sharpness): document loss products, partner sums, and b-place weights",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12034,
-          "title": "doc(New/Determinant/AuxiliaryForms): document turn grid tuples and matrix inversions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12033,
-          "title": "doc(Lib/GaloisRep/Hilbert90): document tame automorphism orders and identity actions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12032,
-          "title": "doc(Lib/General/Measure): document generalised indices and integral matrix adjugates",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12031,
-          "title": "doc(Lib/PadicHodge/Kisin): document Witt lifts and Frobenius group actions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12030,
-          "title": "doc(Lib/DiscreteSeries/FlenstedJensen): document block determinants, identity blocks, and adjoints",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12029,
-          "title": "doc(New/Congruences/Selmer): document prime power totients, strict monotonicity, and radius exponents",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12028,
-          "title": "doc(Lib/Weil/MixedModel): document section lifts and idempotent evaluations",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12027,
-          "title": "doc(New/Spanning/RemainingTerms): document link vector pairs, injectivity, and source projections",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12026,
-          "title": "doc(Lib/DiscreteSeries/FlenstedJensen): document smooth matrix differentiability and Lie exponentials",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12024,
-          "title": "doc(Lib/Weil/Construction): document Heisenberg form multipliers and conjugation properties",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 12023,
-          "title": "doc(New/UpperBound/ElementaryDivisors): document adic filtrations, Gauss filtrations, and rootSL bounds",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "gato-guina": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 12579,
-          "title": "doc(Lib/General/Analysis): clarify Sobolev trace integral",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 12579,
-          "title": "doc(Lib/General/Analysis): clarify Sobolev trace integral",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 1,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -10038,12 +10212,6 @@
           "title": "doc(New/Congruences/Selmer/GeneralTheorem): drop `ℓ`-power order from `IsSmallTwist` summary",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11933,
-          "title": "doc(Lib/Weil/MixedModel/IsotropicSplitting): describe `𝒮 V` correctly in `IsMixedLaw`",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -10118,12 +10286,6 @@
           "title": "doc(New/Congruences/Selmer/GeneralTheorem): drop `ℓ`-power order from `IsSmallTwist` summary",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11933,
-          "title": "doc(Lib/Weil/MixedModel/IsotropicSplitting): describe `𝒮 V` correctly in `IsMixedLaw`",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -10143,36 +10305,6 @@
         }
       ],
       "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "Grativy6": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 12307,
-          "title": "refactor(SiegelWeil): name the quadric shift and its Hermitian pairing",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 11927,
-          "title": "refactor(Spanning): evaluate the last-column determinant before the rank split",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 11927,
-          "title": "refactor(Spanning): evaluate the last-column determinant before the rank split",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
       "prs_batch_queue": [],
       "main_commits": 0,
       "merge_commits_authored": 0,
@@ -10242,8 +10374,8 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 279,
-        "unlabeled": 17
+        "labeled": 280,
+        "unlabeled": 10
       }
     },
     "mathiasbynens": {
@@ -10309,42 +10441,6 @@
           "title": "refactor(Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp): split `transvection_mul_transvectionBorelInv_gram`",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11904,
-          "title": "refactor(Lib/DiscreteSeries/Rigidity/KernelFixes): split `coeff_eq_dsCoeff_of_isKHighest`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11900,
-          "title": "refactor(Lib/Shimura/Deformation/TangentCount): split `finrank_le_of_placeTorsion`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11899,
-          "title": "refactor(Lib/Shimura/AbelianScheme/Pairings): split `Variety.locallyQuasiFinite_of_pull_picClass`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11898,
-          "title": "refactor(Lib/Shimura/ThetaModuli/ThetaFamilyRigidity): split `FullLevelStructure.exists_pullback`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11897,
-          "title": "refactor(Lib/Shimura/ThetaNormality/RiemannRelation): extract `valuation_card_mul_thetaCoord_le`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11896,
-          "title": "refactor(New/Spanning/Frames/RealShells): split `formConst_mul_lintegral_le`",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -10393,36 +10489,6 @@
         {
           "number": 12113,
           "title": "refactor(Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp): split `transvection_mul_transvectionBorelInv_gram`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11900,
-          "title": "refactor(Lib/Shimura/Deformation/TangentCount): split `finrank_le_of_placeTorsion`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11899,
-          "title": "refactor(Lib/Shimura/AbelianScheme/Pairings): split `Variety.locallyQuasiFinite_of_pull_picClass`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11898,
-          "title": "refactor(Lib/Shimura/ThetaModuli/ThetaFamilyRigidity): split `FullLevelStructure.exists_pullback`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11897,
-          "title": "refactor(Lib/Shimura/ThetaNormality/RiemannRelation): extract `valuation_card_mul_thetaCoord_le`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11896,
-          "title": "refactor(New/Spanning/Frames/RealShells): split `formConst_mul_lintegral_le`",
           "state": "closed",
           "batch_queue": false
         }
@@ -10547,12 +10613,6 @@
           "title": "refactor(Lib/General/Measure): use Tau Ceti's fiber measure lemmas",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11909,
-          "title": "refactor(Lib/CM): deduce `classGroup_sq_bijective` from Tau Ceti's ambiguous class number formula",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -10571,12 +10631,6 @@
         {
           "number": 11943,
           "title": "refactor(Lib/General/Measure): use Tau Ceti's fiber measure lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 11909,
-          "title": "refactor(Lib/CM): deduce `classGroup_sq_bijective` from Tau Ceti's ambiguous class number formula",
           "state": "closed",
           "batch_queue": false
         }
@@ -10601,12 +10655,6 @@
           "title": "refactor: drop unused instance arguments from twelve private declarations",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11929,
-          "title": "refactor: drop unused instance arguments from four lemmas",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -10621,31 +10669,8 @@
           "title": "refactor: drop unused instance arguments from twelve private declarations",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 11929,
-          "title": "refactor: drop unused instance arguments from four lemmas",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "cgdusek": {
-      "association": "NONE",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 11932,
-          "title": "feat(New/OneLift): retain the main-pair height in the Hecke product",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 0,
       "merge_commits_authored": 0,
@@ -10712,7 +10737,7 @@
       }
     },
     "Kim Morrison": {
-      "messages": 78,
+      "messages": 76,
       "reactions_received": 100,
       "topics": {
         "RH: dependency map of the proof": 1,
@@ -10723,8 +10748,8 @@
         "RH: conserving original proof": 1,
         "RH: nonconstructive axioms in Alpöge's proof": 1,
         "RH: why clean up the proof": 1,
-        "New proof in 300k lines": 41,
         "Getting the standard material from Masullo into Tau Ceti": 8,
+        "New proof in 300k lines": 39,
         "Library design discrepancies between RH/Mathlib/TauCeti": 12,
         "maxHeartbeats for RH repo": 1,
         "Tracking #adaptation_note use in RH": 1,
@@ -10735,11 +10760,59 @@
         "Danger of reversing the human–tool relationship": 1
       }
     },
+    "David Loeffler": {
+      "messages": 55,
+      "reactions_received": 99,
+      "topics": {
+        "Getting the standard material from Masullo into Tau Ceti": 8,
+        "New proof in 300k lines": 23,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 9,
+        "Merged PR's reducing readability": 1,
+        "Semantic alignment with literature": 2,
+        "Can generalization go too far? How much is too much?": 3,
+        "Preserving formalisations no longer needed for GRH": 9
+      }
+    },
+    "David Michael Roberts": {
+      "messages": 14,
+      "reactions_received": 34,
+      "topics": {
+        "Getting the standard material from Masullo into Tau Ceti": 1,
+        "New proof in 300k lines": 12,
+        "Danger of reversing the human–tool relationship": 1
+      }
+    },
+    "David Ang": {
+      "messages": 4,
+      "reactions_received": 2,
+      "topics": {
+        "Getting the standard material from Masullo into Tau Ceti": 2,
+        "New proof in 300k lines": 2
+      }
+    },
+    "Filippo A. E. Nuccio": {
+      "messages": 12,
+      "reactions_received": 5,
+      "topics": {
+        "Getting the standard material from Masullo into Tau Ceti": 1,
+        "New proof in 300k lines": 6,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 2,
+        "Semantic alignment with literature": 2,
+        "Preserving formalisations no longer needed for GRH": 1
+      }
+    },
+    "Ryan McCorvie": {
+      "messages": 1,
+      "reactions_received": 0,
+      "topics": {
+        "Getting the standard material from Masullo into Tau Ceti": 1
+      }
+    },
     "Jonathan Roy": {
-      "messages": 283,
+      "messages": 285,
       "reactions_received": 51,
       "topics": {
-        "New proof in 300k lines": 214,
+        "New proof in 300k lines": 216,
         "Library design discrepancies between RH/Mathlib/TauCeti": 6,
         "Why clean up the proof": 1,
         "maxHeartbeats for RH repo": 13,
@@ -10758,44 +10831,11 @@
         "New proof in 300k lines": 4
       }
     },
-    "David Loeffler": {
-      "messages": 55,
-      "reactions_received": 99,
-      "topics": {
-        "New proof in 300k lines": 23,
-        "Getting the standard material from Masullo into Tau Ceti": 8,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 9,
-        "Merged PR's reducing readability": 1,
-        "Semantic alignment with literature": 2,
-        "Can generalization go too far? How much is too much?": 3,
-        "Preserving formalisations no longer needed for GRH": 9
-      }
-    },
-    "David Michael Roberts": {
-      "messages": 14,
-      "reactions_received": 34,
-      "topics": {
-        "New proof in 300k lines": 12,
-        "Getting the standard material from Masullo into Tau Ceti": 1,
-        "Danger of reversing the human–tool relationship": 1
-      }
-    },
     "Vilim Lendvaj": {
       "messages": 1,
       "reactions_received": 2,
       "topics": {
         "New proof in 300k lines": 1
-      }
-    },
-    "Filippo A. E. Nuccio": {
-      "messages": 12,
-      "reactions_received": 5,
-      "topics": {
-        "New proof in 300k lines": 6,
-        "Getting the standard material from Masullo into Tau Ceti": 1,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 2,
-        "Semantic alignment with literature": 2,
-        "Preserving formalisations no longer needed for GRH": 1
       }
     },
     "Jack McCarthy": {
@@ -10857,7 +10897,7 @@
     },
     "Felix Pernegger": {
       "messages": 1,
-      "reactions_received": 4,
+      "reactions_received": 5,
       "topics": {
         "New proof in 300k lines": 1
       }
@@ -10869,22 +10909,22 @@
         "New proof in 300k lines": 4
       }
     },
+    "Chris Birkbeck": {
+      "messages": 39,
+      "reactions_received": 25,
+      "topics": {
+        "New proof in 300k lines": 17,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 4,
+        "Semantic alignment with literature": 5,
+        "TauCeti: analytic number theory roadmaps and GRH": 2,
+        "Preserving formalisations no longer needed for GRH": 11
+      }
+    },
     "Barinder S Banwait": {
       "messages": 4,
       "reactions_received": 6,
       "topics": {
         "New proof in 300k lines": 4
-      }
-    },
-    "Chris Birkbeck": {
-      "messages": 38,
-      "reactions_received": 25,
-      "topics": {
-        "New proof in 300k lines": 16,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 4,
-        "Semantic alignment with literature": 5,
-        "TauCeti: analytic number theory roadmaps and GRH": 2,
-        "Preserving formalisations no longer needed for GRH": 11
       }
     },
     "Kim Morrison :bot:": {
@@ -11021,14 +11061,6 @@
         "idea: upstreaming-extension for vscode": 1
       }
     },
-    "David Ang": {
-      "messages": 5,
-      "reactions_received": 2,
-      "topics": {
-        "New proof in 300k lines": 3,
-        "Getting the standard material from Masullo into Tau Ceti": 2
-      }
-    },
     "Aarre Lisakki": {
       "messages": 1,
       "reactions_received": 1,
@@ -11148,13 +11180,6 @@
       "reactions_received": 11,
       "topics": {
         "New proof in 300k lines": 1
-      }
-    },
-    "Ryan McCorvie": {
-      "messages": 1,
-      "reactions_received": 0,
-      "topics": {
-        "Getting the standard material from Masullo into Tau Ceti": 1
       }
     },
     "Yury G. Kudryashov": {
@@ -11488,6 +11513,12 @@
     },
     {
       "topic": "New proof in 300k lines",
+      "sender": "Felix Pernegger",
+      "reactions": 5,
+      "snippet": "@_**Rohan Arun|1241826** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/645163152): ```quote I’d be very happy if we could one day get the general public to donat"
+    },
+    {
+      "topic": "New proof in 300k lines",
       "sender": "Jack McCarthy",
       "reactions": 5,
       "snippet": "@_**Bartosz Naskręcki|321214** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643825957): ```quote Full deformalization from me  https://nasqret.github.io/riemann"
@@ -11509,12 +11540,6 @@
       "sender": "David Loeffler",
       "reactions": 5,
       "snippet": "I think there are two points here, (a) \"GRH uses Bmax rather than Bcris in its definition of crystalline\", which is equivalent to the literature definition but not trivially so, and (b) \"GRH uses the *name* Bcris for the object generally ca"
-    },
-    {
-      "topic": "New proof in 300k lines",
-      "sender": "Felix Pernegger",
-      "reactions": 4,
-      "snippet": "@_**Rohan Arun|1241826** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/645163152): ```quote I’d be very happy if we could one day get the general public to donat"
     },
     {
       "topic": "New proof in 300k lines",
