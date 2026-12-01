@@ -1,44 +1,43 @@
-# Community Context Brief (Auto-generated 2026-12-01T16:53:01Z)
+# Community Context Brief (Auto-generated 2026-12-01T17:50:10Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:17], merged PRs=88 (#12680, #12633, #12624, #12597, #12592, #12584, #12548, #12537), main commits=15
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:231, unlabeled:29], merged PRs=0 (none), main commits=0
-- **CollinYuanjieRen** (`CONTRIBUTOR`): privileged=[none], merged PRs=78 (#12600, #12542, #12484, #12483, #12472, #12466, #12441, #12418), main commits=19
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:15], merged PRs=86 (#12680, #12633, #12624, #12597, #12592, #12584, #12548, #12537), main commits=15
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:251, unlabeled:27], merged PRs=0 (none), main commits=0
+- **CollinYuanjieRen** (`CONTRIBUTOR`): privileged=[none], merged PRs=74 (#12600, #12542, #12484, #12483, #12472, #12466, #12441, #12418), main commits=19
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=233 [#12654, #12653, #12652, #12650, #12649], batch_queue=0 [], opened=337
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=107 [#12587, #12487, #12479, #12474, #12468], batch_queue=0 [], opened=117
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=82 [#12651, #12630, #12620, #12616, #12601], batch_queue=0 [], opened=101
+- **alkor2000** (`CONTRIBUTOR`): merged=226 [#12654, #12653, #12652, #12650, #12649], batch_queue=0 [], opened=347
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=105 [#12587, #12487, #12479, #12474, #12468], batch_queue=0 [], opened=115
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=80 [#12651, #12630, #12620, #12616, #12601], batch_queue=0 [], opened=104
 - **gmberton** (`CONTRIBUTOR`): merged=25 [#12248, #12247, #12242, #11923, #11922], batch_queue=0 [], opened=36
 - **mathiasbynens** (`CONTRIBUTOR`): merged=17 [#12128, #12127, #12126, #12125, #12124], batch_queue=0 [], opened=20
-- **dilarasoylu** (`CONTRIBUTOR`): merged=15 [#11996, #11970, #11943, #11909, #11886], batch_queue=0 [], opened=28
+- **dilarasoylu** (`CONTRIBUTOR`): merged=13 [#11996, #11970, #11943, #11909, #11886], batch_queue=0 [], opened=26
 - **ktakamatu** (`CONTRIBUTOR`): merged=12 [#12380, #12316, #12308, #12284, #12280], batch_queue=0 [], opened=13
-- **Grativy6** (`CONTRIBUTOR`): merged=10 [#11927, #11894, #11885, #11850, #11839], batch_queue=0 [], opened=18
+- **Grativy6** (`CONTRIBUTOR`): merged=8 [#11927, #11894, #11885, #11850, #11839], batch_queue=0 [], opened=14
 - **haytmnjwgyge** (`CONTRIBUTOR`): merged=6 [#12557, #12443, #12391, #12368, #12349], batch_queue=0 [], opened=6
 - **Sheape** (`CONTRIBUTOR`): merged=5 [#12509, #12477, #12379, #12340, #12236], batch_queue=0 [], opened=5
 - **JUSTWE-AWAY** (`CONTRIBUTOR`): merged=4 [#12564, #12430, #11882, #11852], batch_queue=0 [], opened=6
 - **maaz7409** (`CONTRIBUTOR`): merged=3 [#11973, #11938, #11929], batch_queue=0 [], opened=3
 - **norhh** (`CONTRIBUTOR`): merged=2 [#11763, #11746], batch_queue=0 [], opened=2
-- **yidakra** (`CONTRIBUTOR`): merged=1 [#11716], batch_queue=0 [], opened=2
 - **cakirmert** (`CONTRIBUTOR`): merged=1 [#12197], batch_queue=0 [], opened=1
 - **TitiSkywalker** (`CONTRIBUTOR`): merged=1 [#12298], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **Kim Morrison**: 81 msgs, 118 reactions
+- **Kim Morrison**: 79 msgs, 105 reactions
 - **David Loeffler**: 55 msgs, 99 reactions
 - **Riccardo Brasca**: 35 msgs, 68 reactions
 - **Jonathan Roy**: 282 msgs, 52 reactions
-- **Thomas Murrills**: 29 msgs, 40 reactions
 - **David Michael Roberts**: 14 msgs, 34 reactions
 - **Andrew Sutherland**: 5 msgs, 32 reactions
-- **Jack McCarthy**: 30 msgs, 29 reactions
+- **Jack McCarthy**: 31 msgs, 30 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Chris Birkbeck**: 38 msgs, 25 reactions
 - **Luke Sernau**: 4 msgs, 16 reactions
 - **Luke B**: 4 msgs, 14 reactions
+- **Thomas Murrills**: 28 msgs, 12 reactions
 - **Snir Broshi**: 17 msgs, 12 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
@@ -46,22 +45,20 @@
 - **Ashvin Swaminathan**: 1 msgs, 10 reactions
 - **Toby Gee**: 1 msgs, 10 reactions
 - **Marc Huisinga**: 2 msgs, 8 reactions
+- **Rohan Arun**: 11 msgs, 7 reactions
 - **Ashley Holman**: 2 msgs, 7 reactions
-- **Rohan Arun**: 10 msgs, 6 reactions
 - **Joseph Richey**: 8 msgs, 6 reactions
 - **Barinder S Banwait**: 4 msgs, 6 reactions
 - **Michael Rubinstein**: 1 msgs, 6 reactions
 - **Michael Stoll**: 1 msgs, 6 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
-- [New proof in 300k lines] **Thomas Murrills** (rx:28): @**Luke Sernau** First off, as one of the community repo maintainers here congrats and thanks! :tada: This is a massive step towards our goals of accessibility of the proof, readability, and integrating this proof with the community :)  @_*
 - [New proof in 300k lines] **Andrew Sutherland** (rx:22): `lake comparator --paranoid` passed
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Riccardo Brasca** (rx:13): It is worth to mention that there are interesting things in the first version that are not in the second one. So having both is *better* than only the second one.
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
 - [New proof in 300k lines] **Luke B** (rx:13): A lot of credit on making that cleanup possible should go to Kim. I've been programming since the '90s, and I've never had onboarding onto a project go as smoothly as to Tau Ceti before. Reducing the minimum to get started to a one-liner th
-- [New proof in 300k lines] **Kim Morrison** (rx:13): https://github.com/leanprover-community/riemann-hypothesis is now the 300kLOC proof, with a cache
 - [New proof in 300k lines] **David Loeffler** (rx:12): This is fantastic – the kind of cleanup I really was hoping for all along (cleaning up the mathematics, not just optimizing the build). It's making both Tau Ceti *and* RH better.
 - [New proof in 300k lines] **Kim Morrison** (rx:12): We're on v4.37.0-rc1 now
 - [New proof in 300k lines] **Luke Sernau** (rx:11): @_**Jake Levinson|391579** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643714455): ```quote @**Luke Sernau** Can you say a bit more about what else was removed
@@ -79,3 +76,5 @@
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
 - [New proof in 300k lines] **Kim Morrison** (rx:7): (One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL
 - [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
+- [New proof in 300k lines] **Andrew Sutherland** (rx:7): In case anyone else checking the proof wants these for comparison:  Exports made by `lake comparator` (Lean v4.35.0) from https://github.com/lsernau/grh-lean at commit `72fead10`.  | Export | Bytes | SHA-256 | |---|---|---| | Challenge | 35
+- [New proof in 300k lines] **Kim Morrison** (rx:7): @_**Artie Khovanov|400289** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643732779): ```quote Not to get too off-topic but I don't really see the attraction of 
