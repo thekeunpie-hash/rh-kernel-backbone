@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 205,
+  "commits_measured": 207,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,41 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "dbe134f6f6a30958049394712228871ed51f363c",
-    "date": "2026-12-01T04:06:26Z",
-    "subject": "Merge pull request #12328 from leanprover-community/batch/m181-on-main",
-    "pr": 12328,
+    "sha": "8045ff78e88d8b947691c94b849fe9a0fabba6da",
+    "date": "2026-12-01T04:37:23Z",
+    "subject": "Merge pull request #12337 from leanprover-community/batch/m183-on-main",
+    "pr": 12337,
     "files": 806,
-    "lines": 482349,
-    "code": 297329,
-    "theorems": 18138,
+    "lines": 482501,
+    "code": 297425,
+    "theorems": 18142,
     "defs": 5613,
     "imports": 4561,
     "heartbeats": 0,
     "repeats": 60,
-    "statements": 17590
+    "statements": 17594
   },
-  "code_left_pct": 99.72,
-  "code_removed": 831,
+  "code_left_pct": 99.75,
+  "code_removed": 735,
   "recent_changes": [
+    {
+      "sha": "8045ff78e88d8b947691c94b849fe9a0fabba6da",
+      "date": "2026-12-01T04:37:23Z",
+      "subject": "Merge pull request #12337 from leanprover-community/batch/m183-on-main",
+      "pr": 12337,
+      "code": 297425,
+      "code_delta": 46,
+      "theorems_delta": 2
+    },
+    {
+      "sha": "14e507a08fce9795bca09dc2b9454c2656cb6320",
+      "date": "2026-12-01T04:21:48Z",
+      "subject": "Merge pull request #12333 from leanprover-community/batch/m182-on-main",
+      "pr": 12333,
+      "code": 297379,
+      "code_delta": 50,
+      "theorems_delta": 2
+    },
     {
       "sha": "dbe134f6f6a30958049394712228871ed51f363c",
       "date": "2026-12-01T04:06:26Z",
@@ -129,24 +147,6 @@
       "code": 296860,
       "code_delta": 7,
       "theorems_delta": 1
-    },
-    {
-      "sha": "cb166a9cf8e7507f0e482917b005e42528c471b4",
-      "date": "2026-12-01T01:28:48Z",
-      "subject": "Merge pull request #12282 from leanprover-community/batch/m171-on-main",
-      "pr": 12282,
-      "code": 296853,
-      "code_delta": 9,
-      "theorems_delta": 1
-    },
-    {
-      "sha": "a285cf46d8909d14f2f57a9413a9a4c334b8b2dc",
-      "date": "2026-12-01T00:56:45Z",
-      "subject": "Merge pull request #12271 from leanprover-community/batch/m170-on-main",
-      "pr": 12271,
-      "code": 296844,
-      "code_delta": 58,
-      "theorems_delta": 3
     }
   ],
   "series": [
@@ -969,6 +969,14 @@
     [
       "2026-12-01T04:06:26Z",
       297329
+    ],
+    [
+      "2026-12-01T04:21:48Z",
+      297379
+    ],
+    [
+      "2026-12-01T04:37:23Z",
+      297425
     ]
   ]
 }
