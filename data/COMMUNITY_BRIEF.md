@@ -1,57 +1,58 @@
-# Community Context Brief (Auto-generated 2026-12-02T01:37:35Z)
+# Community Context Brief (Auto-generated 2026-12-02T02:39:48Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:17, labeled:2], merged PRs=77 (#13049, #13039, #13029, #13016, #13004, #12993, #12981, #12968), main commits=17
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:315, unlabeled:33], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:14, labeled:2], merged PRs=78 (#13078, #13068, #13058, #13049, #13039, #13029, #13016, #13004), main commits=19
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:313, unlabeled:36], merged PRs=0 (none), main commits=0
+- **ktakamatu** (`CONTRIBUTOR`): privileged=[none], merged PRs=12 (#12989, #12985, #12973, #12384, #12380, #12316, #12308, #12284), main commits=8
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=389 [#13027, #13024, #13023, #13022, #13021], batch_queue=0 [], opened=503
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=93 [#12922, #12840, #12831, #12822, #12818], batch_queue=0 [], opened=113
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=59 [#12988, #12956, #12801, #12694, #12587], batch_queue=0 [], opened=68
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=50 [#13017, #12995, #12978, #12951, #12946], batch_queue=0 [], opened=62
+- **alkor2000** (`CONTRIBUTOR`): merged=400 [#13055, #13054, #13053, #13052, #13051], batch_queue=0 [], opened=517
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=93 [#12922, #12840, #12831, #12822, #12818], batch_queue=0 [], opened=114
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=58 [#13050, #13047, #12988, #12956, #12801], batch_queue=0 [], opened=66
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=44 [#13017, #12995, #12978, #12951, #12946], batch_queue=0 [], opened=57
 - **gmberton** (`CONTRIBUTOR`): merged=19 [#12776, #12775, #12774, #12773, #12772], batch_queue=0 [], opened=24
-- **ktakamatu** (`CONTRIBUTOR`): merged=11 [#12985, #12973, #12384, #12380, #12316], batch_queue=0 [], opened=12
 - **mathiasbynens** (`CONTRIBUTOR`): merged=8 [#12128, #12127, #12126, #12125, #12124], batch_queue=0 [], opened=10
-- **Sheape** (`CONTRIBUTOR`): merged=6 [#13015, #12509, #12477, #12379, #12340], batch_queue=0 [], opened=7
+- **Sheape** (`CONTRIBUTOR`): merged=7 [#13033, #13015, #12509, #12477, #12379], batch_queue=0 [], opened=8
 - **haytmnjwgyge** (`CONTRIBUTOR`): merged=6 [#12557, #12443, #12391, #12368, #12349], batch_queue=0 [], opened=6
+- **roy7** (`CONTRIBUTOR`): merged=5 [#12880, #12879, #12878, #12877, #12876], batch_queue=0 [], opened=15
 - **JUSTWE-AWAY** (`CONTRIBUTOR`): merged=2 [#12564, #12430], batch_queue=0 [], opened=4
+- **TitiSkywalker** (`CONTRIBUTOR`): merged=2 [#13045, #12298], batch_queue=0 [], opened=2
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=2 [#12810, #12784], batch_queue=0 [], opened=2
 - **gato-guina** (`CONTRIBUTOR`): merged=1 [#12579], batch_queue=0 [], opened=2
 - **Grativy6** (`CONTRIBUTOR`): merged=1 [#12906], batch_queue=0 [], opened=2
 - **NobodyKnowNothing** (`CONTRIBUTOR`): merged=1 [#12781], batch_queue=0 [], opened=2
-- **TitiSkywalker** (`CONTRIBUTOR`): merged=1 [#12298], batch_queue=0 [], opened=2
 - **cakirmert** (`CONTRIBUTOR`): merged=1 [#12197], batch_queue=0 [], opened=1
 - **nayoime** (`CONTRIBUTOR`): merged=1 [#12753], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **Kim Morrison**: 75 msgs, 99 reactions
 - **David Loeffler**: 55 msgs, 99 reactions
-- **Riccardo Brasca**: 35 msgs, 68 reactions
-- **Jonathan Roy**: 284 msgs, 51 reactions
+- **Riccardo Brasca**: 34 msgs, 65 reactions
+- **Jonathan Roy**: 288 msgs, 51 reactions
 - **David Michael Roberts**: 14 msgs, 34 reactions
+- **Jack McCarthy**: 33 msgs, 32 reactions
 - **Andrew Sutherland**: 5 msgs, 32 reactions
-- **Jack McCarthy**: 32 msgs, 31 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Chris Birkbeck**: 39 msgs, 25 reactions
 - **Luke B**: 4 msgs, 14 reactions
-- **Thomas Murrills**: 27 msgs, 12 reactions
 - **Snir Broshi**: 16 msgs, 12 reactions
+- **Thomas Murrills**: 26 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
 - **Ashvin Swaminathan**: 1 msgs, 10 reactions
 - **Toby Gee**: 1 msgs, 10 reactions
-- **Rohan Arun**: 15 msgs, 9 reactions
-- **Devin Watson**: 5 msgs, 9 reactions
+- **Rohan Arun**: 17 msgs, 9 reactions
 - **Marc Huisinga**: 2 msgs, 8 reactions
+- **Devin Watson**: 4 msgs, 7 reactions
 - **Ashley Holman**: 2 msgs, 7 reactions
+- **Filippo A. E. Nuccio**: 12 msgs, 6 reactions
 - **Daniel Ang**: 7 msgs, 6 reactions
 - **Joseph Richey**: 7 msgs, 6 reactions
 - **Barinder S Banwait**: 4 msgs, 6 reactions
 - **Michael Stoll**: 1 msgs, 6 reactions
-- **Michael Rubinstein**: 1 msgs, 6 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New proof in 300k lines] **Andrew Sutherland** (rx:22): `lake comparator --paranoid` passed
@@ -69,13 +70,13 @@
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
+- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
 - [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
 - [New proof in 300k lines] **Artie Khovanov** (rx:8): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643730955): ```quote Presumably as the AIs improve, Tau Ceti must eventually > Mathlib q
-- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
+- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:7): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
 - [New proof in 300k lines] **Kim Morrison** (rx:7): (One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL
 - [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
 - [New proof in 300k lines] **Andrew Sutherland** (rx:7): In case anyone else checking the proof wants these for comparison:  Exports made by `lake comparator` (Lean v4.35.0) from https://github.com/lsernau/grh-lean at commit `72fead10`.  | Export | Bytes | SHA-256 | |---|---|---| | Challenge | 35
 - [New proof in 300k lines] **Kim Morrison** (rx:7): @_**Artie Khovanov|400289** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643732779): ```quote Not to get too off-topic but I don't really see the attraction of 
-- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:7): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
