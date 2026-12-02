@@ -1,33 +1,32 @@
-# Community Context Brief (Auto-generated 2026-12-02T16:24:01Z)
+# Community Context Brief (Auto-generated 2026-12-02T17:43:30Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:15, labeled:4], merged PRs=52 (#13740, #13703, #13678, #13664, #13583, #13568, #13552, #13538), main commits=12
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:340], merged PRs=0 (none), main commits=0
-- **WinglokWong** (`CONTRIBUTOR`): privileged=[none], merged PRs=21 (#13488, #13480, #13479, #13475, #13472, #13448, #13443, #13440), main commits=10
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:14, labeled:4], merged PRs=49 (#13810, #13773, #13740, #13703, #13678, #13664, #13583, #13568), main commits=12
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:328], merged PRs=0 (none), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=547 [#13698, #13697, #13695, #13694, #13693], batch_queue=0 [], opened=659
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=48 [#13696, #13688, #13680, #13670, #13661], batch_queue=0 [], opened=77
-- **Grativy6** (`CONTRIBUTOR`): merged=25 [#13690, #13665, #13640, #13581, #13559], batch_queue=0 [], opened=29
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=18 [#13616, #13520, #13482, #13213, #13061], batch_queue=0 [], opened=19
-- **roy7** (`CONTRIBUTOR`): merged=16 [#13100, #12891, #12890, #12889, #12888], batch_queue=0 [], opened=16
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=13 [#13441, #13433, #13379, #13324, #13294], batch_queue=0 [], opened=16
+- **alkor2000** (`CONTRIBUTOR`): merged=543 [#13768, #13760, #13755, #13752, #13751], batch_queue=0 [], opened=658
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=48 [#13766, #13753, #13747, #13742, #13733], batch_queue=0 [], opened=70
+- **Grativy6** (`CONTRIBUTOR`): merged=26 [#13723, #13690, #13665, #13640, #13581], batch_queue=0 [], opened=31
+- **WinglokWong** (`CONTRIBUTOR`): merged=21 [#13488, #13480, #13479, #13475, #13472], batch_queue=0 [], opened=23
+- **roy7** (`CONTRIBUTOR`): merged=16 [#13100, #12891, #12890, #12889, #12888], batch_queue=0 [], opened=21
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=15 [#13616, #13520, #13482, #13213, #13061], batch_queue=0 [], opened=16
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=12 [#13441, #13433, #13379, #13324, #13294], batch_queue=0 [], opened=16
+- **haytmnjwgyge** (`CONTRIBUTOR`): merged=7 [#13730, #13721, #13712, #13669, #13619], batch_queue=0 [], opened=12
 - **Sheape** (`CONTRIBUTOR`): merged=4 [#13575, #13085, #13033, #13015], batch_queue=0 [], opened=4
-- **haytmnjwgyge** (`CONTRIBUTOR`): merged=3 [#13619, #13545, #13341], batch_queue=0 [], opened=8
 - **glorenz1** (`CONTRIBUTOR`): merged=3 [#13319, #13289, #13288], batch_queue=0 [], opened=5
 - **ktakamatu** (`CONTRIBUTOR`): merged=3 [#12989, #12985, #12973], batch_queue=0 [], opened=4
-- **TulaltinKerman** (`CONTRIBUTOR`): merged=3 [#13489, #12810, #12784], batch_queue=0 [], opened=4
-- **NobodyKnowNothing** (`CONTRIBUTOR`): merged=1 [#12781], batch_queue=0 [], opened=2
+- **TulaltinKerman** (`CONTRIBUTOR`): merged=1 [#13489], batch_queue=0 [], opened=2
 - **TitiSkywalker** (`CONTRIBUTOR`): merged=1 [#13045], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **Kim Morrison**: 75 msgs, 99 reactions
 - **David Loeffler**: 55 msgs, 99 reactions
-- **Riccardo Brasca**: 34 msgs, 65 reactions
-- **Jonathan Roy**: 291 msgs, 53 reactions
+- **Riccardo Brasca**: 33 msgs, 55 reactions
+- **Jonathan Roy**: 291 msgs, 52 reactions
 - **David Michael Roberts**: 14 msgs, 34 reactions
 - **Jack McCarthy**: 33 msgs, 32 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
@@ -61,7 +60,6 @@
 - [New proof in 300k lines] **Kim Morrison** (rx:12): We're on v4.37.0-rc1 now
 - [New proof in 300k lines] **Violeta Hernández** (rx:11): @_**Joseph Richey|494829** [dijo](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643740697): ```quote Lean 4.37 port is up: RH#5768 ``` Every time I see a PR number for 
 - [New proof in 300k lines] **Kim Morrison** (rx:10): @_**Luke B|1243347** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643866599): ```quote as is how quickly Tau Ceti manages merges ```  It's only the last 48 hour
-- [New proof in 300k lines] **Riccardo Brasca** (rx:10): A reasonable goal is to move out of the repo, to for example to Tau Ceti, everything that was mathematically already known so that at the end we can have a proof written in the usual way, with citations but without duplications.
 - [New proof in 300k lines] **Riccardo Brasca** (rx:10): Anyway please don't start a fight mathlib vs Tau Ceti here.
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
@@ -76,3 +74,4 @@
 - [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
 - [New proof in 300k lines] **Kim Morrison** (rx:7): @_**Artie Khovanov|400289** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643732779): ```quote Not to get too off-topic but I don't really see the attraction of 
 - [Semantic alignment with literature] **David Loeffler** (rx:7): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
+- [New proof in 300k lines] **Jonathan Roy** (rx:6): No Claude, I don't need you to write me a PhD thesis to help me explain a 5 line change in my own words. Talk to me like I'm a small rock.
