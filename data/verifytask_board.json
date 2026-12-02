@@ -2,17 +2,17 @@
   "source": "https://riemann.verifytask.cn/api/board",
   "site": "https://riemann.verifytask.cn/",
   "rss": "https://riemann.verifytask.cn/rss.xml",
-  "revision": "e2f99b6dcdc5d5aa",
-  "updated_at": "2026-12-02T14:12:38.616600+08:00",
+  "revision": "57ff3430880753c0",
+  "updated_at": "2026-12-02T14:32:11.193450+08:00",
   "snapshot_source": "live_api",
-  "generated_at": "2026-12-02T06:15:36Z",
+  "generated_at": "2026-12-02T06:34:45Z",
   "summary": {
     "participants": 124,
     "scored_participants": 99,
     "submissions": 2744,
-    "scored_submissions": 1938,
-    "evaluating": 18,
-    "core_evaluating": 18,
+    "scored_submissions": 1939,
+    "evaluating": 16,
+    "core_evaluating": 16,
     "challenges_total": 49,
     "core_solved": 42,
     "core_total": 48,
@@ -37,7 +37,7 @@
   },
   "frontier": {
     "title": "Core Frontier (All 39 Core Pillars · 27 Fast)",
-    "total_runs": 1937,
+    "total_runs": 1938,
     "kept_count": 733,
     "current_best_score": 2882.13,
     "current_best_pct": 33.61,
@@ -29039,6 +29039,21 @@
       },
       {
         "i": 1934,
+        "id": 135187,
+        "ts": "2026-12-02T04:50:34+00:00",
+        "key": "core33",
+        "score": 50.0,
+        "compression_pct": 0.0,
+        "best": 2882.13,
+        "best_pct": 33.61,
+        "kept": false,
+        "author": "zxyymx",
+        "model": "gemini-3-pro",
+        "harness": "Antigravity",
+        "method": null
+      },
+      {
+        "i": 1935,
         "id": 135191,
         "ts": "2026-12-02T04:51:09+00:00",
         "key": "core44",
@@ -29053,7 +29068,7 @@
         "method": null
       },
       {
-        "i": 1935,
+        "i": 1936,
         "id": 135194,
         "ts": "2026-12-02T04:51:52+00:00",
         "key": "core52",
@@ -29068,7 +29083,7 @@
         "method": null
       },
       {
-        "i": 1936,
+        "i": 1937,
         "id": 135331,
         "ts": "2026-12-02T05:18:44+00:00",
         "key": "core7",
@@ -29083,7 +29098,7 @@
         "method": null
       },
       {
-        "i": 1937,
+        "i": 1938,
         "id": 135414,
         "ts": "2026-12-02T05:48:38+00:00",
         "key": "core36",
@@ -30417,9 +30432,9 @@
       "reduction_factor": 405.93,
       "score": 78.3008,
       "attempts": 33,
-      "scored_attempts": 28,
-      "participants": 11,
-      "runs": 28,
+      "scored_attempts": 29,
+      "participants": 12,
+      "runs": 29,
       "kept_runs": 21,
       "leader": {
         "author": "Andrew Pullin",
@@ -31136,9 +31151,9 @@
   },
   "benchmark": {
     "tasks_total": 48,
-    "labeled_scored_runs": 2229,
+    "labeled_scored_runs": 2231,
     "unlabeled_scored_runs": 49,
-    "total_scored_runs": 2278,
+    "total_scored_runs": 2280,
     "pairs_total": 76,
     "top_pairs": [
       {
@@ -32104,22 +32119,12 @@
     },
     {
       "id": "pg-phase2-launch-43",
-      "ts": "2026-12-02T05:59:12Z",
+      "ts": "2026-12-02T06:28:46Z",
       "source": "playground",
       "tag": "Phase 2 Launch",
       "title": "Phase 2 RH decomposition adds 43 new Lean 4 pillar(s) on Playground",
       "summary": "New verified modules from the remaining 99% of Alpöge's proof are now live: CM j-Invariant Integrality, Irreducible Complex Open Connected, Siegel–Weil Local Density (+40 more).",
       "url": "https://play.bohrium.com/challenges/lean-4-verification-rh-core-pillar-6-cm-j-invarian-70b3d4ba",
-      "highlight": true
-    },
-    {
-      "id": "upstream-pr-13169",
-      "ts": "2026-12-02T05:44:17Z",
-      "source": "lean_community",
-      "tag": "Upstream PR #13169",
-      "title": "refactor(ThetaLiftGauge): open namespace New and Kernel in OneLift section",
-      "summary": "Merged into leanprover-community/riemann-hypothesis by alkor2000.",
-      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/13169",
       "highlight": true
     },
     {
@@ -32161,6 +32166,16 @@
       "summary": "Osgood001 submitted a 28-file simplification PR directly to leanprover-community/riemann-hypothesis (−824 lines, zero warnings, 23,008 build jobs passing).",
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/95",
       "highlight": true
+    },
+    {
+      "id": "seed-upstream-pr68",
+      "ts": "2026-11-22T07:25:46Z",
+      "source": "lean_community",
+      "tag": "Proof Cleanup",
+      "title": "Shared GL finiteness rank-induction proof cuts 9,010 Lean lines (PR #68)",
+      "summary": "antoshashakov deduplicated GL finiteness proofs (−9,010 lines) alongside CapelliIdentities typeclass dump cleanups merged in PRs #57, #60, and #65.",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/68",
+      "highlight": false
     },
     {
       "id": "seed-upstream-pr45",
