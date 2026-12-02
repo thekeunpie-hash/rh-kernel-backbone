@@ -1,49 +1,49 @@
-# Community Context Brief (Auto-generated 2026-12-02T00:35:48Z)
+# Community Context Brief (Auto-generated 2026-12-02T01:37:35Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:15, labeled:14], merged PRs=78 (#13016, #13004, #12993, #12981, #12968, #12955, #12927, #12919), main commits=14
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:279, unlabeled:5], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:17, labeled:2], merged PRs=77 (#13049, #13039, #13029, #13016, #13004, #12993, #12981, #12968), main commits=17
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:315, unlabeled:33], merged PRs=0 (none), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=362 [#12992, #12991, #12990, #12987, #12986], batch_queue=0 [], opened=479
+- **alkor2000** (`CONTRIBUTOR`): merged=389 [#13027, #13024, #13023, #13022, #13021], batch_queue=0 [], opened=503
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=93 [#12922, #12840, #12831, #12822, #12818], batch_queue=0 [], opened=113
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=59 [#12988, #12956, #12801, #12694, #12587], batch_queue=0 [], opened=65
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=55 [#12995, #12978, #12951, #12946, #12930], batch_queue=0 [], opened=67
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=59 [#12988, #12956, #12801, #12694, #12587], batch_queue=0 [], opened=68
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=50 [#13017, #12995, #12978, #12951, #12946], batch_queue=0 [], opened=62
 - **gmberton** (`CONTRIBUTOR`): merged=19 [#12776, #12775, #12774, #12773, #12772], batch_queue=0 [], opened=24
-- **ktakamatu** (`CONTRIBUTOR`): merged=12 [#12973, #12384, #12380, #12316, #12308], batch_queue=0 [], opened=14
+- **ktakamatu** (`CONTRIBUTOR`): merged=11 [#12985, #12973, #12384, #12380, #12316], batch_queue=0 [], opened=12
 - **mathiasbynens** (`CONTRIBUTOR`): merged=8 [#12128, #12127, #12126, #12125, #12124], batch_queue=0 [], opened=10
+- **Sheape** (`CONTRIBUTOR`): merged=6 [#13015, #12509, #12477, #12379, #12340], batch_queue=0 [], opened=7
 - **haytmnjwgyge** (`CONTRIBUTOR`): merged=6 [#12557, #12443, #12391, #12368, #12349], batch_queue=0 [], opened=6
-- **Sheape** (`CONTRIBUTOR`): merged=5 [#12509, #12477, #12379, #12340, #12236], batch_queue=0 [], opened=6
 - **JUSTWE-AWAY** (`CONTRIBUTOR`): merged=2 [#12564, #12430], batch_queue=0 [], opened=4
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=2 [#12810, #12784], batch_queue=0 [], opened=2
 - **gato-guina** (`CONTRIBUTOR`): merged=1 [#12579], batch_queue=0 [], opened=2
 - **Grativy6** (`CONTRIBUTOR`): merged=1 [#12906], batch_queue=0 [], opened=2
 - **NobodyKnowNothing** (`CONTRIBUTOR`): merged=1 [#12781], batch_queue=0 [], opened=2
+- **TitiSkywalker** (`CONTRIBUTOR`): merged=1 [#12298], batch_queue=0 [], opened=2
 - **cakirmert** (`CONTRIBUTOR`): merged=1 [#12197], batch_queue=0 [], opened=1
 - **nayoime** (`CONTRIBUTOR`): merged=1 [#12753], batch_queue=0 [], opened=1
-- **TitiSkywalker** (`CONTRIBUTOR`): merged=1 [#12298], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **Kim Morrison**: 76 msgs, 100 reactions
+- **Kim Morrison**: 75 msgs, 99 reactions
 - **David Loeffler**: 55 msgs, 99 reactions
 - **Riccardo Brasca**: 35 msgs, 68 reactions
 - **Jonathan Roy**: 284 msgs, 51 reactions
 - **David Michael Roberts**: 14 msgs, 34 reactions
 - **Andrew Sutherland**: 5 msgs, 32 reactions
-- **Jack McCarthy**: 32 msgs, 30 reactions
+- **Jack McCarthy**: 32 msgs, 31 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Chris Birkbeck**: 39 msgs, 25 reactions
 - **Luke B**: 4 msgs, 14 reactions
+- **Thomas Murrills**: 27 msgs, 12 reactions
 - **Snir Broshi**: 16 msgs, 12 reactions
-- **Thomas Murrills**: 27 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
 - **Ashvin Swaminathan**: 1 msgs, 10 reactions
 - **Toby Gee**: 1 msgs, 10 reactions
-- **Rohan Arun**: 14 msgs, 9 reactions
+- **Rohan Arun**: 15 msgs, 9 reactions
 - **Devin Watson**: 5 msgs, 9 reactions
 - **Marc Huisinga**: 2 msgs, 8 reactions
 - **Ashley Holman**: 2 msgs, 7 reactions
