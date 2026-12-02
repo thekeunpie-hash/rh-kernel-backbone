@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 294,
+  "commits_measured": 295,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "a30126448beba068e41b81cb07ab03184936911b",
-    "date": "2026-12-02T20:53:03Z",
-    "subject": "Merge pull request #13970 from leanprover-community/batch/m268-on-main",
-    "pr": 13970,
+    "sha": "e713c5e2a5308c314e900324beb2c58907c29b61",
+    "date": "2026-12-02T21:25:49Z",
+    "subject": "Merge pull request #13981 from leanprover-community/batch/m269-on-main",
+    "pr": 13981,
     "files": 806,
-    "lines": 486440,
-    "code": 298808,
-    "theorems": 18341,
+    "lines": 486485,
+    "code": 298799,
+    "theorems": 18344,
     "defs": 5613,
     "imports": 4629,
     "heartbeats": 0,
-    "repeats": 61,
-    "statements": 17716
+    "repeats": 62,
+    "statements": 17718
   },
-  "code_left_pct": 100.22,
-  "code_removed": -648,
+  "code_left_pct": 100.21,
+  "code_removed": -639,
   "recent_changes": [
+    {
+      "sha": "e713c5e2a5308c314e900324beb2c58907c29b61",
+      "date": "2026-12-02T21:25:49Z",
+      "subject": "Merge pull request #13981 from leanprover-community/batch/m269-on-main",
+      "pr": 13981,
+      "code": 298799,
+      "code_delta": -9,
+      "theorems_delta": 3
+    },
     {
       "sha": "a30126448beba068e41b81cb07ab03184936911b",
       "date": "2026-12-02T20:53:03Z",
@@ -138,15 +147,6 @@
       "code": 298864,
       "code_delta": 81,
       "theorems_delta": 4
-    },
-    {
-      "sha": "087593848dccc81c12e7b5ef7348db0001d0d9c8",
-      "date": "2026-12-02T12:44:55Z",
-      "subject": "Merge pull request #13583 from leanprover-community/batch/m258-on-main",
-      "pr": 13583,
-      "code": 298783,
-      "code_delta": 21,
-      "theorems_delta": 0
     }
   ],
   "series": [
@@ -1325,6 +1325,10 @@
     [
       "2026-12-02T20:53:03Z",
       298808
+    ],
+    [
+      "2026-12-02T21:25:49Z",
+      298799
     ]
   ]
 }
