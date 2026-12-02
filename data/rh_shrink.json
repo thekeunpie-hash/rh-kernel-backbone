@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 290,
+  "commits_measured": 292,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "38b7c2c772958c1ff6cbb51f4add23094d400fd2",
-    "date": "2026-12-02T19:21:43Z",
-    "subject": "Merge pull request #13908 from leanprover-community/batch/m266-on-main",
-    "pr": 13908,
+    "sha": "ed4487e77a78730721c3436b4b95f197ce5a560f",
+    "date": "2026-12-02T20:19:24Z",
+    "subject": "Merge pull request #13940 from leanprover-community/batch/tc13740-on-main",
+    "pr": 13940,
     "files": 806,
-    "lines": 486563,
-    "code": 299068,
-    "theorems": 18346,
-    "defs": 5619,
-    "imports": 4596,
+    "lines": 486382,
+    "code": 298907,
+    "theorems": 18330,
+    "defs": 5613,
+    "imports": 4626,
     "heartbeats": 0,
     "repeats": 60,
-    "statements": 17724
+    "statements": 17709
   },
-  "code_left_pct": 100.3,
-  "code_removed": -908,
+  "code_left_pct": 100.25,
+  "code_removed": -747,
   "recent_changes": [
+    {
+      "sha": "ed4487e77a78730721c3436b4b95f197ce5a560f",
+      "date": "2026-12-02T20:19:24Z",
+      "subject": "Merge pull request #13940 from leanprover-community/batch/tc13740-on-main",
+      "pr": 13940,
+      "code": 298907,
+      "code_delta": -161,
+      "theorems_delta": -16
+    },
     {
       "sha": "38b7c2c772958c1ff6cbb51f4add23094d400fd2",
       "date": "2026-12-02T19:21:43Z",
@@ -138,15 +147,6 @@
       "code": 298749,
       "code_delta": 11,
       "theorems_delta": 1
-    },
-    {
-      "sha": "7e1e6db4308ecc8fb3e5cb2feee58783992abe52",
-      "date": "2026-12-02T11:54:57Z",
-      "subject": "Merge pull request #13538 from leanprover-community/batch/m255-on-main",
-      "pr": 13538,
-      "code": 298738,
-      "code_delta": 12,
-      "theorems_delta": 2
     }
   ],
   "series": [
@@ -1309,6 +1309,14 @@
     [
       "2026-12-02T19:21:43Z",
       299068
+    ],
+    [
+      "2026-12-02T20:06:37Z",
+      299068
+    ],
+    [
+      "2026-12-02T20:19:24Z",
+      298907
     ]
   ]
 }
