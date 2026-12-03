@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 300,
+  "commits_measured": 301,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,13 +23,13 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "9fcc4e28ddcc8c02bb3b6ef02429f723a07e6afc",
-    "date": "2026-12-02T23:31:27Z",
-    "subject": "Merge pull request #14008 from leanprover-community/batch/m274-on-main",
-    "pr": 14008,
+    "sha": "29f021129404ecc4b4f7a02725c195bd3df8ec7a",
+    "date": "2026-12-03T00:24:01Z",
+    "subject": "Merge pull request #14014 from leanprover-community/batch/m277-on-main",
+    "pr": 14014,
     "files": 806,
-    "lines": 486599,
-    "code": 298769,
+    "lines": 486596,
+    "code": 298766,
     "theorems": 18355,
     "defs": 5613,
     "imports": 4632,
@@ -38,8 +38,17 @@
     "statements": 17722
   },
   "code_left_pct": 100.2,
-  "code_removed": -609,
+  "code_removed": -606,
   "recent_changes": [
+    {
+      "sha": "29f021129404ecc4b4f7a02725c195bd3df8ec7a",
+      "date": "2026-12-03T00:24:01Z",
+      "subject": "Merge pull request #14014 from leanprover-community/batch/m277-on-main",
+      "pr": 14014,
+      "code": 298766,
+      "code_delta": -3,
+      "theorems_delta": 0
+    },
     {
       "sha": "9fcc4e28ddcc8c02bb3b6ef02429f723a07e6afc",
       "date": "2026-12-02T23:31:27Z",
@@ -138,15 +147,6 @@
       "code": 299059,
       "code_delta": 21,
       "theorems_delta": 1
-    },
-    {
-      "sha": "dc0461501d80e0015646fb5a1bef4a5cb4398ce9",
-      "date": "2026-12-02T16:59:48Z",
-      "subject": "Merge pull request #13810 from leanprover-community/batch/m264-on-main",
-      "pr": 13810,
-      "code": 299038,
-      "code_delta": 29,
-      "theorems_delta": 0
     }
   ],
   "series": [
@@ -1349,6 +1349,10 @@
     [
       "2026-12-02T23:31:27Z",
       298769
+    ],
+    [
+      "2026-12-03T00:24:01Z",
+      298766
     ]
   ]
 }
