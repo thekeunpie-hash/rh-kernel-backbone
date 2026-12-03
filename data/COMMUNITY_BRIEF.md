@@ -1,21 +1,21 @@
-# Community Context Brief (Auto-generated 2026-12-03T05:38:49Z)
+# Community Context Brief (Auto-generated 2026-12-03T06:44:12Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:51, merged:15], merged PRs=43 (#14038, #14027, #14014, #14008, #14004, #14002, #14001, #13998), main commits=14
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:266, unlabeled:6, merged:3], merged PRs=2 (#13940, #13938), main commits=47
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:54, merged:15], merged PRs=42 (#14038, #14027, #14014, #14008, #14004, #14002, #14001, #13998), main commits=14
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:255, unlabeled:6, merged:3], merged PRs=2 (#13940, #13938), main commits=47
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=519 [#14007, #14005, #13999, #13997, #13977], batch_queue=0 [], opened=595
+- **alkor2000** (`CONTRIBUTOR`): merged=511 [#14007, #14005, #13999, #13997, #13977], batch_queue=0 [], opened=590
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=51 [#13821, #13809, #13799, #13787, #13776], batch_queue=0 [], opened=64
-- **Grativy6** (`CONTRIBUTOR`): merged=32 [#14006, #14000, #13979, #13955, #13868], batch_queue=0 [], opened=44
+- **Grativy6** (`CONTRIBUTOR`): merged=32 [#14006, #14000, #13979, #13955, #13868], batch_queue=0 [], opened=46
 - **WinglokWong** (`CONTRIBUTOR`): merged=21 [#13488, #13480, #13479, #13475, #13472], batch_queue=0 [], opened=29
 - **haytmnjwgyge** (`CONTRIBUTOR`): merged=14 [#13946, #13936, #13899, #13883, #13878], batch_queue=0 [], opened=20
 - **gmberton** (`CONTRIBUTOR`): merged=13 [#13995, #13994, #13993, #13992, #13991], batch_queue=0 [], opened=24
 - **CollinYuanjieRen** (`CONTRIBUTOR`): merged=9 [#13989, #13980, #13978, #13962, #13667], batch_queue=0 [], opened=15
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=7 [#13441, #13433, #13379, #13324, #13294], batch_queue=0 [], opened=20
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=7 [#13441, #13433, #13379, #13324, #13294], batch_queue=0 [], opened=29
 - **JUSTWE-AWAY** (`CONTRIBUTOR`): merged=4 [#13912, #13903, #13901, #13897], batch_queue=0 [], opened=7
 - **glorenz1** (`CONTRIBUTOR`): merged=3 [#13319, #13289, #13288], batch_queue=0 [], opened=5
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=2 [#13767, #13489], batch_queue=0 [], opened=3
@@ -27,9 +27,9 @@
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 55 msgs, 99 reactions
-- **Kim Morrison**: 72 msgs, 93 reactions
+- **Kim Morrison**: 74 msgs, 93 reactions
 - **Riccardo Brasca**: 33 msgs, 55 reactions
-- **Jonathan Roy**: 293 msgs, 54 reactions
+- **Jonathan Roy**: 291 msgs, 52 reactions
 - **David Michael Roberts**: 14 msgs, 34 reactions
 - **Jack McCarthy**: 33 msgs, 32 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
@@ -46,8 +46,8 @@
 - **Marc Huisinga**: 2 msgs, 8 reactions
 - **Devin Watson**: 4 msgs, 7 reactions
 - **Filippo A. E. Nuccio**: 12 msgs, 6 reactions
-- **Joseph Richey**: 8 msgs, 6 reactions
 - **Daniel Ang**: 7 msgs, 6 reactions
+- **Joseph Richey**: 7 msgs, 6 reactions
 - **Barinder S Banwait**: 4 msgs, 6 reactions
 - **Michael Stoll**: 1 msgs, 6 reactions
 - **Michael Rubinstein**: 1 msgs, 6 reactions
@@ -67,14 +67,14 @@
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
-- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
 - [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
 - [New proof in 300k lines] **Artie Khovanov** (rx:8): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643730955): ```quote Presumably as the AIs improve, Tau Ceti must eventually > Mathlib q
+- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
-- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:7): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
 - [New proof in 300k lines] **Kim Morrison** (rx:7): (One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL
 - [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
 - [New proof in 300k lines] **Kim Morrison** (rx:7): @_**Artie Khovanov|400289** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643732779): ```quote Not to get too off-topic but I don't really see the attraction of 
+- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:7): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
 - [Semantic alignment with literature] **David Loeffler** (rx:7): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [New proof in 300k lines] **Jonathan Roy** (rx:6): No Claude, I don't need you to write me a PhD thesis to help me explain a 5 line change in my own words. Talk to me like I'm a small rock.
