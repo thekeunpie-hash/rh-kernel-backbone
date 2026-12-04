@@ -1,31 +1,30 @@
-# Community Context Brief (Auto-generated 2026-12-04T15:31:55Z)
+# Community Context Brief (Auto-generated 2026-12-04T16:30:37Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:98, merged:28], merged PRs=62 (#15080, #15079, #15069, #15063, #15057, #15047, #15028, #15020), main commits=26
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:253, unlabeled:1], merged PRs=2 (#14660, #14510), main commits=0
-- **Grativy6** (`CONTRIBUTOR`): privileged=[none], merged PRs=8 (#14299, #14285, #14240, #14195, #14176, #14172, #14128, #14110), main commits=5
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:68, merged:30], merged PRs=65 (#15104, #15094, #15089, #15080, #15079, #15069, #15063, #15057), main commits=28
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:260, unlabeled:1], merged PRs=2 (#14660, #14510), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=238 [#15065, #15059, #15055, #15054, #15042], batch_queue=0 [], opened=292
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=163 [#15060, #15056, #15050, #15049, #15045], batch_queue=0 [], opened=220
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=77 [#14990, #14849, #14817, #14743, #14737], batch_queue=0 [], opened=83
+- **alkor2000** (`CONTRIBUTOR`): merged=238 [#15075, #15074, #15068, #15066, #15065], batch_queue=0 [], opened=300
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=167 [#15084, #15076, #15060, #15056, #15050], batch_queue=0 [], opened=225
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=73 [#14990, #14849, #14817, #14743, #14737], batch_queue=0 [], opened=80
 - **WinglokWong** (`CONTRIBUTOR`): merged=50 [#14945, #14930, #14928, #14911, #14907], batch_queue=0 [], opened=71
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=46 [#15035, #15029, #15024, #15006, #14979], batch_queue=0 [], opened=60
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=42 [#15035, #15029, #15024, #15006, #14979], batch_queue=0 [], opened=59
 - **gmberton** (`CONTRIBUTOR`): merged=30 [#14801, #14800, #14799, #14798, #14797], batch_queue=0 [], opened=33
-- **weiwensangsang** (`CONTRIBUTOR`): merged=26 [#14843, #14806, #14785, #14732, #14678], batch_queue=0 [], opened=41
+- **weiwensangsang** (`CONTRIBUTOR`): merged=20 [#14843, #14806, #14785, #14732, #14678], batch_queue=0 [], opened=32
 - **maaz7409** (`CONTRIBUTOR`): merged=19 [#14943, #14897, #14858, #14819, #14810], batch_queue=0 [], opened=25
 - **haytmnjwgyge** (`CONTRIBUTOR`): merged=19 [#14336, #14334, #14323, #14320, #14314], batch_queue=0 [], opened=23
 - **mathiasbynens** (`CONTRIBUTOR`): merged=10 [#14462, #14461, #14460, #14459, #14458], batch_queue=0 [], opened=10
+- **Grativy6** (`CONTRIBUTOR`): merged=8 [#14299, #14285, #14240, #14195, #14176], batch_queue=0 [], opened=14
 - **msoboldev-byte** (`CONTRIBUTOR`): merged=8 [#14851, #14829, #14816, #14805, #14447], batch_queue=0 [], opened=10
-- **EricHe98** (`CONTRIBUTOR`): merged=5 [#14977, #14917, #14704, #14637, #14587], batch_queue=0 [], opened=5
+- **EricHe98** (`CONTRIBUTOR`): merged=5 [#14977, #14917, #14704, #14637, #14587], batch_queue=0 [], opened=6
 - **314857493** (`CONTRIBUTOR`): merged=4 [#14827, #14757, #14724, #14146], batch_queue=0 [], opened=9
 - **TitiSkywalker** (`CONTRIBUTOR`): merged=3 [#14903, #14842, #14735], batch_queue=0 [], opened=4
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=3 [#14656, #14653, #14267], batch_queue=0 [], opened=4
 - **ktakamatu** (`CONTRIBUTOR`): merged=3 [#14113, #14112, #14111], batch_queue=0 [], opened=3
-- **AprilCrystal** (`CONTRIBUTOR`): merged=1 [#14087], batch_queue=0 [], opened=1
 - **tarasdanty-glitch** (`CONTRIBUTOR`): merged=1 [#14497], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
