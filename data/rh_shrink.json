@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 383,
+  "commits_measured": 384,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,13 +23,13 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "06616195050dad1ad0dcd630117b657908f5827b",
-    "date": "2026-12-04T19:36:42Z",
-    "subject": "Merge pull request #15171 from leanprover-community/batch/m359-on-main",
-    "pr": 15171,
+    "sha": "9059725f63267c4277b3176ae944778369f40822",
+    "date": "2026-12-04T19:52:58Z",
+    "subject": "Merge pull request #15186 from leanprover-community/batch/m360-on-main",
+    "pr": 15186,
     "files": 805,
-    "lines": 483849,
-    "code": 295452,
+    "lines": 483852,
+    "code": 295446,
     "theorems": 18558,
     "defs": 5625,
     "imports": 4841,
@@ -38,8 +38,17 @@
     "statements": 17906
   },
   "code_left_pct": 99.09,
-  "code_removed": 2708,
+  "code_removed": 2714,
   "recent_changes": [
+    {
+      "sha": "9059725f63267c4277b3176ae944778369f40822",
+      "date": "2026-12-04T19:52:58Z",
+      "subject": "Merge pull request #15186 from leanprover-community/batch/m360-on-main",
+      "pr": 15186,
+      "code": 295446,
+      "code_delta": -6,
+      "theorems_delta": 0
+    },
     {
       "sha": "06616195050dad1ad0dcd630117b657908f5827b",
       "date": "2026-12-04T19:36:42Z",
@@ -138,15 +147,6 @@
       "code": 295467,
       "code_delta": 16,
       "theorems_delta": 3
-    },
-    {
-      "sha": "212686c24fa5798efd3fe9a87c3221abb3cac690",
-      "date": "2026-12-04T16:18:37Z",
-      "subject": "Merge pull request #15104 from leanprover-community/batch/m348-on-main",
-      "pr": 15104,
-      "code": 295451,
-      "code_delta": 19,
-      "theorems_delta": 1
     }
   ],
   "series": [
@@ -1681,6 +1681,10 @@
     [
       "2026-12-04T19:36:42Z",
       295452
+    ],
+    [
+      "2026-12-04T19:52:58Z",
+      295446
     ]
   ]
 }
