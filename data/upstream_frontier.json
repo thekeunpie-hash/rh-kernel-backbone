@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:30:41Z",
+  "generated_at": "2026-12-04T16:57:14Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "212686c24",
-    "commit_date": "2026-12-04T16:18:37Z",
+    "sha": "779383ba6",
+    "commit_date": "2026-12-04T16:36:44Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 805,
-    "total_lines": 483758,
-    "total_bytes": 29803564,
+    "total_lines": 483788,
+    "total_bytes": 29805499,
     "import_lines": 7371,
-    "declarations": 24288,
+    "declarations": 24293,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174382,
-    "lines_delta_vs_v021": -16890457,
-    "open_pr_count": 487,
-    "measured_at": "2026-12-04T16:30:41Z"
+    "lines_delta_vs_v021": -16890427,
+    "open_pr_count": 488,
+    "measured_at": "2026-12-04T16:57:14Z"
   },
   "live_history": [
     {
@@ -4759,6 +4759,18 @@
       "import_lines": 7371,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-04T16:36:44Z",
+      "sha": "779383ba6",
+      "label": "main@779383ba6",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 805,
+      "total_lines": 483788,
+      "declarations": 24293,
+      "import_lines": 7371,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -5273,8 +5285,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-04T16:30:41Z",
-    "total_merged_prs": 10914,
+    "measured_at": "2026-12-04T16:57:14Z",
+    "total_merged_prs": 10919,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -5294,18 +5306,18 @@
           "ops_review": "Merges PRs and batch PRs on main"
         },
         "bio": "Research software engineer at the Lean FRO and Mathlib maintainer. On leanprover-community/riemann-hypothesis, Kim runs the sharded AWS and donor-runner CI builds (#101), merged the reviewed cleanup batches (#115, #150) and the Lean 4.37.0-rc1 upgrade (#185, 2026-11-23), and on 2026-11-25 moved the Alpöge-lineage cleanup to branch `alpoge` and based `main` on the readable edition of lsernau/grh-lean.",
-        "merged_direct": 62,
+        "merged_direct": 472,
         "merged_batch_extra": 0,
-        "merged_total": 62,
+        "merged_total": 472,
         "merged_prs": [
+          15112,
           15104,
           15094,
           15089,
           15080,
           15079,
           15069,
-          15063,
-          15057
+          15063
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -5346,18 +5358,18 @@
           "ops_review": "PR triage, labeling & merges"
         },
         "bio": "Repository collaborator handling PR review, triage, and verification tooling. Authored the DeepMind formal-conjectures Comparator setup (#88) and the `batch queue` label and batch-assembly workflows (#226, #233).",
-        "merged_direct": 53,
+        "merged_direct": 1077,
         "merged_batch_extra": 0,
-        "merged_total": 53,
+        "merged_total": 1077,
         "merged_prs": [
           14660,
           14510,
-          9542,
-          8746,
-          8729,
-          8727,
-          8706,
-          8698
+          13940,
+          13938,
+          11492,
+          9952,
+          9920,
+          9609
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -5398,10 +5410,19 @@
           "ops_review": "PR area/size auto-labeling (#154, #191) & repo values (#184)"
         },
         "bio": "Repository collaborator working on PR labeling automation (#154, #191), repository values documentation (#184), and technical-debt tracking (issue #229).",
-        "merged_direct": 0,
+        "merged_direct": 17,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 17,
+        "merged_prs": [
+          6134,
+          6073,
+          5802,
+          5620,
+          5618,
+          5617,
+          5616,
+          5615
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5441,10 +5462,19 @@
           "ops_review": "Documentation (#146) & cache-client fix (#202)"
         },
         "bio": "Authored the cache-client fix #202 (remove Lake's saved hashes before unpacking) and documentation PR #146, and hosts the frozen `riemann-hypothesis-original` mirror with a prebuilt Lean 4.33.1 cache.",
-        "merged_direct": 0,
+        "merged_direct": 15,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 15,
+        "merged_prs": [
+          8130,
+          8098,
+          8089,
+          5777,
+          5754,
+          5753,
+          706,
+          434
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5480,10 +5510,13 @@
           "ops_review": ""
         },
         "bio": "Repository collaborator who ported the repository to Lean & Mathlib v4.36.0 with module-system support (#66, deleting 15,068 files unreachable from Main) and authored the stacked build-performance PRs (#79 heartbeat removal, #98 import reduction, #104 slow proofs -> #134; -21.9% compile CPU on a 2,167-module sample), merged on 2026-11-23 alongside the Lean 4.37.0-rc1 PR #185.",
-        "merged_direct": 0,
+        "merged_direct": 2,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 2,
+        "merged_prs": [
+          134,
+          66
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5523,10 +5556,13 @@
           "ops_review": ""
         },
         "bio": "Authored the unused-syntax linter cleanup (#67, ported onto Lean 4.37 as #243; the author reports 94% fewer unused-linter warnings) and the duplicate theorem/definition removal #295, both merged on 2026-11-24, and lent a build machine for CI.",
-        "merged_direct": 0,
+        "merged_direct": 2,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 2,
+        "merged_prs": [
+          295,
+          243
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5562,10 +5598,19 @@
           "ops_review": ""
         },
         "bio": "Consolidated overlapping redundant-proof and Mathlib-reuse PRs into the single PR #221 (\"Replace redundant proofs with Mathlib or internal reuse\", 3,369 files), merged on 2026-11-23.",
-        "merged_direct": 0,
+        "merged_direct": 16,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 16,
+        "merged_prs": [
+          2749,
+          2747,
+          2737,
+          2661,
+          2660,
+          2659,
+          2658,
+          2657
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5597,10 +5642,19 @@
           "ops_review": "Declaration-identity check on #109: 85/85 downstream modules compile, 83/85 declaration-identical"
         },
         "bio": "Ran local Lean v4.36 builds and `.olean` declaration-identity comparisons against published caches for contributor PRs (on #109: 85/85 downstream modules compile, 83 with declarations identical to the published .oleans).",
-        "merged_direct": 0,
+        "merged_direct": 48,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 48,
+        "merged_prs": [
+          4252,
+          4249,
+          4244,
+          4240,
+          4237,
+          4231,
+          4227,
+          3889
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5632,10 +5686,19 @@
           "ops_review": ""
         },
         "bio": "Authored merged dead-module pruning PR #45 (-10,718 unreachable files), organized a 104-volunteer replay of Alpöge's 175,187-module release (`rohanarun/alpoge-rh-replay`; 109,719 modules with recorded evidence, now closed), and proposed module consolidation in #120 (93,601 modules -> 20,258 bundles; closed unmerged — the consolidation that merged is #324).",
-        "merged_direct": 0,
+        "merged_direct": 182,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 182,
+        "merged_prs": [
+          11164,
+          11152,
+          11144,
+          11139,
+          10745,
+          10725,
+          10444,
+          10442
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5659,41 +5722,6 @@
         ]
       },
       {
-        "slug": "alectionary",
-        "login": "alectionary",
-        "name": "alectionary",
-        "initials": "AL",
-        "tier": "contributor",
-        "github_role": "CONTRIBUTOR",
-        "role": "Proof Reuse & Tactic Speedups",
-        "headline": "Merged #213 (reuse of quantitative bounds in the far-amplitude proof); proposed nlinarith-replacement PRs (#219, closed).",
-        "milestone_tag": "",
-        "impact": {
-          "build_perf": "",
-          "compute_infra": "",
-          "footprint_debt": "Merged #213 (far-amplitude proof reuse)",
-          "ops_review": ""
-        },
-        "bio": "Authored #213 \"Reuse quantitative bounds in the far-amplitude proof\" (merged via batch #591) and proposed `nlinarith`-replacement PRs (#219, closed).",
-        "merged_direct": 0,
-        "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
-        "batch_landed_prs": [],
-        "batch_queue_count": 0,
-        "batch_queue_prs": [],
-        "links": [
-          {
-            "label": "GitHub @alectionary",
-            "url": "https://github.com/alectionary"
-          },
-          {
-            "label": "PRs in RH",
-            "url": "https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Aalectionary"
-          }
-        ]
-      },
-      {
         "slug": "cubejerry",
         "login": "CubeJerry",
         "name": "CubeJerry",
@@ -5710,10 +5738,19 @@
           "ops_review": ""
         },
         "bio": "Submitted proof-reuse refactors (#192 Yangian block-diagonal, #197 Fubini–Study integral, #210 polynomial eigenvector, #215 saturated submodules, #216 Schur/Jacobson density); 88 merged PRs as of 2026-11-26.",
-        "merged_direct": 0,
+        "merged_direct": 112,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 112,
+        "merged_prs": [
+          9773,
+          6351,
+          6350,
+          6349,
+          6019,
+          6018,
+          6016,
+          6015
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5745,10 +5782,19 @@
           "ops_review": ""
         },
         "bio": "Submitted focused single-module proof refactors (#135, #149, #152, #155, #160); #170 and #175 are merged under this login and #135 landed via batch #539.",
-        "merged_direct": 0,
+        "merged_direct": 20,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 20,
+        "merged_prs": [
+          9101,
+          9091,
+          9090,
+          9089,
+          9088,
+          9087,
+          9086,
+          9085
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -5760,6 +5806,50 @@
           {
             "label": "PRs in RH",
             "url": "https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Ahughperkins"
+          }
+        ]
+      },
+      {
+        "slug": "visio-vanitas",
+        "login": "Visio-Vanitas",
+        "name": "Visio-Vanitas",
+        "initials": "VV",
+        "tier": "contributor",
+        "github_role": "CONTRIBUTOR",
+        "role": "Proof Simplification & Cleanup",
+        "headline": "Proof-reuse and explicit-dump cleanup PRs (#119, #127, #220, #232 closed; 8 merged, e.g. #466, #2531).",
+        "milestone_tag": "",
+        "impact": {
+          "build_perf": "",
+          "compute_infra": "",
+          "footprint_debt": "Proof-reuse and explicit-dump cleanup PRs (#119, #127, #220, #232 closed; 8 merged, e.g. #466, #2531)",
+          "ops_review": ""
+        },
+        "bio": "Submitted proof-simplification PRs (#119, #127, #220, #232, closed) and has 8 merged PRs as of 2026-11-26 (e.g. #466, #2531).",
+        "merged_direct": 8,
+        "merged_batch_extra": 0,
+        "merged_total": 8,
+        "merged_prs": [
+          2531,
+          1115,
+          1082,
+          1011,
+          1001,
+          916,
+          861,
+          466
+        ],
+        "batch_landed_prs": [],
+        "batch_queue_count": 0,
+        "batch_queue_prs": [],
+        "links": [
+          {
+            "label": "GitHub @Visio-Vanitas",
+            "url": "https://github.com/Visio-Vanitas"
+          },
+          {
+            "label": "PRs in RH",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3AVisio-Vanitas"
           }
         ]
       },
@@ -5780,10 +5870,14 @@
           "ops_review": ""
         },
         "bio": "Tracker author. Submitted explicit-dump and `backward.*` option cleanup PRs on the Alpöge lineage (now branch `alpoge`): #60 and #65 merged; #71 was closed and adapted by Jack McCarthy as co-authored commit da67659 in #115; #109, #110 and #224 were closed and landed via batch #539.",
-        "merged_direct": 0,
+        "merged_direct": 3,
         "merged_batch_extra": 4,
-        "merged_total": 4,
-        "merged_prs": [],
+        "merged_total": 7,
+        "merged_prs": [
+          5941,
+          65,
+          60
+        ],
         "batch_landed_prs": [
           71,
           109,
@@ -5808,37 +5902,39 @@
         ]
       },
       {
-        "slug": "visio-vanitas",
-        "login": "Visio-Vanitas",
-        "name": "Visio-Vanitas",
-        "initials": "VV",
+        "slug": "alectionary",
+        "login": "alectionary",
+        "name": "alectionary",
+        "initials": "AL",
         "tier": "contributor",
         "github_role": "CONTRIBUTOR",
-        "role": "Proof Simplification & Cleanup",
-        "headline": "Proof-reuse and explicit-dump cleanup PRs (#119, #127, #220, #232 closed; 8 merged, e.g. #466, #2531).",
+        "role": "Proof Reuse & Tactic Speedups",
+        "headline": "Merged #213 (reuse of quantitative bounds in the far-amplitude proof); proposed nlinarith-replacement PRs (#219, closed).",
         "milestone_tag": "",
         "impact": {
           "build_perf": "",
           "compute_infra": "",
-          "footprint_debt": "Proof-reuse and explicit-dump cleanup PRs (#119, #127, #220, #232 closed; 8 merged, e.g. #466, #2531)",
+          "footprint_debt": "Merged #213 (far-amplitude proof reuse)",
           "ops_review": ""
         },
-        "bio": "Submitted proof-simplification PRs (#119, #127, #220, #232, closed) and has 8 merged PRs as of 2026-11-26 (e.g. #466, #2531).",
-        "merged_direct": 0,
+        "bio": "Authored #213 \"Reuse quantitative bounds in the far-amplitude proof\" (merged via batch #591) and proposed `nlinarith`-replacement PRs (#219, closed).",
+        "merged_direct": 1,
         "merged_batch_extra": 0,
-        "merged_total": 0,
-        "merged_prs": [],
+        "merged_total": 1,
+        "merged_prs": [
+          213
+        ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
         "links": [
           {
-            "label": "GitHub @Visio-Vanitas",
-            "url": "https://github.com/Visio-Vanitas"
+            "label": "GitHub @alectionary",
+            "url": "https://github.com/alectionary"
           },
           {
             "label": "PRs in RH",
-            "url": "https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3AVisio-Vanitas"
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3Aalectionary"
           }
         ]
       }
