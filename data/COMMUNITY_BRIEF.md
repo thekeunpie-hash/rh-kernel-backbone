@@ -1,42 +1,42 @@
-# Community Context Brief (Auto-generated 2026-12-03T23:01:05Z)
+# Community Context Brief (Auto-generated 2026-12-04T00:23:40Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:29, merged:11], merged PRs=34 (#14512, #14505, #14491, #14483, #14476, #14468, #14446, #14437), main commits=11
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:259, unlabeled:42], merged PRs=2 (#13940, #13938), main commits=0
-- **Eric-He-98** (`NONE`): privileged=[none], merged PRs=0 (none), main commits=13
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:32, merged:14], merged PRs=35 (#14569, #14558, #14539, #14519, #14512, #14505, #14491, #14483), main commits=15
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:223, unlabeled:42, merged:1], merged PRs=3 (#14510, #13940, #13938), main commits=39
+- **Eric-He-98** (`NONE`): privileged=[none], merged PRs=0 (none), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=401 [#14482, #14471, #14464, #14452, #14445], batch_queue=0 [], opened=476
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=118 [#14481, #14477, #14473, #14466, #14449], batch_queue=0 [], opened=141
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=30 [#14484, #14474, #14472, #14469, #14465], batch_queue=0 [], opened=49
-- **haytmnjwgyge** (`CONTRIBUTOR`): merged=27 [#14336, #14334, #14323, #14314, #14297], batch_queue=0 [], opened=41
-- **Grativy6** (`CONTRIBUTOR`): merged=24 [#14299, #14285, #14195, #14176, #14172], batch_queue=0 [], opened=35
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=16 [#14486, #14455, #14424, #14387, #14330], batch_queue=0 [], opened=25
+- **alkor2000** (`CONTRIBUTOR`): merged=375 [#14527, #14524, #14522, #14513, #14509], batch_queue=0 [], opened=450
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=114 [#14495, #14481, #14477, #14473, #14466], batch_queue=0 [], opened=143
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=40 [#14516, #14507, #14503, #14500, #14496], batch_queue=0 [], opened=71
+- **haytmnjwgyge** (`CONTRIBUTOR`): merged=26 [#14336, #14334, #14323, #14314, #14297], batch_queue=0 [], opened=40
+- **Grativy6** (`CONTRIBUTOR`): merged=23 [#14299, #14285, #14195, #14176, #14172], batch_queue=0 [], opened=34
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=19 [#14515, #14504, #14486, #14475, #14455], batch_queue=0 [], opened=29
 - **gmberton** (`CONTRIBUTOR`): merged=14 [#13995, #13994, #13993, #13992, #13991], batch_queue=0 [], opened=17
 - **maaz7409** (`CONTRIBUTOR`): merged=12 [#14478, #14470, #14440, #14434, #14239], batch_queue=0 [], opened=12
 - **weiwensangsang** (`CONTRIBUTOR`): merged=11 [#14147, #14144, #14142, #14137, #14136], batch_queue=0 [], opened=47
 - **WinglokWong** (`CONTRIBUTOR`): merged=10 [#14225, #14219, #14207, #14201, #14188], batch_queue=0 [], opened=34
 - **sangxsh** (`CONTRIBUTOR`): merged=10 [#14054, #14052, #14045, #14043, #14042], batch_queue=0 [], opened=11
+- **mathiasbynens** (`CONTRIBUTOR`): merged=10 [#14462, #14461, #14460, #14459, #14458], batch_queue=0 [], opened=10
 - **JUSTWE-AWAY** (`CONTRIBUTOR`): merged=6 [#13921, #13914, #13912, #13903, #13901], batch_queue=0 [], opened=7
-- **ktakamatu** (`CONTRIBUTOR`): merged=4 [#14113, #14112, #14111, #13555], batch_queue=0 [], opened=4
-- **msoboldev-byte** (`CONTRIBUTOR`): merged=2 [#14422, #14419], batch_queue=0 [], opened=4
+- **msoboldev-byte** (`CONTRIBUTOR`): merged=4 [#14447, #14442, #14422, #14419], batch_queue=0 [], opened=4
+- **ktakamatu** (`CONTRIBUTOR`): merged=3 [#14113, #14112, #14111], batch_queue=0 [], opened=3
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=2 [#14025, #13767], batch_queue=0 [], opened=3
-- **mathiasbynens** (`CONTRIBUTOR`): merged=1 [#14450], batch_queue=0 [], opened=10
 - **Lyy-iiis** (`CONTRIBUTOR`): merged=1 [#14076], batch_queue=0 [], opened=7
 - **blankblankblankblonk** (`CONTRIBUTOR`): merged=1 [#13864], batch_queue=0 [], opened=1
-- **Sheape** (`CONTRIBUTOR`): merged=1 [#13575], batch_queue=0 [], opened=1
 - **smashedpumpkin** (`CONTRIBUTOR`): merged=1 [#14026], batch_queue=0 [], opened=1
+- **tarasdanty-glitch** (`CONTRIBUTOR`): merged=1 [#14497], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 55 msgs, 99 reactions
-- **Kim Morrison**: 74 msgs, 94 reactions
+- **Kim Morrison**: 72 msgs, 94 reactions
 - **Riccardo Brasca**: 33 msgs, 55 reactions
 - **Jonathan Roy**: 291 msgs, 52 reactions
 - **David Michael Roberts**: 14 msgs, 34 reactions
-- **Jack McCarthy**: 33 msgs, 32 reactions
+- **Jack McCarthy**: 34 msgs, 33 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Chris Birkbeck**: 39 msgs, 25 reactions
 - **Andrew Sutherland**: 4 msgs, 25 reactions
@@ -44,10 +44,10 @@
 - **Snir Broshi**: 16 msgs, 12 reactions
 - **Thomas Murrills**: 26 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
+- **Rohan Arun**: 18 msgs, 10 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
 - **Ashvin Swaminathan**: 1 msgs, 10 reactions
 - **Toby Gee**: 1 msgs, 10 reactions
-- **Rohan Arun**: 17 msgs, 9 reactions
 - **Marc Huisinga**: 2 msgs, 8 reactions
 - **Devin Watson**: 4 msgs, 7 reactions
 - **Filippo A. E. Nuccio**: 12 msgs, 6 reactions
@@ -72,14 +72,14 @@
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
+- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
 - [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
 - [New proof in 300k lines] **Artie Khovanov** (rx:8): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643730955): ```quote Presumably as the AIs improve, Tau Ceti must eventually > Mathlib q
 - [New proof in 300k lines] **Kim Morrison** (rx:8): @_**Artie Khovanov|400289** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643732779): ```quote Not to get too off-topic but I don't really see the attraction of 
-- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
+- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:7): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
 - [New proof in 300k lines] **Kim Morrison** (rx:7): (One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL
 - [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
-- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:7): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
 - [Semantic alignment with literature] **David Loeffler** (rx:7): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [New proof in 300k lines] **Jonathan Roy** (rx:6): No Claude, I don't need you to write me a PhD thesis to help me explain a 5 line change in my own words. Talk to me like I'm a small rock.
