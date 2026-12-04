@@ -1,25 +1,25 @@
-# Community Context Brief (Auto-generated 2026-12-04T18:27:21Z)
+# Community Context Brief (Auto-generated 2026-12-04T19:25:49Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:60, merged:33], merged PRs=71 (#15139, #15133, #15128, #15122, #15115, #15112, #15104, #15094), main commits=32
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:259, unlabeled:1], merged PRs=2 (#14660, #14510), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:56, merged:36], merged PRs=75 (#15163, #15158, #15153, #15145, #15139, #15133, #15128, #15122), main commits=35
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:245], merged PRs=2 (#14660, #14510), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=250 [#15126, #15124, #15121, #15119, #15118], batch_queue=0 [], opened=319
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=170 [#15103, #15095, #15092, #15084, #15076], batch_queue=0 [], opened=226
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=60 [#14990, #14849, #14817, #14743, #14737], batch_queue=0 [], opened=67
-- **WinglokWong** (`CONTRIBUTOR`): merged=50 [#14945, #14930, #14928, #14911, #14907], batch_queue=0 [], opened=71
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=46 [#15123, #15114, #15106, #15087, #15035], batch_queue=0 [], opened=66
+- **alkor2000** (`CONTRIBUTOR`): merged=260 [#15150, #15148, #15138, #15132, #15131], batch_queue=0 [], opened=324
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=167 [#15103, #15095, #15092, #15084, #15076], batch_queue=0 [], opened=220
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=60 [#14990, #14849, #14817, #14743, #14737], batch_queue=0 [], opened=72
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=49 [#15144, #15130, #15123, #15114, #15106], batch_queue=0 [], opened=68
+- **WinglokWong** (`CONTRIBUTOR`): merged=48 [#14945, #14930, #14928, #14911, #14907], batch_queue=0 [], opened=65
 - **gmberton** (`CONTRIBUTOR`): merged=30 [#14801, #14800, #14799, #14798, #14797], batch_queue=0 [], opened=33
 - **maaz7409** (`CONTRIBUTOR`): merged=19 [#14943, #14897, #14858, #14819, #14810], batch_queue=0 [], opened=25
 - **haytmnjwgyge** (`CONTRIBUTOR`): merged=19 [#14336, #14334, #14323, #14320, #14314], batch_queue=0 [], opened=23
-- **weiwensangsang** (`CONTRIBUTOR`): merged=11 [#14843, #14806, #14785, #14732, #14678], batch_queue=0 [], opened=18
 - **mathiasbynens** (`CONTRIBUTOR`): merged=10 [#14462, #14461, #14460, #14459, #14458], batch_queue=0 [], opened=10
+- **weiwensangsang** (`CONTRIBUTOR`): merged=9 [#14843, #14806, #14785, #14732, #14678], batch_queue=0 [], opened=15
+- **Grativy6** (`CONTRIBUTOR`): merged=8 [#14359, #14299, #14285, #14240, #14216], batch_queue=0 [], opened=11
 - **msoboldev-byte** (`CONTRIBUTOR`): merged=8 [#14851, #14829, #14816, #14805, #14447], batch_queue=0 [], opened=10
-- **Grativy6** (`CONTRIBUTOR`): merged=6 [#14299, #14285, #14240, #14195, #14176], batch_queue=0 [], opened=11
 - **EricHe98** (`CONTRIBUTOR`): merged=6 [#15088, #14977, #14917, #14704, #14637], batch_queue=0 [], opened=6
 - **314857493** (`CONTRIBUTOR`): merged=3 [#14827, #14757, #14724], batch_queue=0 [], opened=8
 - **TitiSkywalker** (`CONTRIBUTOR`): merged=3 [#14903, #14842, #14735], batch_queue=0 [], opened=4
