@@ -1,28 +1,27 @@
-# Community Context Brief (Auto-generated 2026-12-04T22:47:20Z)
+# Community Context Brief (Auto-generated 2026-12-04T23:51:55Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:40, labeled:35], merged PRs=86 (#15268, #15256, #15243, #15238, #15227, #15222, #15213, #15205), main commits=38
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:244], merged PRs=2 (#14660, #14510), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:58, merged:40], merged PRs=90 (#15332, #15322, #15314, #15277, #15268, #15256, #15243, #15238), main commits=37
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:239, unlabeled:1], merged PRs=2 (#14660, #14510), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=280 [#15240, #15239, #15237, #15235, #15231], batch_queue=0 [], opened=355
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=159 [#15241, #15233, #15225, #15221, #15220], batch_queue=0 [], opened=218
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=67 [#15203, #15182, #15172, #15168, #15164], batch_queue=0 [], opened=78
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=54 [#15232, #15198, #15175, #15144, #15142], batch_queue=0 [], opened=75
+- **alkor2000** (`CONTRIBUTOR`): merged=285 [#15315, #15313, #15275, #15273, #15272], batch_queue=0 [], opened=343
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=148 [#15278, #15274, #15266, #15265, #15255], batch_queue=0 [], opened=205
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=66 [#15215, #15203, #15182, #15172, #15168], batch_queue=0 [], opened=79
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=55 [#15248, #15242, #15232, #15198, #15175], batch_queue=0 [], opened=78
 - **WinglokWong** (`CONTRIBUTOR`): merged=39 [#14945, #14930, #14928, #14911, #14907], batch_queue=0 [], opened=43
-- **gmberton** (`CONTRIBUTOR`): merged=30 [#14801, #14800, #14799, #14798, #14797], batch_queue=0 [], opened=33
+- **gmberton** (`CONTRIBUTOR`): merged=30 [#14801, #14800, #14799, #14798, #14797], batch_queue=0 [], opened=64
+- **mathiasbynens** (`CONTRIBUTOR`): merged=16 [#15263, #15262, #15260, #15259, #15258], batch_queue=0 [], opened=20
 - **maaz7409** (`CONTRIBUTOR`): merged=13 [#14943, #14897, #14858, #14819, #14810], batch_queue=0 [], opened=19
-- **mathiasbynens** (`CONTRIBUTOR`): merged=10 [#14462, #14461, #14460, #14459, #14458], batch_queue=0 [], opened=20
-- **haytmnjwgyge** (`CONTRIBUTOR`): merged=10 [#14336, #14334, #14323, #14320, #14314], batch_queue=0 [], opened=11
 - **weiwensangsang** (`CONTRIBUTOR`): merged=9 [#14843, #14806, #14785, #14732, #14678], batch_queue=0 [], opened=15
 - **msoboldev-byte** (`CONTRIBUTOR`): merged=8 [#14851, #14829, #14816, #14805, #14447], batch_queue=0 [], opened=10
-- **EricHe98** (`CONTRIBUTOR`): merged=6 [#15088, #14977, #14917, #14704, #14637], batch_queue=0 [], opened=7
-- **Grativy6** (`CONTRIBUTOR`): merged=5 [#15236, #14359, #14317, #14299, #14285], batch_queue=0 [], opened=7
+- **EricHe98** (`CONTRIBUTOR`): merged=7 [#15173, #15088, #14977, #14917, #14704], batch_queue=0 [], opened=7
 - **314857493** (`CONTRIBUTOR`): merged=3 [#14827, #14757, #14724], batch_queue=0 [], opened=8
 - **TitiSkywalker** (`CONTRIBUTOR`): merged=3 [#14903, #14842, #14735], batch_queue=0 [], opened=4
+- **Grativy6** (`CONTRIBUTOR`): merged=2 [#15236, #14359], batch_queue=0 [], opened=4
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=2 [#14656, #14653], batch_queue=0 [], opened=3
 - **tarasdanty-glitch** (`CONTRIBUTOR`): merged=1 [#14497], batch_queue=0 [], opened=1
 
@@ -46,11 +45,11 @@
 - **Rohan Arun**: 17 msgs, 9 reactions
 - **Marc Huisinga**: 2 msgs, 8 reactions
 - **Devin Watson**: 4 msgs, 7 reactions
+- **Felix Pernegger**: 2 msgs, 7 reactions
 - **Filippo A. E. Nuccio**: 12 msgs, 6 reactions
 - **Daniel Ang**: 7 msgs, 6 reactions
 - **Joseph Richey**: 7 msgs, 6 reactions
 - **Barinder S Banwait**: 4 msgs, 6 reactions
-- **Felix Pernegger**: 2 msgs, 6 reactions
 - **Michael Stoll**: 1 msgs, 6 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
