@@ -1,32 +1,31 @@
-# Community Context Brief (Auto-generated 2026-12-06T10:40:46Z)
+# Community Context Brief (Auto-generated 2026-12-06T11:37:36Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:39, labeled:6], merged PRs=125 (#16153, #16148, #16142, #16138, #16108, #16089, #16079, #16059), main commits=37
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:219, merged:2, unlabeled:1], merged PRs=0 (none), main commits=8
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:40, labeled:5], merged PRs=125 (#16167, #16162, #16157, #16153, #16148, #16142, #16138, #16108), main commits=38
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:223, merged:2, unlabeled:1], merged PRs=0 (none), main commits=8
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=426 [#16141, #16139, #16136, #16135, #16126], batch_queue=0 [], opened=450
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=138 [#15942, #15928, #15909, #15887, #15879], batch_queue=0 [], opened=162
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=53 [#16140, #16137, #16113, #16109, #16097], batch_queue=0 [], opened=65
+- **alkor2000** (`CONTRIBUTOR`): merged=425 [#16156, #16152, #16151, #16149, #16146], batch_queue=0 [], opened=453
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=134 [#15942, #15928, #15909, #15887, #15879], batch_queue=0 [], opened=158
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=56 [#16158, #16155, #16150, #16147, #16140], batch_queue=0 [], opened=66
 - **gmberton** (`CONTRIBUTOR`): merged=31 [#15312, #15311, #15310, #15309, #15308], batch_queue=0 [], opened=31
-- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=19 [#15685, #15678, #15676, #15384, #15382], batch_queue=0 [], opened=29
-- **mathiasbynens** (`CONTRIBUTOR`): merged=10 [#15267, #15264, #15263, #15262, #15261], batch_queue=0 [], opened=10
+- **cannonballgamesstudio** (`CONTRIBUTOR`): merged=13 [#15685, #15678, #15676, #15384, #15382], batch_queue=0 [], opened=20
+- **mathiasbynens** (`CONTRIBUTOR`): merged=10 [#15267, #15264, #15263, #15262, #15261], batch_queue=0 [], opened=20
 - **Grativy6** (`CONTRIBUTOR`): merged=5 [#15406, #15401, #15376, #15372, #15236], batch_queue=0 [], opened=9
 - **maaz7409** (`CONTRIBUTOR`): merged=4 [#16010, #15993, #15478, #15477], batch_queue=0 [], opened=5
 - **AprilCrystal** (`CONTRIBUTOR`): merged=3 [#15621, #15538, #15535], batch_queue=0 [], opened=5
 - **314857493** (`CONTRIBUTOR`): merged=3 [#15630, #15619, #15612], batch_queue=0 [], opened=3
-- **EricHe98** (`CONTRIBUTOR`): merged=1 [#15173], batch_queue=0 [], opened=2
 - **jr721721** (`NONE`): merged=1 [#15776], batch_queue=0 [], opened=2
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=1 [#16042], batch_queue=0 [], opened=2
 - **Tachy** (`CONTRIBUTOR`): merged=1 [#15480], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **David Loeffler**: 55 msgs, 102 reactions
+- **David Loeffler**: 55 msgs, 103 reactions
 - **Kim Morrison**: 70 msgs, 94 reactions
-- **Jonathan Roy**: 287 msgs, 56 reactions
+- **Jonathan Roy**: 287 msgs, 58 reactions
 - **Riccardo Brasca**: 32 msgs, 54 reactions
 - **David Michael Roberts**: 14 msgs, 34 reactions
 - **Jack McCarthy**: 34 msgs, 33 reactions
@@ -70,9 +69,9 @@
 - [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
 - [New proof in 300k lines] **Artie Khovanov** (rx:8): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643730955): ```quote Presumably as the AIs improve, Tau Ceti must eventually > Mathlib q
 - [New proof in 300k lines] **Kim Morrison** (rx:8): @_**Artie Khovanov|400289** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643732779): ```quote Not to get too off-topic but I don't really see the attraction of 
+- [Semantic alignment with literature] **David Loeffler** (rx:8): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
 - [New proof in 300k lines] **Kim Morrison** (rx:7): (One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL
 - [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
-- [Semantic alignment with literature] **David Loeffler** (rx:7): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [New proof in 300k lines] **Jonathan Roy** (rx:6): No Claude, I don't need you to write me a PhD thesis to help me explain a 5 line change in my own words. Talk to me like I'm a small rock.
