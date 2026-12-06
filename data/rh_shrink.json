@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 478,
+  "commits_measured": 479,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "63333a9b4b60028af0437c08021b3e0be0e6f922",
-    "date": "2026-12-06T01:06:17Z",
-    "subject": "Merge pull request #11446 from Deicyde/refactor/schwartz-bruhat-number-fields",
-    "pr": 11446,
+    "sha": "1a78bf5909c7f1da27cc910df11d13ca49bc3986",
+    "date": "2026-12-06T01:30:40Z",
+    "subject": "Merge pull request #15902 from leanprover-community/batch/m459-on-main",
+    "pr": 15902,
     "files": 805,
-    "lines": 484024,
-    "code": 294948,
-    "theorems": 18688,
+    "lines": 484025,
+    "code": 294946,
+    "theorems": 18689,
     "defs": 5693,
-    "imports": 4937,
+    "imports": 4938,
     "heartbeats": 0,
     "repeats": 63,
-    "statements": 18038
+    "statements": 18039
   },
   "code_left_pct": 98.92,
-  "code_removed": 3212,
+  "code_removed": 3214,
   "recent_changes": [
+    {
+      "sha": "1a78bf5909c7f1da27cc910df11d13ca49bc3986",
+      "date": "2026-12-06T01:30:40Z",
+      "subject": "Merge pull request #15902 from leanprover-community/batch/m459-on-main",
+      "pr": 15902,
+      "code": 294946,
+      "code_delta": -2,
+      "theorems_delta": 1
+    },
     {
       "sha": "63333a9b4b60028af0437c08021b3e0be0e6f922",
       "date": "2026-12-06T01:06:17Z",
@@ -138,15 +147,6 @@
       "code": 295378,
       "code_delta": -10,
       "theorems_delta": 7
-    },
-    {
-      "sha": "eacacfae8905b32f583832bb50201a640cba438a",
-      "date": "2026-12-05T21:54:28Z",
-      "subject": "Merge pull request #15819 from leanprover-community/batch/m446-on-main",
-      "pr": 15819,
-      "code": 295388,
-      "code_delta": -27,
-      "theorems_delta": 3
     }
   ],
   "series": [
@@ -2061,6 +2061,10 @@
     [
       "2026-12-06T01:06:17Z",
       294948
+    ],
+    [
+      "2026-12-06T01:30:40Z",
+      294946
     ]
   ]
 }
