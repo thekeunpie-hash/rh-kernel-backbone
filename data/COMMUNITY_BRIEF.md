@@ -1,29 +1,29 @@
-# Community Context Brief (Auto-generated 2026-12-06T11:37:36Z)
+# Community Context Brief (Auto-generated 2026-12-06T12:33:26Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:40, labeled:5], merged PRs=125 (#16167, #16162, #16157, #16153, #16148, #16142, #16138, #16108), main commits=38
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:223, merged:2, unlabeled:1], merged PRs=0 (none), main commits=8
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:41, labeled:3], merged PRs=126 (#16196, #16191, #16185, #16167, #16162, #16157, #16153, #16148), main commits=40
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:218, merged:2, unlabeled:1], merged PRs=0 (none), main commits=5
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=425 [#16156, #16152, #16151, #16149, #16146], batch_queue=0 [], opened=453
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=134 [#15942, #15928, #15909, #15887, #15879], batch_queue=0 [], opened=158
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=56 [#16158, #16155, #16150, #16147, #16140], batch_queue=0 [], opened=66
+- **alkor2000** (`CONTRIBUTOR`): merged=424 [#16186, #16165, #16163, #16161, #16160], batch_queue=0 [], opened=457
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=126 [#15942, #15928, #15909, #15887, #15879], batch_queue=0 [], opened=150
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=57 [#16183, #16166, #16158, #16155, #16150], batch_queue=0 [], opened=67
 - **gmberton** (`CONTRIBUTOR`): merged=31 [#15312, #15311, #15310, #15309, #15308], batch_queue=0 [], opened=31
+- **mathiasbynens** (`CONTRIBUTOR`): merged=16 [#16181, #16179, #16177, #16176, #16174], batch_queue=0 [], opened=20
 - **cannonballgamesstudio** (`CONTRIBUTOR`): merged=13 [#15685, #15678, #15676, #15384, #15382], batch_queue=0 [], opened=20
-- **mathiasbynens** (`CONTRIBUTOR`): merged=10 [#15267, #15264, #15263, #15262, #15261], batch_queue=0 [], opened=20
 - **Grativy6** (`CONTRIBUTOR`): merged=5 [#15406, #15401, #15376, #15372, #15236], batch_queue=0 [], opened=9
 - **maaz7409** (`CONTRIBUTOR`): merged=4 [#16010, #15993, #15478, #15477], batch_queue=0 [], opened=5
 - **AprilCrystal** (`CONTRIBUTOR`): merged=3 [#15621, #15538, #15535], batch_queue=0 [], opened=5
 - **314857493** (`CONTRIBUTOR`): merged=3 [#15630, #15619, #15612], batch_queue=0 [], opened=3
-- **jr721721** (`NONE`): merged=1 [#15776], batch_queue=0 [], opened=2
+- **jr721721** (`NONE`): merged=1 [#15776], batch_queue=0 [], opened=3
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=1 [#16042], batch_queue=0 [], opened=2
 - **Tachy** (`CONTRIBUTOR`): merged=1 [#15480], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **David Loeffler**: 55 msgs, 103 reactions
+- **David Loeffler**: 55 msgs, 104 reactions
 - **Kim Morrison**: 70 msgs, 94 reactions
 - **Jonathan Roy**: 287 msgs, 58 reactions
 - **Riccardo Brasca**: 32 msgs, 54 reactions
@@ -63,7 +63,7 @@
 - [New proof in 300k lines] **Riccardo Brasca** (rx:10): Anyway please don't start a fight mathlib vs Tau Ceti here.
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
-- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:9): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
+- [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:10): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
 - [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
 - [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
