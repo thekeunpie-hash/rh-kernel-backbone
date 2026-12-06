@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:45:43Z",
+  "generated_at": "2026-12-06T15:01:17Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "15b3b2a55",
-    "commit_date": "2026-12-06T14:34:48Z",
+    "sha": "9889c18cb",
+    "commit_date": "2026-12-06T14:51:16Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 486177,
-    "total_bytes": 29919868,
+    "total_lines": 486242,
+    "total_bytes": 29924132,
     "import_lines": 7449,
-    "declarations": 24790,
+    "declarations": 24798,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16888038,
-    "open_pr_count": 507,
-    "measured_at": "2026-12-06T14:45:43Z"
+    "lines_delta_vs_v021": -16887973,
+    "open_pr_count": 505,
+    "measured_at": "2026-12-06T15:01:17Z"
   },
   "live_history": [
     {
@@ -6451,6 +6451,18 @@
       "import_lines": 7449,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-06T14:51:16Z",
+      "sha": "9889c18cb",
+      "label": "main@9889c18cb",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 486242,
+      "declarations": 24798,
+      "import_lines": 7449,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -6965,8 +6977,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-06T14:45:43Z",
-    "total_merged_prs": 11942,
+    "measured_at": "2026-12-06T15:01:17Z",
+    "total_merged_prs": 11946,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -6990,14 +7002,14 @@
         "merged_batch_extra": 0,
         "merged_total": 593,
         "merged_prs": [
+          16241,
           16236,
           16232,
           16227,
           16224,
           16217,
           16212,
-          16206,
-          16201
+          16206
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -7190,12 +7202,11 @@
           "ops_review": ""
         },
         "bio": "Repository collaborator who ported the repository to Lean & Mathlib v4.36.0 with module-system support (#66, deleting 15,068 files unreachable from Main) and authored the stacked build-performance PRs (#79 heartbeat removal, #98 import reduction, #104 slow proofs -> #134; -21.9% compile CPU on a 2,167-module sample), merged on 2026-11-23 alongside the Lean 4.37.0-rc1 PR #185.",
-        "merged_direct": 2,
+        "merged_direct": 1,
         "merged_batch_extra": 0,
-        "merged_total": 2,
+        "merged_total": 1,
         "merged_prs": [
-          134,
-          66
+          134
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
