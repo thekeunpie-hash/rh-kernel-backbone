@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-06T09:42:14Z)
+# Community Context Brief (Auto-generated 2026-12-06T10:40:46Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:36, labeled:7], merged PRs=124 (#16108, #16089, #16079, #16059, #16053, #16050, #16041, #16037), main commits=35
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:232, merged:2, unlabeled:1], merged PRs=0 (none), main commits=8
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:39, labeled:6], merged PRs=125 (#16153, #16148, #16142, #16138, #16108, #16089, #16079, #16059), main commits=37
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:219, merged:2, unlabeled:1], merged PRs=0 (none), main commits=8
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=418 [#16087, #16085, #16084, #16072, #16071], batch_queue=0 [], opened=450
+- **alkor2000** (`CONTRIBUTOR`): merged=426 [#16141, #16139, #16136, #16135, #16126], batch_queue=0 [], opened=450
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=138 [#15942, #15928, #15909, #15887, #15879], batch_queue=0 [], opened=162
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=49 [#16088, #16086, #16058, #16043, #15983], batch_queue=0 [], opened=65
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=53 [#16140, #16137, #16113, #16109, #16097], batch_queue=0 [], opened=65
 - **gmberton** (`CONTRIBUTOR`): merged=31 [#15312, #15311, #15310, #15309, #15308], batch_queue=0 [], opened=31
 - **cannonballgamesstudio** (`CONTRIBUTOR`): merged=19 [#15685, #15678, #15676, #15384, #15382], batch_queue=0 [], opened=29
 - **mathiasbynens** (`CONTRIBUTOR`): merged=10 [#15267, #15264, #15263, #15262, #15261], batch_queue=0 [], opened=10
