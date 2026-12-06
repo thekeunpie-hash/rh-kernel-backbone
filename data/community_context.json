@@ -1,10 +1,52 @@
 {
-  "generated_at": "2026-12-06T23:02:08Z",
+  "generated_at": "2026-12-06T23:58:29Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 16433,
+          "title": "refactor(Bruhat): keep inner index equality local in the solved-measure Fourier bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16430,
+          "title": "refactor(Bruhat): keep inner index equality local in the block chart bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16427,
+          "title": "refactor: drop the scalar tower assumption from the label polynomial helper",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16425,
+          "title": "refactor(Bruhat): keep index equality local in the Fourier kernel bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16420,
+          "title": "refactor: drop the finiteness assumption from the Galois cover helper",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16419,
+          "title": "refactor(Bruhat): keep index equality local in partial Plancherel",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16414,
+          "title": "refactor(New/Congruences): keep index equality local in the tied-row lemma",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 16411,
           "title": "refactor(DiscreteSeries): derive the weaker norm bound in the minor expansion",
@@ -80,31 +122,31 @@
         {
           "number": 16369,
           "title": "refactor(DiscreteSeries): keep index equality local in the Gaussian measure equivalence",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16364,
           "title": "refactor(Adelic): keep column equality local in integral unitary extension",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16359,
           "title": "refactor(Adelic): keep row equality local in the one-column left inverse",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16354,
           "title": "refactor(Adelic): keep row equality local in the trivial-kernel criterion",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16348,
           "title": "refactor(Analysis): keep coefficient equality local in the matrix Gauss sum lemma",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -970,27 +1012,39 @@
           "title": "refactor(TorsionSizes): reuse the Tau Ceti shift estimate",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 15427,
-          "title": "refactor(DiscreteSeries/Positions): remove unused coordinate lemma",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15418,
-          "title": "refactor(IwasawaUnfolding): remove the unused block integral equality",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15414,
-          "title": "refactor(SemisimpleRepresentations): remove the unused trace realization lemma",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 16369,
+          "title": "refactor(DiscreteSeries): keep index equality local in the Gaussian measure equivalence",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16364,
+          "title": "refactor(Adelic): keep column equality local in integral unitary extension",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16359,
+          "title": "refactor(Adelic): keep row equality local in the one-column left inverse",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16354,
+          "title": "refactor(Adelic): keep row equality local in the trivial-kernel criterion",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16348,
+          "title": "refactor(Analysis): keep coefficient equality local in the matrix Gauss sum lemma",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 16332,
           "title": "refactor(Analysis): keep coefficient equality local in matrix Fourier inversion",
@@ -1704,28 +1758,772 @@
           "title": "refactor(TorsionSizes): reuse the Tau Ceti shift estimate",
           "state": "closed",
           "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 32,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "CollinYuanjieRen": {
+      "association": "CONTRIBUTOR",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 16432,
+          "title": "refactor(Lib/PadicComparison): use germ representatives directly in ultrapower proofs",
+          "state": "open",
+          "batch_queue": false
         },
         {
-          "number": 15427,
-          "title": "refactor(DiscreteSeries/Positions): remove unused coordinate lemma",
+          "number": 16423,
+          "title": "refactor(Lib/Shimura/ThetaModuli): use the trivial-valuation theta norm lemma directly",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16401,
+          "title": "refactor(Lib/Shimura/ComplexTheta): use the analytic zero-product theorem",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 15418,
-          "title": "refactor(IwasawaUnfolding): remove the unused block integral equality",
+          "number": 16373,
+          "title": "refactor(Lib/DiscreteSeries/Bessel): use the exponential bound for ball volume growth",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 15414,
-          "title": "refactor(SemisimpleRepresentations): remove the unused trace realization lemma",
+          "number": 16362,
+          "title": "refactor(Lib/PadicHodge): use commuting iterates for the Frobenius scalar action",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16347,
+          "title": "refactor(Lib/Weil): use matrix and dot product continuity in the vacuum kernel",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16319,
+          "title": "refactor(New/Spanning): reuse the double-coset representative in the Bessel kernel argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16314,
+          "title": "refactor(Lib/Weil): use continuity of matrix-vector multiplication for the real frame",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16312,
+          "title": "refactor(New/UpperBound): reuse the string sign at the fixed index of the reversal",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16290,
+          "title": "refactor(Lib/Shimura): compare the base points of level-isomorphic torus models directly",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16283,
+          "title": "refactor(New/OneLift): use the column sum formula for the isotropic frame",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16280,
+          "title": "refactor(Spanning/RemainingTerms): apply the kernel decomposition to the adelic solution",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16278,
+          "title": "refactor(Weil/Construction): use preservation of zero for the finite coordinate change",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16258,
+          "title": "refactor(Lib/PadicComparison): use derived Nakayama for divisible submodules",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16233,
+          "title": "refactor(Cohomology/Hodge): name the coproduct inclusions of Hodge tests",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16223,
+          "title": "refactor(OneLift/ComparisonOperator): cancel the tame character in the carrier theta kernel",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16204,
+          "title": "refactor(Lib/Cyclotomic): use Faulhaber for the progression in the Voronoi congruence",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16197,
+          "title": "refactor(Lib/GLn/Branching): split the branching weight directly by column height",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16187,
+          "title": "refactor(Lib/Cohomology/Hodge): use the coincidence at the chosen point",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16183,
+          "title": "refactor(Lib/General/LinearAlgebra): deduce inverse-row stability by transposition",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16166,
+          "title": "refactor(Lib/GLn/SchurModule): read tableau rows directly in the minor expansion",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16158,
+          "title": "refactor(New/OneLift): use group algebra commutation to preserve the image",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16155,
+          "title": "refactor(Lib/GaloisRep/BaseChange): use joint eigenspace stability in the Hecke trace argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16150,
+          "title": "refactor(Lib/SiegelWeil/SingularForms): compose frame actions in the unimodular coefficient argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16147,
+          "title": "refactor(Lib/Weil/MixedModel): use Gram pairings for the middle coordinates",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16140,
+          "title": "refactor(New/Spanning/Multiplicities): use commutation on principal Hecke eigenspaces",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16137,
+          "title": "refactor(New/UpperBound/ElementaryDivisors): split off the exponent moved by the merge",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16113,
+          "title": "refactor(Lib/Weil/CompactLift): evaluate the row substitution in the Schur minor",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16109,
+          "title": "refactor(Lib/SiegelWeil/SingularForms): reuse the Gram pairing in adelic coordinates",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16097,
+          "title": "refactor(Lib/Weil/MixedModel): reuse the rational Witt frame identity",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16095,
+          "title": "refactor(New/OneLift/HeckeValues): reuse orthogonal projection congruence",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16088,
+          "title": "refactor(New/Spanning): share injectivity of the rational image at infinity",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16086,
+          "title": "refactor(Lib/DiscreteSeries): use right-inverse cancellation in Borel factorizations",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16058,
+          "title": "refactor(New/Derivatives): reuse conjugation of the quadratic generator",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16043,
+          "title": "refactor(New/Spanning): reuse pointwise scalar membership for integral vectors",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15983,
+          "title": "refactor(Lib): share conjugation on residue fields of prime order",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15966,
+          "title": "refactor(New/UpperBound/Divisibility): use a split-prime generator at the level prime",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15955,
+          "title": "refactor(Lib/Shimura/ThetaNormality): use skew-symmetry to identify the dual lattice",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15939,
+          "title": "refactor(Lib/Shimura/ThetaNormality): reuse the Appell–Humbert datum for Schur orthogonality",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15930,
+          "title": "refactor(Lib/General/NumberTheory): remove unused valuation wrappers",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15890,
+          "title": "refactor(Lib/Shimura/GoodReduction): reuse Tau Ceti periodicity and translated products of theta sizes",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 15863,
+          "title": "refactor(Lib/GaloisRep/Hilbert90): remove the unused profinite retract wrapper",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15847,
+          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse the finite product formula for weight minors",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15840,
+          "title": "refactor(Lib/Shimura): use exists_and_right for the signature equivalence",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15826,
+          "title": "refactor(New/Spanning): avoid restating the mass and error bounds in sieve_constant_le",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 15823,
+          "title": "refactor(Lib/Weil/MixedModel): use parabolic membership directly in IsotropicSplitting",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15811,
+          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse the positive-minor transvection factorization",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15805,
+          "title": "refactor(New/UpperBound/Divisibility): use orderOf_map_dvd for the projected class",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15800,
+          "title": "refactor(Lib/DiscreteSeries/Theta): remove unused shiftedEntry_ne_zero wrapper",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15793,
+          "title": "refactor(New/Derivatives/Sharpness): remove unused pderiv_copySubst wrapper",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15777,
+          "title": "refactor(Lib/Analytic): reuse the definition of the Legendre twist",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15664,
+          "title": "refactor(New/Spanning/RemainingTerms): use rank-nullity for Hermitian orthogonal complements",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15652,
+          "title": "refactor(New/Determinant/Exchange): apply the adelic block identity before evaluation",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15573,
+          "title": "refactor(Lib/Shimura/ThetaNormality): use the Fourier character for the period difference",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15562,
+          "title": "refactor(New/Derivatives/Vacuum): reuse integral box invariance after scaling",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15551,
+          "title": "refactor(Lib/Cohomology/PointClass): share the disc twist invariance argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15524,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat): share invariance of minors on initial frame columns",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15514,
+          "title": "refactor(Lib/Cohomology/ProjectiveLine): share the proof that the twist fixes the disc origin",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15512,
+          "title": "refactor(Lib/Cohomology/ProjectiveLine): use naturality of pullback in total cohomology",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15482,
+          "title": "refactor(New/Spanning/Unfolding): share the Γ-invariance step for cut Bessel terms",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 15468,
+          "title": "refactor(Periods): reuse the constant-term identity in the unfolding argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15467,
+          "title": "refactor(Bruhat): share the unitary orbit map in sphere disintegration",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15462,
+          "title": "refactor(BaseChange): reuse the transporter in the twisted trace formula",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15458,
+          "title": "refactor(BaseChange): restrict left invariance along the level inclusion",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15454,
+          "title": "refactor(New/UpperBound): share the finite enumeration of the grade-zero block",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15450,
+          "title": "refactor(Lib/SiegelWeil): use definitional equality for finite component membership",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 16401,
+          "title": "refactor(Lib/Shimura/ComplexTheta): use the analytic zero-product theorem",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16373,
+          "title": "refactor(Lib/DiscreteSeries/Bessel): use the exponential bound for ball volume growth",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16362,
+          "title": "refactor(Lib/PadicHodge): use commuting iterates for the Frobenius scalar action",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16347,
+          "title": "refactor(Lib/Weil): use matrix and dot product continuity in the vacuum kernel",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16319,
+          "title": "refactor(New/Spanning): reuse the double-coset representative in the Bessel kernel argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16314,
+          "title": "refactor(Lib/Weil): use continuity of matrix-vector multiplication for the real frame",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16312,
+          "title": "refactor(New/UpperBound): reuse the string sign at the fixed index of the reversal",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16290,
+          "title": "refactor(Lib/Shimura): compare the base points of level-isomorphic torus models directly",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16283,
+          "title": "refactor(New/OneLift): use the column sum formula for the isotropic frame",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16278,
+          "title": "refactor(Weil/Construction): use preservation of zero for the finite coordinate change",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16258,
+          "title": "refactor(Lib/PadicComparison): use derived Nakayama for divisible submodules",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16233,
+          "title": "refactor(Cohomology/Hodge): name the coproduct inclusions of Hodge tests",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16223,
+          "title": "refactor(OneLift/ComparisonOperator): cancel the tame character in the carrier theta kernel",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16204,
+          "title": "refactor(Lib/Cyclotomic): use Faulhaber for the progression in the Voronoi congruence",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16197,
+          "title": "refactor(Lib/GLn/Branching): split the branching weight directly by column height",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16187,
+          "title": "refactor(Lib/Cohomology/Hodge): use the coincidence at the chosen point",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16183,
+          "title": "refactor(Lib/General/LinearAlgebra): deduce inverse-row stability by transposition",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16166,
+          "title": "refactor(Lib/GLn/SchurModule): read tableau rows directly in the minor expansion",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16158,
+          "title": "refactor(New/OneLift): use group algebra commutation to preserve the image",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16155,
+          "title": "refactor(Lib/GaloisRep/BaseChange): use joint eigenspace stability in the Hecke trace argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16150,
+          "title": "refactor(Lib/SiegelWeil/SingularForms): compose frame actions in the unimodular coefficient argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16147,
+          "title": "refactor(Lib/Weil/MixedModel): use Gram pairings for the middle coordinates",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16140,
+          "title": "refactor(New/Spanning/Multiplicities): use commutation on principal Hecke eigenspaces",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16137,
+          "title": "refactor(New/UpperBound/ElementaryDivisors): split off the exponent moved by the merge",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16113,
+          "title": "refactor(Lib/Weil/CompactLift): evaluate the row substitution in the Schur minor",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16109,
+          "title": "refactor(Lib/SiegelWeil/SingularForms): reuse the Gram pairing in adelic coordinates",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16097,
+          "title": "refactor(Lib/Weil/MixedModel): reuse the rational Witt frame identity",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16095,
+          "title": "refactor(New/OneLift/HeckeValues): reuse orthogonal projection congruence",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16088,
+          "title": "refactor(New/Spanning): share injectivity of the rational image at infinity",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16086,
+          "title": "refactor(Lib/DiscreteSeries): use right-inverse cancellation in Borel factorizations",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16058,
+          "title": "refactor(New/Derivatives): reuse conjugation of the quadratic generator",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16043,
+          "title": "refactor(New/Spanning): reuse pointwise scalar membership for integral vectors",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15983,
+          "title": "refactor(Lib): share conjugation on residue fields of prime order",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15966,
+          "title": "refactor(New/UpperBound/Divisibility): use a split-prime generator at the level prime",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15955,
+          "title": "refactor(Lib/Shimura/ThetaNormality): use skew-symmetry to identify the dual lattice",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15939,
+          "title": "refactor(Lib/Shimura/ThetaNormality): reuse the Appell–Humbert datum for Schur orthogonality",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15930,
+          "title": "refactor(Lib/General/NumberTheory): remove unused valuation wrappers",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15863,
+          "title": "refactor(Lib/GaloisRep/Hilbert90): remove the unused profinite retract wrapper",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15847,
+          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse the finite product formula for weight minors",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15840,
+          "title": "refactor(Lib/Shimura): use exists_and_right for the signature equivalence",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15823,
+          "title": "refactor(Lib/Weil/MixedModel): use parabolic membership directly in IsotropicSplitting",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15811,
+          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse the positive-minor transvection factorization",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15805,
+          "title": "refactor(New/UpperBound/Divisibility): use orderOf_map_dvd for the projected class",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15800,
+          "title": "refactor(Lib/DiscreteSeries/Theta): remove unused shiftedEntry_ne_zero wrapper",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15793,
+          "title": "refactor(New/Derivatives/Sharpness): remove unused pderiv_copySubst wrapper",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15777,
+          "title": "refactor(Lib/Analytic): reuse the definition of the Legendre twist",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15664,
+          "title": "refactor(New/Spanning/RemainingTerms): use rank-nullity for Hermitian orthogonal complements",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15652,
+          "title": "refactor(New/Determinant/Exchange): apply the adelic block identity before evaluation",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15573,
+          "title": "refactor(Lib/Shimura/ThetaNormality): use the Fourier character for the period difference",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15562,
+          "title": "refactor(New/Derivatives/Vacuum): reuse integral box invariance after scaling",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15551,
+          "title": "refactor(Lib/Cohomology/PointClass): share the disc twist invariance argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15524,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat): share invariance of minors on initial frame columns",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15514,
+          "title": "refactor(Lib/Cohomology/ProjectiveLine): share the proof that the twist fixes the disc origin",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15512,
+          "title": "refactor(Lib/Cohomology/ProjectiveLine): use naturality of pullback in total cohomology",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15468,
+          "title": "refactor(Periods): reuse the constant-term identity in the unfolding argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15467,
+          "title": "refactor(Bruhat): share the unitary orbit map in sphere disintegration",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15462,
+          "title": "refactor(BaseChange): reuse the transporter in the twisted trace formula",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15458,
+          "title": "refactor(BaseChange): restrict left invariance along the level inclusion",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 15454,
+          "title": "refactor(New/UpperBound): share the finite enumeration of the grade-zero block",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 27,
+      "main_commits": 26,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -1734,9 +2532,27 @@
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
         {
+          "number": 16431,
+          "title": "chore: batch m532 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16421,
+          "title": "chore: batch m531 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16416,
+          "title": "chore: batch m530 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 16410,
           "title": "chore: batch m529 of 5 approved small PRs",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -2548,39 +3364,33 @@
           "title": "chore: batch m391 of 5 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 15433,
-          "title": "chore: batch m388 of 3 approved small PRs",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 15429,
-          "title": "chore: batch m387 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15424,
-          "title": "chore: batch m386 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15416,
-          "title": "chore: batch m385 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15412,
-          "title": "chore: batch m384 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 16431,
+          "title": "chore: batch m532 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16421,
+          "title": "chore: batch m531 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16416,
+          "title": "chore: batch m530 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16410,
+          "title": "chore: batch m529 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 16405,
           "title": "chore: batch m528 of 1 approved small PRs",
@@ -3378,37 +4188,13 @@
           "title": "chore: batch m391 of 5 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 15429,
-          "title": "chore: batch m387 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15424,
-          "title": "chore: batch m386 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15416,
-          "title": "chore: batch m385 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15412,
-          "title": "chore: batch m384 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 44,
+      "main_commits": 43,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 45,
+        "merged": 47,
         "labeled": 8
       }
     },
@@ -3417,15 +4203,75 @@
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 16429,
+          "title": "refactor(Lib/Adelic/AutomorphicForms): split intertwining-mean step from integral_algFormCoeff_blockEmb",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16428,
+          "title": "refactor(New/UpperBound/Seesaw): split isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16426,
+          "title": "refactor(New/UpperBound/Seesaw): split exists_class_star_idem_mul_mem_iff into integrality helpers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16424,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat): split leFiberMeasure_heisenbergMeasure into coordinate helpers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16422,
+          "title": "refactor(Lib/DiscreteSeries/Bessel): split leFiberMeasure_dualCols into Gram-coordinate and fibre helpers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16418,
+          "title": "refactor(Lib/Weil/Unramified): factor out linHom Hecke-evaluation and swap-equivariance helpers",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16417,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat): extract phase-integrability and Plancherel helpers in FourierKernels",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16415,
+          "title": "refactor(New/Spanning/RemainingTerms): extract reduction-uniqueness and apart-pair sum helpers in Sum",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16413,
+          "title": "refactor(Lib/Shimura/CongruenceRelation): split congruence_relation into helper lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16412,
+          "title": "refactor(Lib/Cohomology/Hodge): split DepthVanishing.subsingleton_of_isWeaklyRegular into helper lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
           "number": 16407,
           "title": "refactor(Lib/GaloisRep/LocalGlobal): extract inert-step helpers from isLabelledAt_of_root_pow_eq_one",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16406,
           "title": "refactor(Lib/Cohomology/PointClass): extract Galois cover helpers from pullback_injective",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -3437,19 +4283,19 @@
         {
           "number": 16403,
           "title": "refactor(Lib/ClassField/GaloisCohomology): extract comap helpers from mem_of_prime_step",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16402,
           "title": "refactor(Lib/PadicComparison/Descent): extract ultrapower helpers from exists_cell_over",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16398,
           "title": "refactor(Lib/Weil): extract Fubini projection step from lift_piTensor_integratedRep",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -3461,25 +4307,25 @@
         {
           "number": 16396,
           "title": "refactor(Lib/Shimura/IntegralModel): extract helpers from exists_mem_levelGU_of_comp_toFamily_eq",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16395,
           "title": "refactor(Lib/Analytic): extract helpers from New.exists_prime_modEq_one_log_mem",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16394,
           "title": "refactor(Lib/DiscreteSeries/Bruhat): extract helpers from Place.lintegral_damped_fourier_le",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 16391,
           "title": "refactor(Lib/Weil/Construction/FiniteCocycle): extract helpers from exists_gauss_sum_finProjAction",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -3497,7 +4343,7 @@
         {
           "number": 16386,
           "title": "refactor(Spanning/Bessel): extract column-split and last-vector helpers in MeanValue",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -6187,78 +7033,78 @@
           "title": "refactor(Spanning/RemainingTerms/Size): extract single-term orbit bound from enorm_amplitudeSum_le_orbitBound_top",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 15432,
-          "title": "refactor(Spanning/RemainingTerms/Cut): extract Liouville z-form bound from minorNorm_sq_le_linkDiscSq_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15431,
-          "title": "refactor(Spanning/RemainingTerms/Sum): extract per-class-pair link block bound from linkSecondMoment_le_of_le_meetNorm",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15430,
-          "title": "refactor(UpperBound/Seesaw/UnfoldingStages): extract lattice-bound step from hasLatticeBounds_of_unfoldStage_ne_zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15428,
-          "title": "refactor(Spanning/Frames/Gains): extract centre column-size lemma from lintegral_heisenbergMeasure_le_of_heads",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15426,
-          "title": "refactor(Lib/Weil/Unramified/HeckeGL): extract coset-representative helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15423,
-          "title": "refactor(Lib/ClassField/HeckeCharacter/AlgebraicValues): extract CM embedding product helper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15422,
-          "title": "refactor(New/Congruences/Selmer/TwistingTheorem): extract dual relation-evaluation helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15421,
-          "title": "refactor(Lib/SiegelWeil/RallisInner/VacuumSummability): extract coset integral decomposition",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15420,
-          "title": "refactor(Lib/ClassField/HeckeCharacter/Basic): extract residue-field character factorization",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15419,
-          "title": "refactor(Lib/Shimura/IntegralModel/UniversalFamily): extract torsion-trace injectivity helper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15415,
-          "title": "refactor(Lib/ClassField/GaloisCohomology/TateIndexFormula): split index_formula helpers",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
         {
+          "number": 16418,
+          "title": "refactor(Lib/Weil/Unramified): factor out linHom Hecke-evaluation and swap-equivariance helpers",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16407,
+          "title": "refactor(Lib/GaloisRep/LocalGlobal): extract inert-step helpers from isLabelledAt_of_root_pow_eq_one",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16406,
+          "title": "refactor(Lib/Cohomology/PointClass): extract Galois cover helpers from pullback_injective",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16403,
+          "title": "refactor(Lib/ClassField/GaloisCohomology): extract comap helpers from mem_of_prime_step",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16402,
+          "title": "refactor(Lib/PadicComparison/Descent): extract ultrapower helpers from exists_cell_over",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16398,
+          "title": "refactor(Lib/Weil): extract Fubini projection step from lift_piTensor_integratedRep",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16396,
+          "title": "refactor(Lib/Shimura/IntegralModel): extract helpers from exists_mem_levelGU_of_comp_toFamily_eq",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16395,
+          "title": "refactor(Lib/Analytic): extract helpers from New.exists_prime_modEq_one_log_mem",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16394,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat): extract helpers from Place.lintegral_damped_fourier_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16391,
+          "title": "refactor(Lib/Weil/Construction/FiniteCocycle): extract helpers from exists_gauss_sum_finProjAction",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 16389,
           "title": "refactor(Lib/GLn/SchurModule/MinorBasis): extract leading-term helpers from leadingCoeff_mem_nabla",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16386,
+          "title": "refactor(Spanning/Bessel): extract column-split and last-vector helpers in MeanValue",
           "state": "closed",
           "batch_queue": false
         },
@@ -8787,844 +9633,10 @@
           "title": "refactor(Spanning/RemainingTerms/Size): extract single-term orbit bound from enorm_amplitudeSum_le_orbitBound_top",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 15431,
-          "title": "refactor(Spanning/RemainingTerms/Sum): extract per-class-pair link block bound from linkSecondMoment_le_of_le_meetNorm",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15430,
-          "title": "refactor(UpperBound/Seesaw/UnfoldingStages): extract lattice-bound step from hasLatticeBounds_of_unfoldStage_ne_zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15428,
-          "title": "refactor(Spanning/Frames/Gains): extract centre column-size lemma from lintegral_heisenbergMeasure_le_of_heads",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15426,
-          "title": "refactor(Lib/Weil/Unramified/HeckeGL): extract coset-representative helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15423,
-          "title": "refactor(Lib/ClassField/HeckeCharacter/AlgebraicValues): extract CM embedding product helper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15422,
-          "title": "refactor(New/Congruences/Selmer/TwistingTheorem): extract dual relation-evaluation helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15421,
-          "title": "refactor(Lib/SiegelWeil/RallisInner/VacuumSummability): extract coset integral decomposition",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15420,
-          "title": "refactor(Lib/ClassField/HeckeCharacter/Basic): extract residue-field character factorization",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15419,
-          "title": "refactor(Lib/Shimura/IntegralModel/UniversalFamily): extract torsion-trace injectivity helper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15415,
-          "title": "refactor(Lib/ClassField/GaloisCohomology/TateIndexFormula): split index_formula helpers",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 123,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "CollinYuanjieRen": {
-      "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 16401,
-          "title": "refactor(Lib/Shimura/ComplexTheta): use the analytic zero-product theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 16373,
-          "title": "refactor(Lib/DiscreteSeries/Bessel): use the exponential bound for ball volume growth",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16362,
-          "title": "refactor(Lib/PadicHodge): use commuting iterates for the Frobenius scalar action",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16347,
-          "title": "refactor(Lib/Weil): use matrix and dot product continuity in the vacuum kernel",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16319,
-          "title": "refactor(New/Spanning): reuse the double-coset representative in the Bessel kernel argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16314,
-          "title": "refactor(Lib/Weil): use continuity of matrix-vector multiplication for the real frame",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16312,
-          "title": "refactor(New/UpperBound): reuse the string sign at the fixed index of the reversal",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16290,
-          "title": "refactor(Lib/Shimura): compare the base points of level-isomorphic torus models directly",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16283,
-          "title": "refactor(New/OneLift): use the column sum formula for the isotropic frame",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16280,
-          "title": "refactor(Spanning/RemainingTerms): apply the kernel decomposition to the adelic solution",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 16278,
-          "title": "refactor(Weil/Construction): use preservation of zero for the finite coordinate change",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16258,
-          "title": "refactor(Lib/PadicComparison): use derived Nakayama for divisible submodules",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16233,
-          "title": "refactor(Cohomology/Hodge): name the coproduct inclusions of Hodge tests",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16223,
-          "title": "refactor(OneLift/ComparisonOperator): cancel the tame character in the carrier theta kernel",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16204,
-          "title": "refactor(Lib/Cyclotomic): use Faulhaber for the progression in the Voronoi congruence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16197,
-          "title": "refactor(Lib/GLn/Branching): split the branching weight directly by column height",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16187,
-          "title": "refactor(Lib/Cohomology/Hodge): use the coincidence at the chosen point",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16183,
-          "title": "refactor(Lib/General/LinearAlgebra): deduce inverse-row stability by transposition",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16166,
-          "title": "refactor(Lib/GLn/SchurModule): read tableau rows directly in the minor expansion",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16158,
-          "title": "refactor(New/OneLift): use group algebra commutation to preserve the image",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16155,
-          "title": "refactor(Lib/GaloisRep/BaseChange): use joint eigenspace stability in the Hecke trace argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16150,
-          "title": "refactor(Lib/SiegelWeil/SingularForms): compose frame actions in the unimodular coefficient argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16147,
-          "title": "refactor(Lib/Weil/MixedModel): use Gram pairings for the middle coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16140,
-          "title": "refactor(New/Spanning/Multiplicities): use commutation on principal Hecke eigenspaces",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16137,
-          "title": "refactor(New/UpperBound/ElementaryDivisors): split off the exponent moved by the merge",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16113,
-          "title": "refactor(Lib/Weil/CompactLift): evaluate the row substitution in the Schur minor",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16109,
-          "title": "refactor(Lib/SiegelWeil/SingularForms): reuse the Gram pairing in adelic coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16097,
-          "title": "refactor(Lib/Weil/MixedModel): reuse the rational Witt frame identity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16095,
-          "title": "refactor(New/OneLift/HeckeValues): reuse orthogonal projection congruence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16088,
-          "title": "refactor(New/Spanning): share injectivity of the rational image at infinity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16086,
-          "title": "refactor(Lib/DiscreteSeries): use right-inverse cancellation in Borel factorizations",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16058,
-          "title": "refactor(New/Derivatives): reuse conjugation of the quadratic generator",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16043,
-          "title": "refactor(New/Spanning): reuse pointwise scalar membership for integral vectors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15983,
-          "title": "refactor(Lib): share conjugation on residue fields of prime order",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15966,
-          "title": "refactor(New/UpperBound/Divisibility): use a split-prime generator at the level prime",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15955,
-          "title": "refactor(Lib/Shimura/ThetaNormality): use skew-symmetry to identify the dual lattice",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15939,
-          "title": "refactor(Lib/Shimura/ThetaNormality): reuse the Appell–Humbert datum for Schur orthogonality",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15930,
-          "title": "refactor(Lib/General/NumberTheory): remove unused valuation wrappers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15890,
-          "title": "refactor(Lib/Shimura/GoodReduction): reuse Tau Ceti periodicity and translated products of theta sizes",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 15863,
-          "title": "refactor(Lib/GaloisRep/Hilbert90): remove the unused profinite retract wrapper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15847,
-          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse the finite product formula for weight minors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15840,
-          "title": "refactor(Lib/Shimura): use exists_and_right for the signature equivalence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15826,
-          "title": "refactor(New/Spanning): avoid restating the mass and error bounds in sieve_constant_le",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 15823,
-          "title": "refactor(Lib/Weil/MixedModel): use parabolic membership directly in IsotropicSplitting",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15811,
-          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse the positive-minor transvection factorization",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15805,
-          "title": "refactor(New/UpperBound/Divisibility): use orderOf_map_dvd for the projected class",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15800,
-          "title": "refactor(Lib/DiscreteSeries/Theta): remove unused shiftedEntry_ne_zero wrapper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15793,
-          "title": "refactor(New/Derivatives/Sharpness): remove unused pderiv_copySubst wrapper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15777,
-          "title": "refactor(Lib/Analytic): reuse the definition of the Legendre twist",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15664,
-          "title": "refactor(New/Spanning/RemainingTerms): use rank-nullity for Hermitian orthogonal complements",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15652,
-          "title": "refactor(New/Determinant/Exchange): apply the adelic block identity before evaluation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15573,
-          "title": "refactor(Lib/Shimura/ThetaNormality): use the Fourier character for the period difference",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15562,
-          "title": "refactor(New/Derivatives/Vacuum): reuse integral box invariance after scaling",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15551,
-          "title": "refactor(Lib/Cohomology/PointClass): share the disc twist invariance argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15524,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat): share invariance of minors on initial frame columns",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15514,
-          "title": "refactor(Lib/Cohomology/ProjectiveLine): share the proof that the twist fixes the disc origin",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15512,
-          "title": "refactor(Lib/Cohomology/ProjectiveLine): use naturality of pullback in total cohomology",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15482,
-          "title": "refactor(New/Spanning/Unfolding): share the Γ-invariance step for cut Bessel terms",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 15468,
-          "title": "refactor(Periods): reuse the constant-term identity in the unfolding argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15467,
-          "title": "refactor(Bruhat): share the unitary orbit map in sphere disintegration",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15462,
-          "title": "refactor(BaseChange): reuse the transporter in the twisted trace formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15458,
-          "title": "refactor(BaseChange): restrict left invariance along the level inclusion",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15454,
-          "title": "refactor(New/UpperBound): share the finite enumeration of the grade-zero block",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15450,
-          "title": "refactor(Lib/SiegelWeil): use definitional equality for finite component membership",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 15425,
-          "title": "refactor(Lib/Weil): descend frame equality by matrix injectivity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15417,
-          "title": "refactor(New/Appendix): reuse inclusion matrix identities in Localization",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15413,
-          "title": "refactor(Lib/SiegelWeil): cancel determinants in the dual index comparison",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 16373,
-          "title": "refactor(Lib/DiscreteSeries/Bessel): use the exponential bound for ball volume growth",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16362,
-          "title": "refactor(Lib/PadicHodge): use commuting iterates for the Frobenius scalar action",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16347,
-          "title": "refactor(Lib/Weil): use matrix and dot product continuity in the vacuum kernel",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16319,
-          "title": "refactor(New/Spanning): reuse the double-coset representative in the Bessel kernel argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16314,
-          "title": "refactor(Lib/Weil): use continuity of matrix-vector multiplication for the real frame",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16312,
-          "title": "refactor(New/UpperBound): reuse the string sign at the fixed index of the reversal",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16290,
-          "title": "refactor(Lib/Shimura): compare the base points of level-isomorphic torus models directly",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16283,
-          "title": "refactor(New/OneLift): use the column sum formula for the isotropic frame",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16278,
-          "title": "refactor(Weil/Construction): use preservation of zero for the finite coordinate change",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16258,
-          "title": "refactor(Lib/PadicComparison): use derived Nakayama for divisible submodules",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16233,
-          "title": "refactor(Cohomology/Hodge): name the coproduct inclusions of Hodge tests",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16223,
-          "title": "refactor(OneLift/ComparisonOperator): cancel the tame character in the carrier theta kernel",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16204,
-          "title": "refactor(Lib/Cyclotomic): use Faulhaber for the progression in the Voronoi congruence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16197,
-          "title": "refactor(Lib/GLn/Branching): split the branching weight directly by column height",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16187,
-          "title": "refactor(Lib/Cohomology/Hodge): use the coincidence at the chosen point",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16183,
-          "title": "refactor(Lib/General/LinearAlgebra): deduce inverse-row stability by transposition",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16166,
-          "title": "refactor(Lib/GLn/SchurModule): read tableau rows directly in the minor expansion",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16158,
-          "title": "refactor(New/OneLift): use group algebra commutation to preserve the image",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16155,
-          "title": "refactor(Lib/GaloisRep/BaseChange): use joint eigenspace stability in the Hecke trace argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16150,
-          "title": "refactor(Lib/SiegelWeil/SingularForms): compose frame actions in the unimodular coefficient argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16147,
-          "title": "refactor(Lib/Weil/MixedModel): use Gram pairings for the middle coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16140,
-          "title": "refactor(New/Spanning/Multiplicities): use commutation on principal Hecke eigenspaces",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16137,
-          "title": "refactor(New/UpperBound/ElementaryDivisors): split off the exponent moved by the merge",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16113,
-          "title": "refactor(Lib/Weil/CompactLift): evaluate the row substitution in the Schur minor",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16109,
-          "title": "refactor(Lib/SiegelWeil/SingularForms): reuse the Gram pairing in adelic coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16097,
-          "title": "refactor(Lib/Weil/MixedModel): reuse the rational Witt frame identity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16095,
-          "title": "refactor(New/OneLift/HeckeValues): reuse orthogonal projection congruence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16088,
-          "title": "refactor(New/Spanning): share injectivity of the rational image at infinity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16086,
-          "title": "refactor(Lib/DiscreteSeries): use right-inverse cancellation in Borel factorizations",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16058,
-          "title": "refactor(New/Derivatives): reuse conjugation of the quadratic generator",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16043,
-          "title": "refactor(New/Spanning): reuse pointwise scalar membership for integral vectors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15983,
-          "title": "refactor(Lib): share conjugation on residue fields of prime order",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15966,
-          "title": "refactor(New/UpperBound/Divisibility): use a split-prime generator at the level prime",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15955,
-          "title": "refactor(Lib/Shimura/ThetaNormality): use skew-symmetry to identify the dual lattice",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15939,
-          "title": "refactor(Lib/Shimura/ThetaNormality): reuse the Appell–Humbert datum for Schur orthogonality",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15930,
-          "title": "refactor(Lib/General/NumberTheory): remove unused valuation wrappers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15863,
-          "title": "refactor(Lib/GaloisRep/Hilbert90): remove the unused profinite retract wrapper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15847,
-          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse the finite product formula for weight minors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15840,
-          "title": "refactor(Lib/Shimura): use exists_and_right for the signature equivalence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15823,
-          "title": "refactor(Lib/Weil/MixedModel): use parabolic membership directly in IsotropicSplitting",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15811,
-          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse the positive-minor transvection factorization",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15805,
-          "title": "refactor(New/UpperBound/Divisibility): use orderOf_map_dvd for the projected class",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15800,
-          "title": "refactor(Lib/DiscreteSeries/Theta): remove unused shiftedEntry_ne_zero wrapper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15793,
-          "title": "refactor(New/Derivatives/Sharpness): remove unused pderiv_copySubst wrapper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15777,
-          "title": "refactor(Lib/Analytic): reuse the definition of the Legendre twist",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15664,
-          "title": "refactor(New/Spanning/RemainingTerms): use rank-nullity for Hermitian orthogonal complements",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15652,
-          "title": "refactor(New/Determinant/Exchange): apply the adelic block identity before evaluation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15573,
-          "title": "refactor(Lib/Shimura/ThetaNormality): use the Fourier character for the period difference",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15562,
-          "title": "refactor(New/Derivatives/Vacuum): reuse integral box invariance after scaling",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15551,
-          "title": "refactor(Lib/Cohomology/PointClass): share the disc twist invariance argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15524,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat): share invariance of minors on initial frame columns",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15514,
-          "title": "refactor(Lib/Cohomology/ProjectiveLine): share the proof that the twist fixes the disc origin",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15512,
-          "title": "refactor(Lib/Cohomology/ProjectiveLine): use naturality of pullback in total cohomology",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15468,
-          "title": "refactor(Periods): reuse the constant-term identity in the unfolding argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15467,
-          "title": "refactor(Bruhat): share the unitary orbit map in sphere disintegration",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15462,
-          "title": "refactor(BaseChange): reuse the transporter in the twisted trace formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15458,
-          "title": "refactor(BaseChange): restrict left invariance along the level inclusion",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15454,
-          "title": "refactor(New/UpperBound): share the finite enumeration of the grade-zero block",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15425,
-          "title": "refactor(Lib/Weil): descend frame equality by matrix injectivity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15417,
-          "title": "refactor(New/Appendix): reuse inclusion matrix identities in Localization",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 32,
+      "main_commits": 128,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -9635,7 +9647,7 @@
         {
           "number": 16390,
           "title": "refactor(ComplexTheta): reuse the change of symmetric form for theta functions",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -9653,11 +9665,17 @@
         {
           "number": 15767,
           "title": "refactor(ClassField): identify the restricted valuation by its centre",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 16390,
+          "title": "refactor(ComplexTheta): reuse the change of symmetric form for theta functions",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 16366,
           "title": "refactor(ComplexTheta): reuse the base-point theorem for theta sections",
@@ -9669,10 +9687,16 @@
           "title": "refactor(Seesaw): use the library finite coset cut",
           "state": "closed",
           "batch_queue": false
+        },
+        {
+          "number": 15767,
+          "title": "refactor(ClassField): identify the restricted valuation by its centre",
+          "state": "closed",
+          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 3,
+      "main_commits": 5,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -9893,7 +9917,7 @@
         {
           "number": 16357,
           "title": "chore: drop unused instance arguments",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -9929,6 +9953,12 @@
       ],
       "prs_merged": [
         {
+          "number": 16357,
+          "title": "chore: drop unused instance arguments",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 16010,
           "title": "chore(ATTRIBUTION): drop the rows of two deleted LineDeterminant lemmas",
           "state": "closed",
@@ -9954,7 +9984,7 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 0,
+      "main_commits": 2,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -10716,7 +10746,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 210
+        "labeled": 212
       }
     },
     "cannonballgamesstudio": {
