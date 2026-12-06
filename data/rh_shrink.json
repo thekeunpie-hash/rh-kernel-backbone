@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 507,
+  "commits_measured": 508,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "5a9e9647129eb76d7f579d788323ce693bdb2345",
-    "date": "2026-12-06T10:16:57Z",
-    "subject": "Merge pull request #16148 from leanprover-community/batch/m488-on-main",
-    "pr": 16148,
+    "sha": "fb2c1ed83a2e0d0ded9a5f64fd25f2982c42de0f",
+    "date": "2026-12-06T10:33:37Z",
+    "subject": "Merge pull request #16153 from leanprover-community/batch/m489-on-main",
+    "pr": 16153,
     "files": 809,
-    "lines": 485828,
-    "code": 295953,
-    "theorems": 18771,
-    "defs": 5819,
+    "lines": 485834,
+    "code": 295952,
+    "theorems": 18772,
+    "defs": 5821,
     "imports": 4950,
     "heartbeats": 0,
     "repeats": 63,
-    "statements": 18119
+    "statements": 18120
   },
   "code_left_pct": 99.26,
-  "code_removed": 2207,
+  "code_removed": 2208,
   "recent_changes": [
+    {
+      "sha": "fb2c1ed83a2e0d0ded9a5f64fd25f2982c42de0f",
+      "date": "2026-12-06T10:33:37Z",
+      "subject": "Merge pull request #16153 from leanprover-community/batch/m489-on-main",
+      "pr": 16153,
+      "code": 295952,
+      "code_delta": -1,
+      "theorems_delta": 1
+    },
     {
       "sha": "5a9e9647129eb76d7f579d788323ce693bdb2345",
       "date": "2026-12-06T10:16:57Z",
@@ -138,15 +147,6 @@
       "code": 295751,
       "code_delta": 17,
       "theorems_delta": 4
-    },
-    {
-      "sha": "26313a968fe5a66faf083c41d81d2091583f9036",
-      "date": "2026-12-06T06:29:42Z",
-      "subject": "Merge pull request #15988 from leanprover-community/batch/m477-on-main",
-      "pr": 15988,
-      "code": 295734,
-      "code_delta": 37,
-      "theorems_delta": 6
     }
   ],
   "series": [
@@ -2177,6 +2177,10 @@
     [
       "2026-12-06T10:16:57Z",
       295953
+    ],
+    [
+      "2026-12-06T10:33:37Z",
+      295952
     ]
   ]
 }
