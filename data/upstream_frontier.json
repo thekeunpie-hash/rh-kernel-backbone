@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:14:55Z",
+  "generated_at": "2026-12-06T18:24:04Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "77f08491b",
-    "commit_date": "2026-12-06T18:00:04Z",
+    "sha": "ef392a7c1",
+    "commit_date": "2026-12-06T18:19:59Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 486814,
-    "total_bytes": 29958195,
+    "total_lines": 486849,
+    "total_bytes": 29960357,
     "import_lines": 7449,
-    "declarations": 24863,
+    "declarations": 24866,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16887401,
-    "open_pr_count": 504,
-    "measured_at": "2026-12-06T18:14:55Z"
+    "lines_delta_vs_v021": -16887366,
+    "open_pr_count": 497,
+    "measured_at": "2026-12-06T18:24:04Z"
   },
   "live_history": [
     {
@@ -6583,6 +6583,18 @@
       "import_lines": 7449,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-06T18:19:59Z",
+      "sha": "ef392a7c1",
+      "label": "main@ef392a7c1",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 486849,
+      "declarations": 24866,
+      "import_lines": 7449,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -6911,13 +6923,13 @@
       "scope": "full",
       "base_ref": "main",
       "mergeable_state": "dirty",
-      "blast_radius": "focused",
+      "blast_radius": "whole-tree",
       "title": "Collapse 28,169 thin wrappers & consolidate 93,601 modules into 20,258 bundles (-101,512 files)",
       "raw_title": "Collapse 28,169 thin wrappers and consolidate 93,601 modules into 20,258 bundles (−101,512 files, −67.9%)",
-      "changed_files": 0,
-      "additions": 0,
-      "deletions": 0,
-      "net_lines": 0,
+      "changed_files": 162028,
+      "additions": 8049345,
+      "deletions": 8651158,
+      "net_lines": -601813,
       "updated_at": "2026-11-24T21:31:15Z",
       "merged_at": null,
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/120"
@@ -7097,8 +7109,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-06T18:14:55Z",
-    "total_merged_prs": 12006,
+    "measured_at": "2026-12-06T18:24:04Z",
+    "total_merged_prs": 12015,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -7118,18 +7130,18 @@
           "ops_review": "Merges PRs and batch PRs on main"
         },
         "bio": "Research software engineer at the Lean FRO and Mathlib maintainer. On leanprover-community/riemann-hypothesis, Kim runs the sharded AWS and donor-runner CI builds (#101), merged the reviewed cleanup batches (#115, #150) and the Lean 4.37.0-rc1 upgrade (#185, 2026-11-23), and on 2026-11-25 moved the Alpöge-lineage cleanup to branch `alpoge` and based `main` on the readable edition of lsernau/grh-lean.",
-        "merged_direct": 597,
+        "merged_direct": 598,
         "merged_batch_extra": 0,
-        "merged_total": 597,
+        "merged_total": 598,
         "merged_prs": [
+          16306,
           16299,
           16294,
           16288,
           16282,
           16279,
           16274,
-          16269,
-          16261
+          16269
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
