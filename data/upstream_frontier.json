@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:22:39Z",
+  "generated_at": "2026-12-06T02:40:08Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "03759fdc1",
-    "commit_date": "2026-12-06T02:09:27Z",
+    "sha": "e07960fae",
+    "commit_date": "2026-12-06T02:26:16Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
-    "lean_files": 805,
-    "total_lines": 484239,
-    "total_bytes": 29823036,
-    "import_lines": 7441,
-    "declarations": 24527,
+    "lean_files": 809,
+    "total_lines": 485343,
+    "total_bytes": 29877542,
+    "import_lines": 7445,
+    "declarations": 24609,
     "backward_options": 1,
     "heartbeat_options": 0,
-    "files_delta_vs_v021": -174382,
-    "lines_delta_vs_v021": -16889976,
-    "open_pr_count": 448,
-    "measured_at": "2026-12-06T02:22:39Z"
+    "files_delta_vs_v021": -174378,
+    "lines_delta_vs_v021": -16888872,
+    "open_pr_count": 450,
+    "measured_at": "2026-12-06T02:40:08Z"
   },
   "live_history": [
     {
@@ -5959,6 +5959,18 @@
       "import_lines": 7441,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-06T02:26:16Z",
+      "sha": "e07960fae",
+      "label": "main@e07960fae",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 485343,
+      "declarations": 24609,
+      "import_lines": 7445,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -6473,8 +6485,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-06T02:22:39Z",
-    "total_merged_prs": 11719,
+    "measured_at": "2026-12-06T02:40:08Z",
+    "total_merged_prs": 11720,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -7058,13 +7070,12 @@
           "ops_review": ""
         },
         "bio": "Tracker author. Submitted explicit-dump and `backward.*` option cleanup PRs on the Alpöge lineage (now branch `alpoge`): #60 and #65 merged; #71 was closed and adapted by Jack McCarthy as co-authored commit da67659 in #115; #109, #110 and #224 were closed and landed via batch #539.",
-        "merged_direct": 3,
+        "merged_direct": 2,
         "merged_batch_extra": 4,
-        "merged_total": 7,
+        "merged_total": 6,
         "merged_prs": [
           5941,
-          65,
-          60
+          65
         ],
         "batch_landed_prs": [
           71,
