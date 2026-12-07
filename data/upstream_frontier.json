@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:11:05Z",
+  "generated_at": "2026-12-07T03:29:28Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "b9907f128",
-    "commit_date": "2026-12-07T02:44:07Z",
+    "sha": "ade887254",
+    "commit_date": "2026-12-07T03:20:12Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 487936,
-    "total_bytes": 30023143,
-    "import_lines": 7450,
-    "declarations": 25001,
+    "total_lines": 488070,
+    "total_bytes": 30032200,
+    "import_lines": 7455,
+    "declarations": 25009,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16886279,
-    "open_pr_count": 515,
-    "measured_at": "2026-12-07T03:11:05Z"
+    "lines_delta_vs_v021": -16886145,
+    "open_pr_count": 466,
+    "measured_at": "2026-12-07T03:29:28Z"
   },
   "live_history": [
     {
@@ -6919,6 +6919,18 @@
       "import_lines": 7450,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-07T03:20:12Z",
+      "sha": "ade887254",
+      "label": "main@ade887254",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 488070,
+      "declarations": 25009,
+      "import_lines": 7455,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -7433,8 +7445,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-07T03:11:05Z",
-    "total_merged_prs": 12170,
+    "measured_at": "2026-12-07T03:29:28Z",
+    "total_merged_prs": 12223,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -7458,14 +7470,14 @@
         "merged_batch_extra": 0,
         "merged_total": 616,
         "merged_prs": [
+          16498,
           16484,
           16478,
           16473,
           16468,
           16462,
           16459,
-          16451,
-          16447
+          16451
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -7506,9 +7518,9 @@
           "ops_review": "PR triage, labeling & merges"
         },
         "bio": "Repository collaborator handling PR review, triage, and verification tooling. Authored the DeepMind formal-conjectures Comparator setup (#88) and the `batch queue` label and batch-assembly workflows (#226, #233).",
-        "merged_direct": 1071,
+        "merged_direct": 1069,
         "merged_batch_extra": 0,
-        "merged_total": 1071,
+        "merged_total": 1069,
         "merged_prs": [
           14660,
           14510,
@@ -7610,9 +7622,9 @@
           "ops_review": "Documentation (#146) & cache-client fix (#202)"
         },
         "bio": "Authored the cache-client fix #202 (remove Lake's saved hashes before unpacking) and documentation PR #146, and hosts the frozen `riemann-hypothesis-original` mirror with a prebuilt Lean 4.33.1 cache.",
-        "merged_direct": 10,
+        "merged_direct": 9,
         "merged_batch_extra": 0,
-        "merged_total": 10,
+        "merged_total": 9,
         "merged_prs": [
           8130,
           8098,
