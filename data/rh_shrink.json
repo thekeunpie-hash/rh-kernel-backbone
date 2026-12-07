@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 588,
+  "commits_measured": 589,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "5ceeded36b8d9f5608aacbbdcf6cf99eb07eabf3",
-    "date": "2026-12-07T10:44:01Z",
-    "subject": "Merge pull request #16678 from leanprover-community/batch/m570-on-main",
-    "pr": 16678,
+    "sha": "dbc6f57679373624a54fbb6f1e5396d2a330e89a",
+    "date": "2026-12-07T11:31:47Z",
+    "subject": "Merge pull request #16688 from leanprover-community/batch/m571-on-main",
+    "pr": 16688,
     "files": 809,
-    "lines": 490161,
-    "code": 298374,
-    "theorems": 19127,
-    "defs": 5976,
+    "lines": 490394,
+    "code": 298533,
+    "theorems": 19143,
+    "defs": 5979,
     "imports": 4957,
     "heartbeats": 0,
     "repeats": 65,
-    "statements": 18473
+    "statements": 18488
   },
-  "code_left_pct": 100.07,
-  "code_removed": -214,
+  "code_left_pct": 100.13,
+  "code_removed": -373,
   "recent_changes": [
+    {
+      "sha": "dbc6f57679373624a54fbb6f1e5396d2a330e89a",
+      "date": "2026-12-07T11:31:47Z",
+      "subject": "Merge pull request #16688 from leanprover-community/batch/m571-on-main",
+      "pr": 16688,
+      "code": 298533,
+      "code_delta": 159,
+      "theorems_delta": 16
+    },
     {
       "sha": "5ceeded36b8d9f5608aacbbdcf6cf99eb07eabf3",
       "date": "2026-12-07T10:44:01Z",
@@ -138,15 +147,6 @@
       "code": 297971,
       "code_delta": 17,
       "theorems_delta": 2
-    },
-    {
-      "sha": "0aa283222932fe21b1a08f4ed355e82d70687fd4",
-      "date": "2026-12-07T07:05:42Z",
-      "subject": "Merge pull request #16596 from leanprover-community/batch/m559-on-main",
-      "pr": 16596,
-      "code": 297954,
-      "code_delta": 51,
-      "theorems_delta": 6
     }
   ],
   "series": [
@@ -2501,6 +2501,10 @@
     [
       "2026-12-07T10:44:01Z",
       298374
+    ],
+    [
+      "2026-12-07T11:31:47Z",
+      298533
     ]
   ]
 }
