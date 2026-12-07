@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 562,
+  "commits_measured": 564,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,41 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "ade887254e9eafdbc5a4dff6e46892c62dcdd800",
-    "date": "2026-12-07T03:20:12Z",
-    "subject": "Merge pull request #16498 from leanprover-community/batch/m545-on-main",
-    "pr": 16498,
+    "sha": "1ae0137f52fb05182ee78fe2218497b7758300bb",
+    "date": "2026-12-07T03:39:28Z",
+    "subject": "Merge pull request #16505 from leanprover-community/batch/m546-on-main",
+    "pr": 16505,
     "files": 809,
-    "lines": 488070,
-    "code": 297167,
-    "theorems": 18970,
-    "defs": 5913,
+    "lines": 488618,
+    "code": 297487,
+    "theorems": 19011,
+    "defs": 5926,
     "imports": 4956,
     "heartbeats": 0,
-    "repeats": 63,
-    "statements": 18317
+    "repeats": 64,
+    "statements": 18358
   },
-  "code_left_pct": 99.67,
-  "code_removed": 993,
+  "code_left_pct": 99.77,
+  "code_removed": 673,
   "recent_changes": [
+    {
+      "sha": "1ae0137f52fb05182ee78fe2218497b7758300bb",
+      "date": "2026-12-07T03:39:28Z",
+      "subject": "Merge pull request #16505 from leanprover-community/batch/m546-on-main",
+      "pr": 16505,
+      "code": 297487,
+      "code_delta": 297,
+      "theorems_delta": 41
+    },
+    {
+      "sha": "e13182c9d12da9b963ad96b451226278bbd864a3",
+      "date": "2026-12-07T03:25:14Z",
+      "subject": "Merge pull request #11525 from Deicyde/refactor/has-enough-roots-of-unity",
+      "pr": 11525,
+      "code": 297190,
+      "code_delta": 23,
+      "theorems_delta": 0
+    },
     {
       "sha": "ade887254e9eafdbc5a4dff6e46892c62dcdd800",
       "date": "2026-12-07T03:20:12Z",
@@ -129,24 +147,6 @@
       "code": 296829,
       "code_delta": 15,
       "theorems_delta": 2
-    },
-    {
-      "sha": "cd5effe11c36badf00d4ad199bd1a8817d4f5326",
-      "date": "2026-12-07T00:09:24Z",
-      "subject": "Merge pull request #16435 from leanprover-community/batch/m533-on-main",
-      "pr": 16435,
-      "code": 296814,
-      "code_delta": 19,
-      "theorems_delta": 4
-    },
-    {
-      "sha": "0f1509582da9736601692b2e0dd0f5d838ab9310",
-      "date": "2026-12-06T23:52:58Z",
-      "subject": "Merge pull request #16431 from leanprover-community/batch/m532-on-main",
-      "pr": 16431,
-      "code": 296795,
-      "code_delta": 6,
-      "theorems_delta": 3
     }
   ],
   "series": [
@@ -2397,6 +2397,14 @@
     [
       "2026-12-07T03:20:12Z",
       297167
+    ],
+    [
+      "2026-12-07T03:25:14Z",
+      297190
+    ],
+    [
+      "2026-12-07T03:39:28Z",
+      297487
     ]
   ]
 }
