@@ -1,7 +1,7 @@
-# Community Context Brief (Auto-generated 2026-12-08T01:41:36Z)
+# Community Context Brief (Auto-generated 2026-12-08T02:41:54Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:45, labeled:22], merged PRs=137 (#16864, #16863, #16843, #16842, #16840, #16838, #16836, #16821), main commits=36
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:45, labeled:22], merged PRs=138 (#16865, #16864, #16863, #16843, #16842, #16840, #16838, #16836), main commits=37
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:251, unlabeled:3, merged:1], merged PRs=0 (none), main commits=4
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
@@ -28,10 +28,10 @@
 - **David Loeffler**: 55 msgs, 104 reactions
 - **Kim Morrison**: 70 msgs, 94 reactions
 - **Jonathan Roy**: 287 msgs, 60 reactions
-- **Riccardo Brasca**: 37 msgs, 57 reactions
+- **Riccardo Brasca**: 37 msgs, 59 reactions
 - **David Michael Roberts**: 19 msgs, 37 reactions
 - **Jack McCarthy**: 35 msgs, 33 reactions
-- **Chris Birkbeck**: 40 msgs, 27 reactions
+- **Chris Birkbeck**: 40 msgs, 28 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Andrew Sutherland**: 4 msgs, 25 reactions
 - **Luke B**: 4 msgs, 14 reactions
