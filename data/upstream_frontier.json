@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:28:18Z",
+  "generated_at": "2026-12-08T16:50:17Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "80dd93ba5",
-    "commit_date": "2026-12-08T16:08:31Z",
+    "sha": "d80f0c78a",
+    "commit_date": "2026-12-08T16:42:15Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 492061,
-    "total_bytes": 30275874,
+    "total_lines": 492087,
+    "total_bytes": 30277710,
     "import_lines": 7448,
-    "declarations": 25468,
+    "declarations": 25470,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16882154,
-    "open_pr_count": 445,
-    "measured_at": "2026-12-08T16:28:18Z"
+    "lines_delta_vs_v021": -16882128,
+    "open_pr_count": 441,
+    "measured_at": "2026-12-08T16:50:17Z"
   },
   "live_history": [
     {
@@ -7807,6 +7807,18 @@
       "import_lines": 7448,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-08T16:42:15Z",
+      "sha": "d80f0c78a",
+      "label": "main@d80f0c78a",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 492087,
+      "declarations": 25470,
+      "import_lines": 7448,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -8321,8 +8333,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-08T16:28:18Z",
-    "total_merged_prs": 12828,
+    "measured_at": "2026-12-08T16:50:17Z",
+    "total_merged_prs": 12838,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -8342,18 +8354,18 @@
           "ops_review": "Merges PRs and batch PRs on main"
         },
         "bio": "Research software engineer at the Lean FRO and Mathlib maintainer. On leanprover-community/riemann-hypothesis, Kim runs the sharded AWS and donor-runner CI builds (#101), merged the reviewed cleanup batches (#115, #150) and the Lean 4.37.0-rc1 upgrade (#185, 2026-11-23), and on 2026-11-25 moved the Alpöge-lineage cleanup to branch `alpoge` and based `main` on the readable edition of lsernau/grh-lean.",
-        "merged_direct": 677,
+        "merged_direct": 678,
         "merged_batch_extra": 0,
-        "merged_total": 677,
+        "merged_total": 678,
         "merged_prs": [
+          17111,
+          17103,
           17102,
           17100,
           17092,
           17065,
           17049,
-          17041,
-          17039,
-          17028
+          17041
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -8394,9 +8406,9 @@
           "ops_review": "PR triage, labeling & merges"
         },
         "bio": "Repository collaborator handling PR review, triage, and verification tooling. Authored the DeepMind formal-conjectures Comparator setup (#88) and the `batch queue` label and batch-assembly workflows (#226, #233).",
-        "merged_direct": 1043,
+        "merged_direct": 1042,
         "merged_batch_extra": 0,
-        "merged_total": 1043,
+        "merged_total": 1042,
         "merged_prs": [
           14660,
           14510,
@@ -8854,14 +8866,13 @@
           "ops_review": ""
         },
         "bio": "Submitted proof-simplification PRs (#119, #127, #220, #232, closed) and has 8 merged PRs as of 2026-11-26 (e.g. #466, #2531).",
-        "merged_direct": 4,
+        "merged_direct": 3,
         "merged_batch_extra": 0,
-        "merged_total": 4,
+        "merged_total": 3,
         "merged_prs": [
           2531,
           1115,
-          1082,
-          916
+          1082
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
