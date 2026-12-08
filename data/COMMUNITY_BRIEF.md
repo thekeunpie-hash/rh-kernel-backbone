@@ -1,14 +1,14 @@
-# Community Context Brief (Auto-generated 2026-12-08T02:41:54Z)
+# Community Context Brief (Auto-generated 2026-12-08T03:42:15Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:45, labeled:22], merged PRs=138 (#16865, #16864, #16863, #16843, #16842, #16840, #16838, #16836), main commits=37
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:251, unlabeled:3, merged:1], merged PRs=0 (none), main commits=4
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:45, labeled:24], merged PRs=137 (#16865, #16864, #16863, #16843, #16842, #16840, #16838, #16836), main commits=37
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:249, unlabeled:3, merged:1], merged PRs=0 (none), main commits=4
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=395 [#16802, #16797, #16795, #16793, #16781], batch_queue=0 [], opened=415
+- **alkor2000** (`CONTRIBUTOR`): merged=392 [#16802, #16797, #16795, #16793, #16781], batch_queue=0 [], opened=416
 - **gathre** (`CONTRIBUTOR`): merged=96 [#16647, #16646, #16645, #16644, #16643], batch_queue=0 [], opened=133
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=80 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=92
 - **CollinYuanjieRen** (`CONTRIBUTOR`): merged=64 [#16839, #16837, #16753, #16748, #16747], batch_queue=0 [], opened=67
