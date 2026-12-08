@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:05:23Z",
+  "generated_at": "2026-12-08T12:24:27Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "b03528aee",
-    "commit_date": "2026-12-08T11:57:04Z",
+    "sha": "ad6969f70",
+    "commit_date": "2026-12-08T12:16:57Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 491612,
-    "total_bytes": 30244451,
+    "total_lines": 491631,
+    "total_bytes": 30245318,
     "import_lines": 7448,
-    "declarations": 25445,
+    "declarations": 25452,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16882603,
-    "open_pr_count": 467,
-    "measured_at": "2026-12-08T12:05:23Z"
+    "lines_delta_vs_v021": -16882584,
+    "open_pr_count": 464,
+    "measured_at": "2026-12-08T12:24:27Z"
   },
   "live_history": [
     {
@@ -7663,6 +7663,18 @@
       "import_lines": 7448,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-08T12:16:57Z",
+      "sha": "ad6969f70",
+      "label": "main@ad6969f70",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 491631,
+      "declarations": 25452,
+      "import_lines": 7448,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -8177,8 +8189,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-08T12:05:23Z",
-    "total_merged_prs": 12681,
+    "measured_at": "2026-12-08T12:24:27Z",
+    "total_merged_prs": 12691,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -8202,14 +8214,14 @@
         "merged_batch_extra": 0,
         "merged_total": 667,
         "merged_prs": [
+          16980,
           16977,
           16953,
           16940,
           16934,
           16930,
           16920,
-          16917,
-          16909
+          16917
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -8250,9 +8262,9 @@
           "ops_review": "PR triage, labeling & merges"
         },
         "bio": "Repository collaborator handling PR review, triage, and verification tooling. Authored the DeepMind formal-conjectures Comparator setup (#88) and the `batch queue` label and batch-assembly workflows (#226, #233).",
-        "merged_direct": 1057,
+        "merged_direct": 1054,
         "merged_batch_extra": 0,
-        "merged_total": 1057,
+        "merged_total": 1054,
         "merged_prs": [
           14660,
           14510,
@@ -8443,12 +8455,10 @@
           "ops_review": ""
         },
         "bio": "Authored the unused-syntax linter cleanup (#67, ported onto Lean 4.37 as #243; the author reports 94% fewer unused-linter warnings) and the duplicate theorem/definition removal #295, both merged on 2026-11-24, and lent a build machine for CI.",
-        "merged_direct": 1,
+        "merged_direct": 0,
         "merged_batch_extra": 0,
-        "merged_total": 1,
-        "merged_prs": [
-          243
-        ],
+        "merged_total": 0,
+        "merged_prs": [],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
         "batch_queue_prs": [],
@@ -8624,9 +8634,9 @@
           "ops_review": ""
         },
         "bio": "Submitted proof-reuse refactors (#192 Yangian block-diagonal, #197 Fubini–Study integral, #210 polynomial eigenvector, #215 saturated submodules, #216 Schur/Jacobson density); 88 merged PRs as of 2026-11-26.",
-        "merged_direct": 98,
+        "merged_direct": 95,
         "merged_batch_extra": 0,
-        "merged_total": 98,
+        "merged_total": 95,
         "merged_prs": [
           9773,
           6351,
@@ -8668,9 +8678,9 @@
           "ops_review": ""
         },
         "bio": "Submitted focused single-module proof refactors (#135, #149, #152, #155, #160); #170 and #175 are merged under this login and #135 landed via batch #539.",
-        "merged_direct": 19,
+        "merged_direct": 18,
         "merged_batch_extra": 0,
-        "merged_total": 19,
+        "merged_total": 18,
         "merged_prs": [
           9101,
           9091,
