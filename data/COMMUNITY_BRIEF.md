@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-08T17:11:37Z)
+# Community Context Brief (Auto-generated 2026-12-08T18:14:00Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:46, labeled:25], merged PRs=142 (#17112, #17111, #17103, #17102, #17100, #17092, #17065, #17049), main commits=32
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:263, unlabeled:4, merged:1], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:46, labeled:25], merged PRs=143 (#17123, #17112, #17111, #17103, #17102, #17100, #17092, #17065), main commits=31
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:260, unlabeled:3, merged:1], merged PRs=0 (none), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=367 [#17104, #17099, #17098, #17097, #17096], batch_queue=0 [], opened=395
-- **gathre** (`CONTRIBUTOR`): merged=144 [#17090, #17089, #17088, #17087, #17086], batch_queue=0 [], opened=153
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=67 [#17101, #17094, #17048, #17043, #17014], batch_queue=0 [], opened=69
+- **alkor2000** (`CONTRIBUTOR`): merged=372 [#17114, #17110, #17109, #17108, #17107], batch_queue=0 [], opened=400
+- **gathre** (`CONTRIBUTOR`): merged=140 [#17090, #17089, #17088, #17087, #17086], batch_queue=0 [], opened=144
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=66 [#17101, #17094, #17048, #17043, #17014], batch_queue=0 [], opened=72
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=63 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=72
 - **jr721721** (`NONE`): merged=57 [#17091, #16951, #16949, #16948, #16947], batch_queue=0 [], opened=72
 - **raidwaleed** (`CONTRIBUTOR`): merged=28 [#16928, #16927, #16926, #16925, #16924], batch_queue=0 [], opened=30
@@ -26,11 +26,11 @@
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 55 msgs, 104 reactions
 - **Kim Morrison**: 69 msgs, 93 reactions
-- **Jonathan Roy**: 287 msgs, 63 reactions
-- **Riccardo Brasca**: 40 msgs, 63 reactions
+- **Jonathan Roy**: 287 msgs, 64 reactions
+- **Riccardo Brasca**: 39 msgs, 61 reactions
 - **David Michael Roberts**: 19 msgs, 40 reactions
 - **Jack McCarthy**: 36 msgs, 35 reactions
-- **Chris Birkbeck**: 45 msgs, 31 reactions
+- **Chris Birkbeck**: 45 msgs, 32 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Filippo A. E. Nuccio**: 13 msgs, 25 reactions
 - **Andrew Sutherland**: 4 msgs, 25 reactions
@@ -47,8 +47,8 @@
 - **Marc Huisinga**: 2 msgs, 8 reactions
 - **Barinder S Banwait**: 6 msgs, 7 reactions
 - **Devin Watson**: 4 msgs, 7 reactions
+- **William Knapp-Cravens**: 1 msgs, 7 reactions
 - **Daniel Ang**: 7 msgs, 6 reactions
-- **Joseph Richey**: 7 msgs, 6 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New proof in 300k lines] **Andrew Sutherland** (rx:22): `lake comparator --paranoid` passed
@@ -74,5 +74,5 @@
 - [Semantic alignment with literature] **David Loeffler** (rx:8): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
+- [New results by Alpöge and anonymous author] **William Knapp-Cravens** (rx:7): Well folks, math was fun while it lasted
 - [New proof in 300k lines] **Kim Morrison** (rx:7): (One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL
-- [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
