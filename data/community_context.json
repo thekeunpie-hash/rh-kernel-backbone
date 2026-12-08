@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-08T00:41:42Z",
+  "generated_at": "2026-12-08T01:41:36Z",
   "github": {
     "kim-em": {
       "association": "COLLABORATOR",
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
+        {
+          "number": 16865,
+          "title": "chore: batch m597 of 1 approved small PRs",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16864,
+          "title": "chore: batch m596 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 16863,
           "title": "chore: batch m595 of 1 approved small PRs",
@@ -848,6 +860,12 @@
       ],
       "prs_merged": [
         {
+          "number": 16864,
+          "title": "chore: batch m596 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 16863,
           "title": "chore: batch m595 of 1 approved small PRs",
           "state": "closed",
@@ -1668,7 +1686,7 @@
       "main_commits": 36,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 44,
+        "merged": 45,
         "labeled": 22
       }
     },
@@ -1697,7 +1715,7 @@
         {
           "number": 16859,
           "title": "refactor(Lib/General/Topology): use Tau Ceti's MonoidHom.IsGeneratorM…",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -2056,6 +2074,12 @@
         }
       ],
       "prs_merged": [
+        {
+          "number": 16859,
+          "title": "refactor(Lib/General/Topology): use Tau Ceti's MonoidHom.IsGeneratorM…",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 16827,
           "title": "refactor(New/OneLift/HeckeValues/CentralAction): share class-represen…",
@@ -2915,12 +2939,6 @@
           "title": "refactor(Lib/Shimura/GoodReduction): reuse Tau Ceti periodicity and translated products of theta sizes",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 15863,
-          "title": "refactor(Lib/GaloisRep/Hilbert90): remove the unused profinite retract wrapper",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3305,12 +3323,6 @@
         {
           "number": 15930,
           "title": "refactor(Lib/General/NumberTheory): remove unused valuation wrappers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15863,
-          "title": "refactor(Lib/GaloisRep/Hilbert90): remove the unused profinite retract wrapper",
           "state": "closed",
           "batch_queue": false
         }
@@ -8392,7 +8404,7 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 115,
+      "main_commits": 113,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -9089,12 +9101,6 @@
           "title": "refactor(Adeles): use TauCeti’s integral-multiple criterion",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 15862,
-          "title": "refactor(LinearAlgebra): localize index equality in the block parabolic criterion",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9575,12 +9581,6 @@
         {
           "number": 15869,
           "title": "refactor(LinearAlgebra): keep index equality local in block cancellation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 15862,
-          "title": "refactor(LinearAlgebra): localize index equality in the block parabolic criterion",
           "state": "closed",
           "batch_queue": false
         }
@@ -11488,10 +11488,10 @@
   },
   "zulip_stats": {
     "Chris Birkbeck": {
-      "messages": 39,
+      "messages": 40,
       "reactions_received": 27,
       "topics": {
-        "New results by Alpöge and anonymous author": 2,
+        "New results by Alpöge and anonymous author": 3,
         "TauCeti: analytic number theory roadmaps and GRH": 2,
         "New proof in 300k lines": 15,
         "Semantic alignment with literature": 5,
@@ -11500,14 +11500,89 @@
       }
     },
     "Riccardo Brasca": {
-      "messages": 34,
-      "reactions_received": 56,
+      "messages": 37,
+      "reactions_received": 57,
       "topics": {
-        "New results by Alpöge and anonymous author": 2,
+        "New results by Alpöge and anonymous author": 5,
         "New proof in 300k lines": 19,
         "Axiom conditional ERH announcement": 2,
         "Semantic alignment with literature": 7,
         "Preserving formalisations no longer needed for GRH": 4
+      }
+    },
+    "Kevin Buzzard": {
+      "messages": 4,
+      "reactions_received": 2,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1,
+        "New proof in 300k lines": 1,
+        "Axiom conditional ERH announcement": 1,
+        "Short formulation of RH": 1
+      }
+    },
+    "William Knapp-Cravens": {
+      "messages": 1,
+      "reactions_received": 1,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1
+      }
+    },
+    "Ian Shillito": {
+      "messages": 3,
+      "reactions_received": 2,
+      "topics": {
+        "New results by Alpöge and anonymous author": 3
+      }
+    },
+    "David Michael Roberts": {
+      "messages": 19,
+      "reactions_received": 37,
+      "topics": {
+        "New results by Alpöge and anonymous author": 5,
+        "New proof in 300k lines": 12,
+        "Getting the standard material from Masullo into Tau Ceti": 1,
+        "Danger of reversing the human–tool relationship": 1
+      }
+    },
+    "Jonathan Roy": {
+      "messages": 287,
+      "reactions_received": 60,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1,
+        "New proof in 300k lines": 210,
+        "maxHeartbeats for RH repo": 13,
+        "Adding comments to (… :) in the repo": 5,
+        "Can generalization go too far? How much is too much?": 22,
+        "Tracking #adaptation_note use in RH": 2,
+        "\"First of kind\" PRs needing human comment": 21,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 6,
+        "Ultra-Compact GRH <55K Lines": 5,
+        "Why clean up the proof": 1,
+        "Cleaning up Levent's proof": 1
+      }
+    },
+    "Kim Morrison": {
+      "messages": 70,
+      "reactions_received": 94,
+      "topics": {
+        "RH: dependency map of the proof": 1,
+        "RH: managing citations": 1,
+        "RH: conventional proofs of the analytic reduction (paper)": 1,
+        "Discussion thread for The Riemann hypothesis up to 10⁸": 1,
+        "RH: bumping the lean version": 1,
+        "RH: conserving original proof": 1,
+        "RH: nonconstructive axioms in Alpöge's proof": 1,
+        "RH: why clean up the proof": 1,
+        "New proof in 300k lines": 33,
+        "maxHeartbeats for RH repo": 1,
+        "Tracking #adaptation_note use in RH": 1,
+        "Getting the standard material from Masullo into Tau Ceti": 8,
+        "Preserving formalisations no longer needed for GRH": 1,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 12,
+        "Ultra-Compact GRH <55K Lines": 2,
+        "idea: upstreaming-extension for vscode": 1,
+        "Structural metrics: 17.37M vs. grh (300k) & grh-compact": 2,
+        "Danger of reversing the human–tool relationship": 1
       }
     },
     "Hermann Stamm-Wilbrandt": {
@@ -11548,30 +11623,6 @@
         "New proof in 300k lines": 2
       }
     },
-    "Kim Morrison": {
-      "messages": 70,
-      "reactions_received": 94,
-      "topics": {
-        "RH: dependency map of the proof": 1,
-        "RH: managing citations": 1,
-        "RH: conventional proofs of the analytic reduction (paper)": 1,
-        "Discussion thread for The Riemann hypothesis up to 10⁸": 1,
-        "RH: bumping the lean version": 1,
-        "RH: conserving original proof": 1,
-        "RH: nonconstructive axioms in Alpöge's proof": 1,
-        "RH: why clean up the proof": 1,
-        "New proof in 300k lines": 33,
-        "maxHeartbeats for RH repo": 1,
-        "Tracking #adaptation_note use in RH": 1,
-        "Getting the standard material from Masullo into Tau Ceti": 8,
-        "Preserving formalisations no longer needed for GRH": 1,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 12,
-        "Ultra-Compact GRH <55K Lines": 2,
-        "idea: upstreaming-extension for vscode": 1,
-        "Structural metrics: 17.37M vs. grh (300k) & grh-compact": 2,
-        "Danger of reversing the human–tool relationship": 1
-      }
-    },
     "Alastair Irving": {
       "messages": 1,
       "reactions_received": 3,
@@ -11593,45 +11644,11 @@
         "TauCeti: analytic number theory roadmaps and GRH": 1
       }
     },
-    "Jonathan Roy": {
-      "messages": 286,
-      "reactions_received": 59,
-      "topics": {
-        "New proof in 300k lines": 210,
-        "maxHeartbeats for RH repo": 13,
-        "Adding comments to (… :) in the repo": 5,
-        "Can generalization go too far? How much is too much?": 22,
-        "Tracking #adaptation_note use in RH": 2,
-        "\"First of kind\" PRs needing human comment": 21,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 6,
-        "Ultra-Compact GRH <55K Lines": 5,
-        "Why clean up the proof": 1,
-        "Cleaning up Levent's proof": 1
-      }
-    },
-    "David Michael Roberts": {
-      "messages": 14,
-      "reactions_received": 34,
-      "topics": {
-        "New proof in 300k lines": 12,
-        "Getting the standard material from Masullo into Tau Ceti": 1,
-        "Danger of reversing the human–tool relationship": 1
-      }
-    },
     "Rohan Arun": {
       "messages": 17,
       "reactions_received": 9,
       "topics": {
         "New proof in 300k lines": 17
-      }
-    },
-    "Kevin Buzzard": {
-      "messages": 3,
-      "reactions_received": 2,
-      "topics": {
-        "New proof in 300k lines": 1,
-        "Axiom conditional ERH announcement": 1,
-        "Short formulation of RH": 1
       }
     },
     "Jasper Reichardt": {
