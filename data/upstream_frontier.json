@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:06:14Z",
+  "generated_at": "2026-12-08T19:29:51Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "cd3a30a43",
-    "commit_date": "2026-12-08T18:54:39Z",
+    "sha": "a2264e0c3",
+    "commit_date": "2026-12-08T19:11:41Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 492104,
-    "total_bytes": 30279234,
-    "import_lines": 7449,
-    "declarations": 25476,
+    "total_lines": 492132,
+    "total_bytes": 30280871,
+    "import_lines": 7450,
+    "declarations": 25480,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16882111,
-    "open_pr_count": 442,
-    "measured_at": "2026-12-08T19:06:14Z"
+    "lines_delta_vs_v021": -16882083,
+    "open_pr_count": 437,
+    "measured_at": "2026-12-08T19:29:51Z"
   },
   "live_history": [
     {
@@ -7867,6 +7867,18 @@
       "import_lines": 7449,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-08T19:11:41Z",
+      "sha": "a2264e0c3",
+      "label": "main@a2264e0c3",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 492132,
+      "declarations": 25480,
+      "import_lines": 7450,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -8381,8 +8393,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-08T19:06:14Z",
-    "total_merged_prs": 12861,
+    "measured_at": "2026-12-08T19:29:51Z",
+    "total_merged_prs": 12869,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -8406,14 +8418,14 @@
         "merged_batch_extra": 0,
         "merged_total": 681,
         "merged_prs": [
+          17135,
           17134,
           17131,
           17123,
           17112,
           17111,
           17103,
-          17102,
-          17100
+          17102
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -8454,9 +8466,9 @@
           "ops_review": "PR triage, labeling & merges"
         },
         "bio": "Repository collaborator handling PR review, triage, and verification tooling. Authored the DeepMind formal-conjectures Comparator setup (#88) and the `batch queue` label and batch-assembly workflows (#226, #233).",
-        "merged_direct": 1041,
+        "merged_direct": 1040,
         "merged_batch_extra": 0,
-        "merged_total": 1041,
+        "merged_total": 1040,
         "merged_prs": [
           14660,
           14510,
@@ -8898,44 +8910,6 @@
         ]
       },
       {
-        "slug": "visio-vanitas",
-        "login": "Visio-Vanitas",
-        "name": "Visio-Vanitas",
-        "initials": "VV",
-        "tier": "contributor",
-        "github_role": "CONTRIBUTOR",
-        "role": "Proof Simplification & Cleanup",
-        "headline": "Proof-reuse and explicit-dump cleanup PRs (#119, #127, #220, #232 closed; 8 merged, e.g. #466, #2531).",
-        "milestone_tag": "",
-        "impact": {
-          "build_perf": "",
-          "compute_infra": "",
-          "footprint_debt": "Proof-reuse and explicit-dump cleanup PRs (#119, #127, #220, #232 closed; 8 merged, e.g. #466, #2531)",
-          "ops_review": ""
-        },
-        "bio": "Submitted proof-simplification PRs (#119, #127, #220, #232, closed) and has 8 merged PRs as of 2026-11-26 (e.g. #466, #2531).",
-        "merged_direct": 2,
-        "merged_batch_extra": 0,
-        "merged_total": 2,
-        "merged_prs": [
-          2531,
-          1115
-        ],
-        "batch_landed_prs": [],
-        "batch_queue_count": 0,
-        "batch_queue_prs": [],
-        "links": [
-          {
-            "label": "GitHub @Visio-Vanitas",
-            "url": "https://github.com/Visio-Vanitas"
-          },
-          {
-            "label": "PRs in RH",
-            "url": "https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3AVisio-Vanitas"
-          }
-        ]
-      },
-      {
         "slug": "thekeunpie-hash",
         "login": "thekeunpie-hash",
         "name": "Jinho Noh",
@@ -8978,6 +8952,43 @@
           {
             "label": "PR #110 / #224",
             "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/224"
+          }
+        ]
+      },
+      {
+        "slug": "visio-vanitas",
+        "login": "Visio-Vanitas",
+        "name": "Visio-Vanitas",
+        "initials": "VV",
+        "tier": "contributor",
+        "github_role": "CONTRIBUTOR",
+        "role": "Proof Simplification & Cleanup",
+        "headline": "Proof-reuse and explicit-dump cleanup PRs (#119, #127, #220, #232 closed; 8 merged, e.g. #466, #2531).",
+        "milestone_tag": "",
+        "impact": {
+          "build_perf": "",
+          "compute_infra": "",
+          "footprint_debt": "Proof-reuse and explicit-dump cleanup PRs (#119, #127, #220, #232 closed; 8 merged, e.g. #466, #2531)",
+          "ops_review": ""
+        },
+        "bio": "Submitted proof-simplification PRs (#119, #127, #220, #232, closed) and has 8 merged PRs as of 2026-11-26 (e.g. #466, #2531).",
+        "merged_direct": 1,
+        "merged_batch_extra": 0,
+        "merged_total": 1,
+        "merged_prs": [
+          2531
+        ],
+        "batch_landed_prs": [],
+        "batch_queue_count": 0,
+        "batch_queue_prs": [],
+        "links": [
+          {
+            "label": "GitHub @Visio-Vanitas",
+            "url": "https://github.com/Visio-Vanitas"
+          },
+          {
+            "label": "PRs in RH",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/pulls?q=is%3Apr+author%3AVisio-Vanitas"
           }
         ]
       },
