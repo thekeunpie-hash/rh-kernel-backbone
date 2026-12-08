@@ -1,21 +1,21 @@
-# Community Context Brief (Auto-generated 2026-12-08T06:41:14Z)
+# Community Context Brief (Auto-generated 2026-12-08T07:53:26Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:49, labeled:25], merged PRs=140 (#16891, #16886, #16885, #16878, #16877, #16873, #16865, #16864), main commits=40
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:242, unlabeled:3, merged:1], merged PRs=0 (none), main commits=4
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:50, labeled:25], merged PRs=142 (#16901, #16899, #16892, #16891, #16886, #16885, #16878, #16877), main commits=42
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:237, unlabeled:3, merged:1], merged PRs=0 (none), main commits=4
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=394 [#16882, #16881, #16876, #16875, #16874], batch_queue=0 [], opened=421
+- **alkor2000** (`CONTRIBUTOR`): merged=398 [#16898, #16897, #16896, #16895, #16890], batch_queue=0 [], opened=419
 - **gathre** (`CONTRIBUTOR`): merged=96 [#16647, #16646, #16645, #16644, #16643], batch_queue=0 [], opened=133
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=71 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=82
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=65 [#16884, #16839, #16837, #16753, #16748], batch_queue=0 [], opened=67
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=69 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=80
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=66 [#16894, #16884, #16839, #16837, #16753], batch_queue=0 [], opened=69
 - **jr721721** (`NONE`): merged=50 [#16859, #16827, #16826, #16825, #16824], batch_queue=0 [], opened=63
 - **raidwaleed** (`CONTRIBUTOR`): merged=10 [#16835, #16832, #16831, #16830, #16813], batch_queue=0 [], opened=22
 - **mathiasbynens** (`CONTRIBUTOR`): merged=9 [#16182, #16181, #16180, #16179, #16178], batch_queue=0 [], opened=10
-- **314857493** (`CONTRIBUTOR`): merged=6 [#16617, #16606, #16597, #16582, #16486], batch_queue=0 [], opened=8
+- **314857493** (`CONTRIBUTOR`): merged=8 [#16893, #16887, #16617, #16606, #16597], batch_queue=0 [], opened=9
 - **DreamingOfClouds** (`CONTRIBUTOR`): merged=5 [#16577, #16538, #16481, #16479, #16477], batch_queue=0 [], opened=5
 - **maaz7409** (`CONTRIBUTOR`): merged=4 [#16785, #16357, #16010, #15993], batch_queue=0 [], opened=6
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=4 [#16805, #16710, #16221, #16042], batch_queue=0 [], opened=5
@@ -27,7 +27,7 @@
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 55 msgs, 104 reactions
 - **Kim Morrison**: 70 msgs, 94 reactions
-- **Riccardo Brasca**: 37 msgs, 61 reactions
+- **Riccardo Brasca**: 37 msgs, 62 reactions
 - **Jonathan Roy**: 287 msgs, 60 reactions
 - **David Michael Roberts**: 19 msgs, 39 reactions
 - **Jack McCarthy**: 36 msgs, 34 reactions
@@ -35,8 +35,8 @@
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Andrew Sutherland**: 4 msgs, 25 reactions
 - **Luke B**: 4 msgs, 14 reactions
+- **Filippo A. E. Nuccio**: 13 msgs, 13 reactions
 - **Snir Broshi**: 16 msgs, 12 reactions
-- **Filippo A. E. Nuccio**: 13 msgs, 11 reactions
 - **Felix Pernegger**: 3 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Thomas Murrills**: 23 msgs, 10 reactions
@@ -74,6 +74,6 @@
 - [Semantic alignment with literature] **David Loeffler** (rx:8): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
+- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:7): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
 - [New proof in 300k lines] **Kim Morrison** (rx:7): (One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL
 - [New proof in 300k lines] **David Loeffler** (rx:7): We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig
-- [New proof in 300k lines] **Jonathan Roy** (rx:6): No Claude, I don't need you to write me a PhD thesis to help me explain a 5 line change in my own words. Talk to me like I'm a small rock.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:33:25Z",
+  "generated_at": "2026-12-08T07:53:30Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "c76487862",
-    "commit_date": "2026-12-08T06:43:22Z",
+    "sha": "962b99ff8",
+    "commit_date": "2026-12-08T07:48:03Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 490841,
-    "total_bytes": 30195330,
+    "total_lines": 490904,
+    "total_bytes": 30199177,
     "import_lines": 7448,
-    "declarations": 25383,
+    "declarations": 25390,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16883374,
-    "open_pr_count": 452,
-    "measured_at": "2026-12-08T07:33:25Z"
+    "lines_delta_vs_v021": -16883311,
+    "open_pr_count": 443,
+    "measured_at": "2026-12-08T07:53:30Z"
   },
   "live_history": [
     {
@@ -7543,6 +7543,18 @@
       "import_lines": 7448,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-08T07:48:03Z",
+      "sha": "962b99ff8",
+      "label": "main@962b99ff8",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 490904,
+      "declarations": 25390,
+      "import_lines": 7448,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -8057,8 +8069,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-08T07:33:25Z",
-    "total_merged_prs": 12619,
+    "measured_at": "2026-12-08T07:53:30Z",
+    "total_merged_prs": 12629,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -8078,18 +8090,18 @@
           "ops_review": "Merges PRs and batch PRs on main"
         },
         "bio": "Research software engineer at the Lean FRO and Mathlib maintainer. On leanprover-community/riemann-hypothesis, Kim runs the sharded AWS and donor-runner CI builds (#101), merged the reviewed cleanup batches (#115, #150) and the Lean 4.37.0-rc1 upgrade (#185, 2026-11-23), and on 2026-11-25 moved the Alpöge-lineage cleanup to branch `alpoge` and based `main` on the readable edition of lsernau/grh-lean.",
-        "merged_direct": 658,
+        "merged_direct": 659,
         "merged_batch_extra": 0,
-        "merged_total": 658,
+        "merged_total": 659,
         "merged_prs": [
+          16901,
+          16899,
           16892,
           16891,
           16886,
           16885,
           16878,
-          16877,
-          16873,
-          16865
+          16877
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -8130,9 +8142,9 @@
           "ops_review": "PR triage, labeling & merges"
         },
         "bio": "Repository collaborator handling PR review, triage, and verification tooling. Authored the DeepMind formal-conjectures Comparator setup (#88) and the `batch queue` label and batch-assembly workflows (#226, #233).",
-        "merged_direct": 1064,
+        "merged_direct": 1063,
         "merged_batch_extra": 0,
-        "merged_total": 1064,
+        "merged_total": 1063,
         "merged_prs": [
           14660,
           14510,
@@ -8234,17 +8246,16 @@
           "ops_review": "Documentation (#146) & cache-client fix (#202)"
         },
         "bio": "Authored the cache-client fix #202 (remove Lake's saved hashes before unpacking) and documentation PR #146, and hosts the frozen `riemann-hypothesis-original` mirror with a prebuilt Lean 4.33.1 cache.",
-        "merged_direct": 7,
+        "merged_direct": 6,
         "merged_batch_extra": 0,
-        "merged_total": 7,
+        "merged_total": 6,
         "merged_prs": [
           8130,
           8098,
           8089,
           5777,
           5754,
-          5753,
-          706
+          5753
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -8505,9 +8516,9 @@
           "ops_review": ""
         },
         "bio": "Submitted proof-reuse refactors (#192 Yangian block-diagonal, #197 Fubini–Study integral, #210 polynomial eigenvector, #215 saturated submodules, #216 Schur/Jacobson density); 88 merged PRs as of 2026-11-26.",
-        "merged_direct": 112,
+        "merged_direct": 105,
         "merged_batch_extra": 0,
-        "merged_total": 112,
+        "merged_total": 105,
         "merged_prs": [
           9773,
           6351,
