@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 660,
+  "commits_measured": 661,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "63d73ef6882cca4e5cdaad7dad666ebb4e355f6a",
-    "date": "2026-12-08T20:37:08Z",
-    "subject": "Merge pull request #5828 from Deicyde/comparator/formal-conjectures",
-    "pr": 5828,
+    "sha": "bc0e48a9c669ade0e5ddea93cbacb03a83c353d5",
+    "date": "2026-12-08T20:46:11Z",
+    "subject": "Merge pull request #17154 from leanprover-community/batch/m641-on-main",
+    "pr": 17154,
     "files": 809,
-    "lines": 492049,
-    "code": 299313,
-    "theorems": 19273,
-    "defs": 6073,
-    "imports": 4958,
+    "lines": 491795,
+    "code": 299114,
+    "theorems": 19261,
+    "defs": 6071,
+    "imports": 4972,
     "heartbeats": 0,
     "repeats": 66,
-    "statements": 18616
+    "statements": 18604
   },
-  "code_left_pct": 100.39,
-  "code_removed": -1153,
+  "code_left_pct": 100.32,
+  "code_removed": -954,
   "recent_changes": [
+    {
+      "sha": "bc0e48a9c669ade0e5ddea93cbacb03a83c353d5",
+      "date": "2026-12-08T20:46:11Z",
+      "subject": "Merge pull request #17154 from leanprover-community/batch/m641-on-main",
+      "pr": 17154,
+      "code": 299114,
+      "code_delta": -199,
+      "theorems_delta": -12
+    },
     {
       "sha": "cd395d987f5b9af205338998b7378010d11af39e",
       "date": "2026-12-08T20:10:12Z",
@@ -137,15 +146,6 @@
       "pr": 17102,
       "code": 299393,
       "code_delta": 33,
-      "theorems_delta": 1
-    },
-    {
-      "sha": "7891a6d097ce591fb6c5788ae775b674c408a103",
-      "date": "2026-12-08T15:16:07Z",
-      "subject": "Merge pull request #17065 from leanprover-community/batch/m625-on-main",
-      "pr": 17065,
-      "code": 299360,
-      "code_delta": 7,
       "theorems_delta": 1
     }
   ],
@@ -2789,6 +2789,10 @@
     [
       "2026-12-08T20:37:08Z",
       299313
+    ],
+    [
+      "2026-12-08T20:46:11Z",
+      299114
     ]
   ]
 }
