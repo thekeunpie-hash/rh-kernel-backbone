@@ -1,24 +1,24 @@
-# Community Context Brief (Auto-generated 2026-12-08T14:06:17Z)
+# Community Context Brief (Auto-generated 2026-12-08T15:07:32Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:48, labeled:26], merged PRs=139 (#17021, #17016, #17015, #17006, #16980, #16977, #16953, #16940), main commits=40
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:243, unlabeled:3, merged:1], merged PRs=0 (none), main commits=4
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:47, labeled:26], merged PRs=141 (#17049, #17041, #17039, #17028, #17021, #17016, #17015, #17006), main commits=39
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:251, unlabeled:4, merged:1], merged PRs=0 (none), main commits=4
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=371 [#16991, #16990, #16988, #16985, #16983], batch_queue=0 [], opened=406
-- **gathre** (`CONTRIBUTOR`): merged=114 [#17013, #17012, #17011, #17009, #17008], batch_queue=0 [], opened=140
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=70 [#17014, #17005, #16969, #16942, #16941], batch_queue=0 [], opened=72
+- **alkor2000** (`CONTRIBUTOR`): merged=373 [#17027, #17026, #17025, #17024, #17023], batch_queue=0 [], opened=402
+- **gathre** (`CONTRIBUTOR`): merged=126 [#17038, #17037, #17034, #17033, #17031], batch_queue=0 [], opened=143
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=69 [#17014, #17005, #16969, #16942, #16941], batch_queue=0 [], opened=73
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=63 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=72
 - **jr721721** (`NONE`): merged=56 [#16951, #16949, #16948, #16947, #16945], batch_queue=0 [], opened=71
-- **raidwaleed** (`CONTRIBUTOR`): merged=27 [#16928, #16927, #16926, #16924, #16923], batch_queue=0 [], opened=30
+- **raidwaleed** (`CONTRIBUTOR`): merged=28 [#16928, #16927, #16926, #16925, #16924], batch_queue=0 [], opened=30
 - **314857493** (`CONTRIBUTOR`): merged=10 [#16986, #16911, #16893, #16887, #16617], batch_queue=0 [], opened=11
 - **mathiasbynens** (`CONTRIBUTOR`): merged=9 [#16182, #16181, #16180, #16179, #16178], batch_queue=0 [], opened=10
 - **DreamingOfClouds** (`CONTRIBUTOR`): merged=5 [#16577, #16538, #16481, #16479, #16477], batch_queue=0 [], opened=5
-- **TulaltinKerman** (`CONTRIBUTOR`): merged=4 [#16805, #16710, #16221, #16042], batch_queue=0 [], opened=5
 - **maaz7409** (`CONTRIBUTOR`): merged=3 [#16933, #16785, #16357], batch_queue=0 [], opened=4
+- **TulaltinKerman** (`CONTRIBUTOR`): merged=3 [#16805, #16710, #16221], batch_queue=0 [], opened=4
 - **Grativy6** (`CONTRIBUTOR`): merged=3 [#16390, #16366, #16328], batch_queue=0 [], opened=3
 - **roeehacohen** (`CONTRIBUTOR`): merged=2 [#16708, #16664], batch_queue=0 [], opened=2
 - **kant2002** (`CONTRIBUTOR`): merged=1 [#16091], batch_queue=0 [], opened=1
@@ -31,13 +31,13 @@
 - **Riccardo Brasca**: 37 msgs, 63 reactions
 - **David Michael Roberts**: 19 msgs, 40 reactions
 - **Jack McCarthy**: 36 msgs, 35 reactions
-- **Chris Birkbeck**: 40 msgs, 29 reactions
+- **Chris Birkbeck**: 41 msgs, 29 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Andrew Sutherland**: 4 msgs, 25 reactions
-- **Filippo A. E. Nuccio**: 13 msgs, 20 reactions
+- **Filippo A. E. Nuccio**: 13 msgs, 23 reactions
 - **Luke B**: 4 msgs, 14 reactions
 - **Snir Broshi**: 16 msgs, 12 reactions
-- **Felix Pernegger**: 3 msgs, 11 reactions
+- **Felix Pernegger**: 4 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Thomas Murrills**: 23 msgs, 10 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
@@ -53,7 +53,7 @@
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New proof in 300k lines] **Andrew Sutherland** (rx:22): `lake comparator --paranoid` passed
-- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:14): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
+- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:17): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
