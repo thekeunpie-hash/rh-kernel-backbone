@@ -1,19 +1,19 @@
-# Community Context Brief (Auto-generated 2026-12-09T19:27:27Z)
+# Community Context Brief (Auto-generated 2026-12-09T20:29:00Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:61, labeled:11], merged PRs=160 (#17383, #17382, #17375, #17373, #17363, #17362, #17359, #17358), main commits=51
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:276, unlabeled:21, merged:3], merged PRs=0 (none), main commits=1
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:57, labeled:11], merged PRs=155 (#17434, #17400, #17383, #17382, #17375, #17373, #17363, #17362), main commits=46
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:288, unlabeled:21, merged:7], merged PRs=4 (#17392, #17231, #17230, #16623), main commits=16
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=410 [#17381, #17380, #17379, #17378, #17377], batch_queue=0 [], opened=425
-- **gathre** (`CONTRIBUTOR`): merged=130 [#17090, #17089, #17088, #17087, #17086], batch_queue=0 [], opened=133
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=79 [#17344, #17342, #17331, #17311, #17285], batch_queue=0 [], opened=81
-- **jr721721** (`NONE`): merged=49 [#17372, #17371, #17370, #17091, #16951], batch_queue=0 [], opened=64
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=29 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=29
+- **alkor2000** (`CONTRIBUTOR`): merged=405 [#17403, #17402, #17401, #17399, #17398], batch_queue=0 [], opened=413
+- **gathre** (`CONTRIBUTOR`): merged=138 [#17410, #17409, #17408, #17407, #17406], batch_queue=0 [], opened=163
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=77 [#17344, #17342, #17331, #17311, #17285], batch_queue=0 [], opened=79
+- **jr721721** (`NONE`): merged=53 [#17388, #17386, #17384, #17372, #17371], batch_queue=0 [], opened=64
 - **raidwaleed** (`CONTRIBUTOR`): merged=28 [#16928, #16927, #16926, #16925, #16924], batch_queue=0 [], opened=30
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=18 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=18
 - **roy7** (`CONTRIBUTOR`): merged=12 [#16841, #16750, #16527, #16526, #16525], batch_queue=0 [], opened=12
 - **314857493** (`CONTRIBUTOR`): merged=11 [#17283, #16986, #16911, #16893, #16887], batch_queue=0 [], opened=12
 - **gmberton** (`CONTRIBUTOR`): merged=10 [#16854, #16853, #16852, #16851, #16850], batch_queue=0 [], opened=10
@@ -24,6 +24,7 @@
 - **roeehacohen** (`CONTRIBUTOR`): merged=2 [#16708, #16664], batch_queue=0 [], opened=2
 - **Grativy6** (`CONTRIBUTOR`): merged=1 [#17125], batch_queue=0 [], opened=2
 - **xsoc1** (`CONTRIBUTOR`): merged=1 [#16455], batch_queue=0 [], opened=1
+- **YalinMertDurmaz** (`CONTRIBUTOR`): merged=1 [#17390], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 55 msgs, 104 reactions
@@ -33,7 +34,7 @@
 - **Chris Birkbeck**: 46 msgs, 47 reactions
 - **David Michael Roberts**: 19 msgs, 40 reactions
 - **Jack McCarthy**: 36 msgs, 35 reactions
-- **Filippo A. E. Nuccio**: 13 msgs, 28 reactions
+- **Filippo A. E. Nuccio**: 13 msgs, 31 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Andrew Sutherland**: 4 msgs, 25 reactions
 - **Luke B**: 4 msgs, 14 reactions
@@ -46,14 +47,14 @@
 - **Toby Gee**: 1 msgs, 10 reactions
 - **Rohan Arun**: 17 msgs, 9 reactions
 - **Michael Stoll**: 2 msgs, 9 reactions
+- **William Knapp-Cravens**: 1 msgs, 9 reactions
 - **Ian Shillito**: 3 msgs, 8 reactions
 - **Marc Huisinga**: 2 msgs, 8 reactions
-- **William Knapp-Cravens**: 1 msgs, 8 reactions
 - **Barinder S Banwait**: 6 msgs, 7 reactions
 - **Devin Watson**: 4 msgs, 7 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
-- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:22): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
+- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:25): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
 - [New proof in 300k lines] **Andrew Sutherland** (rx:22): `lake comparator --paranoid` passed
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
@@ -70,8 +71,8 @@
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:10): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
+- [New results by Alpöge and anonymous author] **William Knapp-Cravens** (rx:9): Well folks, math was fun while it lasted
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
-- [New results by Alpöge and anonymous author] **William Knapp-Cravens** (rx:8): Well folks, math was fun while it lasted
 - [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
 - [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
 - [New proof in 300k lines] **Artie Khovanov** (rx:8): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643730955): ```quote Presumably as the AIs improve, Tau Ceti must eventually > Mathlib q
