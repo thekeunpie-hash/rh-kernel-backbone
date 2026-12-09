@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-09T00:46:47Z)
+# Community Context Brief (Auto-generated 2026-12-09T01:43:58Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:41, labeled:4], merged PRs=149 (#17196, #17193, #17184, #17181, #17178, #17172, #17167, #17160), main commits=33
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:291, merged:3, unlabeled:1], merged PRs=0 (none), main commits=6
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:42, labeled:4], merged PRs=149 (#17205, #17204, #17196, #17193, #17184, #17181, #17178, #17172), main commits=35
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:288, merged:3, unlabeled:1], merged PRs=0 (none), main commits=6
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=385 [#17189, #17188, #17187, #17185, #17183], batch_queue=0 [], opened=404
+- **alkor2000** (`CONTRIBUTOR`): merged=387 [#17203, #17202, #17201, #17199, #17197], batch_queue=0 [], opened=406
 - **gathre** (`CONTRIBUTOR`): merged=130 [#17090, #17089, #17088, #17087, #17086], batch_queue=0 [], opened=133
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=70 [#17180, #17179, #17177, #17170, #17168], batch_queue=0 [], opened=77
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=68 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=72
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=74 [#17198, #17195, #17194, #17192, #17190], batch_queue=0 [], opened=77
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=66 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=69
 - **jr721721** (`NONE`): merged=59 [#17091, #16951, #16949, #16948, #16947], batch_queue=0 [], opened=71
 - **raidwaleed** (`CONTRIBUTOR`): merged=28 [#16928, #16927, #16926, #16925, #16924], batch_queue=0 [], opened=30
 - **314857493** (`CONTRIBUTOR`): merged=10 [#16986, #16911, #16893, #16887, #16617], batch_queue=0 [], opened=11
@@ -21,16 +21,16 @@
 - **Grativy6** (`CONTRIBUTOR`): merged=4 [#17125, #16390, #16366, #16328], batch_queue=0 [], opened=4
 - **maaz7409** (`CONTRIBUTOR`): merged=4 [#16933, #16786, #16785, #16357], batch_queue=0 [], opened=4
 - **roeehacohen** (`CONTRIBUTOR`): merged=2 [#16708, #16664], batch_queue=0 [], opened=2
-- **tarasdanty-glitch** (`CONTRIBUTOR`): merged=1 [#17191], batch_queue=0 [], opened=1
+- **tarasdanty-glitch** (`CONTRIBUTOR`): merged=1 [#17191], batch_queue=0 [], opened=3
 - **xsoc1** (`CONTRIBUTOR`): merged=1 [#16455], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 55 msgs, 104 reactions
 - **Kim Morrison**: 70 msgs, 94 reactions
-- **Jonathan Roy**: 288 msgs, 69 reactions
+- **Jonathan Roy**: 288 msgs, 70 reactions
 - **Riccardo Brasca**: 40 msgs, 65 reactions
+- **Chris Birkbeck**: 46 msgs, 40 reactions
 - **David Michael Roberts**: 19 msgs, 40 reactions
-- **Chris Birkbeck**: 46 msgs, 39 reactions
 - **Jack McCarthy**: 36 msgs, 35 reactions
 - **Filippo A. E. Nuccio**: 13 msgs, 26 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
@@ -69,6 +69,7 @@
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:10): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
 - [New results by Alpöge and anonymous author] **William Knapp-Cravens** (rx:8): Well folks, math was fun while it lasted
+- [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:8): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂
 - [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
 - [New proof in 300k lines] **Marc Huisinga** (rx:8): I ran Lean's new auto-formatter that we merged on Monday both on the original [grh-lean](https://github.com/lsernau/grh-lean) repo and some commit from a few hours ago of the [riemann-hypothesis](https://github.com/leanprover-community/riem
 - [New proof in 300k lines] **Artie Khovanov** (rx:8): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643730955): ```quote Presumably as the AIs improve, Tau Ceti must eventually > Mathlib q
@@ -76,4 +77,3 @@
 - [Semantic alignment with literature] **David Loeffler** (rx:8): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
-- [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:7): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂
