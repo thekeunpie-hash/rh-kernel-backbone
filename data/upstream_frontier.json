@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:08:25Z",
+  "generated_at": "2026-12-09T05:26:22Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "e1fe89170",
-    "commit_date": "2026-12-09T05:02:51Z",
+    "sha": "982bc3bde",
+    "commit_date": "2026-12-09T05:18:41Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 490260,
-    "total_bytes": 30160127,
+    "total_lines": 490273,
+    "total_bytes": 30161134,
     "import_lines": 7451,
     "declarations": 25373,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16883955,
-    "open_pr_count": 383,
-    "measured_at": "2026-12-09T05:08:25Z"
+    "lines_delta_vs_v021": -16883942,
+    "open_pr_count": 382,
+    "measured_at": "2026-12-09T05:26:22Z"
   },
   "live_history": [
     {
@@ -8191,6 +8191,18 @@
       "import_lines": 7451,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-09T05:18:41Z",
+      "sha": "982bc3bde",
+      "label": "main@982bc3bde",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 490273,
+      "declarations": 25373,
+      "import_lines": 7451,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -8705,8 +8717,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-09T05:08:25Z",
-    "total_merged_prs": 13032,
+    "measured_at": "2026-12-09T05:26:22Z",
+    "total_merged_prs": 13036,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -8730,14 +8742,14 @@
         "merged_batch_extra": 0,
         "merged_total": 702,
         "merged_prs": [
+          17257,
           17255,
           17247,
           17243,
           17239,
           17229,
           17227,
-          17222,
-          17218
+          17222
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -8778,9 +8790,9 @@
           "ops_review": "PR triage, labeling & merges"
         },
         "bio": "Repository collaborator handling PR review, triage, and verification tooling. Authored the DeepMind formal-conjectures Comparator setup (#88) and the `batch queue` label and batch-assembly workflows (#226, #233).",
-        "merged_direct": 1020,
+        "merged_direct": 1019,
         "merged_batch_extra": 0,
-        "merged_total": 1020,
+        "merged_total": 1019,
         "merged_prs": [
           15434,
           14660,
@@ -9010,9 +9022,9 @@
           "ops_review": ""
         },
         "bio": "Consolidated overlapping redundant-proof and Mathlib-reuse PRs into the single PR #221 (\"Replace redundant proofs with Mathlib or internal reuse\", 3,369 files), merged on 2026-11-23.",
-        "merged_direct": 14,
+        "merged_direct": 11,
         "merged_batch_extra": 0,
-        "merged_total": 14,
+        "merged_total": 11,
         "merged_prs": [
           2749,
           2747,
@@ -9150,9 +9162,9 @@
           "ops_review": ""
         },
         "bio": "Submitted proof-reuse refactors (#192 Yangian block-diagonal, #197 Fubini–Study integral, #210 polynomial eigenvector, #215 saturated submodules, #216 Schur/Jacobson density); 88 merged PRs as of 2026-11-26.",
-        "merged_direct": 59,
+        "merged_direct": 49,
         "merged_batch_extra": 0,
-        "merged_total": 59,
+        "merged_total": 49,
         "merged_prs": [
           9773,
           6351,
