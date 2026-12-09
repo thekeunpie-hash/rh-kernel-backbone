@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:49:41Z",
+  "generated_at": "2026-12-09T10:59:51Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "76ddcdb51",
-    "commit_date": "2026-12-09T10:31:05Z",
+    "sha": "c9ec3e931",
+    "commit_date": "2026-12-09T10:47:47Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 490533,
-    "total_bytes": 30177381,
+    "total_lines": 490566,
+    "total_bytes": 30179764,
     "import_lines": 7451,
-    "declarations": 25392,
+    "declarations": 25394,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16883682,
-    "open_pr_count": 385,
-    "measured_at": "2026-12-09T10:49:41Z"
+    "lines_delta_vs_v021": -16883649,
+    "open_pr_count": 379,
+    "measured_at": "2026-12-09T10:59:51Z"
   },
   "live_history": [
     {
@@ -8335,6 +8335,18 @@
       "import_lines": 7451,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-09T10:47:47Z",
+      "sha": "c9ec3e931",
+      "label": "main@c9ec3e931",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 490566,
+      "declarations": 25394,
+      "import_lines": 7451,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -8849,8 +8861,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-09T10:49:41Z",
-    "total_merged_prs": 13081,
+    "measured_at": "2026-12-09T10:59:51Z",
+    "total_merged_prs": 13087,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -8870,18 +8882,18 @@
           "ops_review": "Merges PRs and batch PRs on main"
         },
         "bio": "Research software engineer at the Lean FRO and Mathlib maintainer. On leanprover-community/riemann-hypothesis, Kim runs the sharded AWS and donor-runner CI builds (#101), merged the reviewed cleanup batches (#115, #150) and the Lean 4.37.0-rc1 upgrade (#185, 2026-11-23), and on 2026-11-25 moved the Alpöge-lineage cleanup to branch `alpoge` and based `main` on the readable edition of lsernau/grh-lean.",
-        "merged_direct": 710,
+        "merged_direct": 711,
         "merged_batch_extra": 0,
-        "merged_total": 710,
+        "merged_total": 711,
         "merged_prs": [
+          17310,
           17301,
           17294,
           17293,
           17292,
           17284,
           17282,
-          17281,
-          17270
+          17281
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
