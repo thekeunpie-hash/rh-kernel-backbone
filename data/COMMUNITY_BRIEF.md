@@ -1,18 +1,18 @@
-# Community Context Brief (Auto-generated 2026-12-08T23:46:15Z)
+# Community Context Brief (Auto-generated 2026-12-09T00:46:47Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:42, labeled:4], merged PRs=150 (#17184, #17181, #17178, #17172, #17167, #17160, #17156, #17155), main commits=32
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:288, merged:3, unlabeled:1], merged PRs=0 (none), main commits=6
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:41, labeled:4], merged PRs=149 (#17196, #17193, #17184, #17181, #17178, #17172, #17167, #17160), main commits=33
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:291, merged:3, unlabeled:1], merged PRs=0 (none), main commits=6
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=388 [#17176, #17175, #17174, #17173, #17171], batch_queue=0 [], opened=407
+- **alkor2000** (`CONTRIBUTOR`): merged=385 [#17189, #17188, #17187, #17185, #17183], batch_queue=0 [], opened=404
 - **gathre** (`CONTRIBUTOR`): merged=130 [#17090, #17089, #17088, #17087, #17086], batch_queue=0 [], opened=133
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=71 [#17180, #17179, #17177, #17170, #17168], batch_queue=0 [], opened=74
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=70 [#17180, #17179, #17177, #17170, #17168], batch_queue=0 [], opened=77
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=68 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=72
-- **jr721721** (`NONE`): merged=60 [#17091, #16951, #16949, #16948, #16947], batch_queue=0 [], opened=72
+- **jr721721** (`NONE`): merged=59 [#17091, #16951, #16949, #16948, #16947], batch_queue=0 [], opened=71
 - **raidwaleed** (`CONTRIBUTOR`): merged=28 [#16928, #16927, #16926, #16925, #16924], batch_queue=0 [], opened=30
 - **314857493** (`CONTRIBUTOR`): merged=10 [#16986, #16911, #16893, #16887, #16617], batch_queue=0 [], opened=11
 - **gmberton** (`CONTRIBUTOR`): merged=10 [#16854, #16853, #16852, #16851, #16850], batch_queue=0 [], opened=10
@@ -21,18 +21,19 @@
 - **Grativy6** (`CONTRIBUTOR`): merged=4 [#17125, #16390, #16366, #16328], batch_queue=0 [], opened=4
 - **maaz7409** (`CONTRIBUTOR`): merged=4 [#16933, #16786, #16785, #16357], batch_queue=0 [], opened=4
 - **roeehacohen** (`CONTRIBUTOR`): merged=2 [#16708, #16664], batch_queue=0 [], opened=2
+- **tarasdanty-glitch** (`CONTRIBUTOR`): merged=1 [#17191], batch_queue=0 [], opened=1
 - **xsoc1** (`CONTRIBUTOR`): merged=1 [#16455], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 55 msgs, 104 reactions
 - **Kim Morrison**: 70 msgs, 94 reactions
-- **Jonathan Roy**: 288 msgs, 67 reactions
+- **Jonathan Roy**: 288 msgs, 69 reactions
 - **Riccardo Brasca**: 40 msgs, 65 reactions
 - **David Michael Roberts**: 19 msgs, 40 reactions
-- **Chris Birkbeck**: 46 msgs, 38 reactions
+- **Chris Birkbeck**: 46 msgs, 39 reactions
 - **Jack McCarthy**: 36 msgs, 35 reactions
+- **Filippo A. E. Nuccio**: 13 msgs, 26 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
-- **Filippo A. E. Nuccio**: 13 msgs, 25 reactions
 - **Andrew Sutherland**: 4 msgs, 25 reactions
 - **Luke B**: 4 msgs, 14 reactions
 - **Snir Broshi**: 16 msgs, 12 reactions
@@ -52,7 +53,7 @@
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New proof in 300k lines] **Andrew Sutherland** (rx:22): `lake comparator --paranoid` passed
-- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:19): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
+- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:20): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
@@ -75,4 +76,4 @@
 - [Semantic alignment with literature] **David Loeffler** (rx:8): I spotted something interesting in the "compact", 76k line proof announced by Anthropic yesterday morning: a **mis-alignment with the published literature**.  The topic is Fontaine's crystalline period rings in p-adic Hodge theory. There ar
 - [Semantic alignment with literature] **Riccardo Brasca** (rx:8): Yes, but I would completely ignore the compact proof. It's artificially compressed for no other reason than saying "we can do a short proof".
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:8): On definitions of Galois cohomology, here's my 2 Rappen (= 0.02 Swiss franks) ```quote **Question.** For a library that has to support class field theory, local and global Tate duality, Selmer groups and Galois deformation-style counting: -
-- [New proof in 300k lines] **Kim Morrison** (rx:7): (One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL
+- [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:7): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂

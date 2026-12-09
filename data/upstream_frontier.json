@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:25:35Z",
+  "generated_at": "2026-12-09T00:46:51Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "37da59537",
-    "commit_date": "2026-12-09T00:12:21Z",
+    "sha": "86f1ac8d9",
+    "commit_date": "2026-12-09T00:31:19Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 809,
-    "total_lines": 490070,
-    "total_bytes": 30149275,
+    "total_lines": 490039,
+    "total_bytes": 30147436,
     "import_lines": 7451,
-    "declarations": 25358,
+    "declarations": 25354,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16884145,
-    "open_pr_count": 399,
-    "measured_at": "2026-12-09T00:25:35Z"
+    "lines_delta_vs_v021": -16884176,
+    "open_pr_count": 406,
+    "measured_at": "2026-12-09T00:46:51Z"
   },
   "live_history": [
     {
@@ -8047,6 +8047,18 @@
       "import_lines": 7451,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-09T00:31:19Z",
+      "sha": "86f1ac8d9",
+      "label": "main@86f1ac8d9",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 809,
+      "total_lines": 490039,
+      "declarations": 25354,
+      "import_lines": 7451,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -8123,13 +8135,13 @@
       "scope": "full",
       "base_ref": "main",
       "mergeable_state": "unknown",
-      "blast_radius": "focused",
+      "blast_radius": "whole-tree",
       "title": "Delete 22,054 thin wrappers & clump modules along import graph (148,230 -> 62,159 files)",
       "raw_title": "perf: delete thin wrappers and combine modules into import-graph clumps",
-      "changed_files": 0,
-      "additions": 0,
-      "deletions": 0,
-      "net_lines": 0,
+      "changed_files": 103585,
+      "additions": 6455881,
+      "deletions": 9996025,
+      "net_lines": -3540144,
       "updated_at": "2026-11-24T20:07:19Z",
       "merged_at": "2026-11-23T22:59:49Z",
       "url": "https://github.com/leanprover-community/riemann-hypothesis/pull/324"
@@ -8561,8 +8573,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-09T00:25:35Z",
-    "total_merged_prs": 12957,
+    "measured_at": "2026-12-09T00:46:51Z",
+    "total_merged_prs": 12959,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -8586,14 +8598,14 @@
         "merged_batch_extra": 0,
         "merged_total": 694,
         "merged_prs": [
+          17196,
           17193,
           17184,
           17181,
           17178,
           17172,
           17167,
-          17160,
-          17156
+          17160
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -8634,9 +8646,9 @@
           "ops_review": "PR triage, labeling & merges"
         },
         "bio": "Repository collaborator handling PR review, triage, and verification tooling. Authored the DeepMind formal-conjectures Comparator setup (#88) and the `batch queue` label and batch-assembly workflows (#226, #233).",
-        "merged_direct": 1043,
+        "merged_direct": 1041,
         "merged_batch_extra": 0,
-        "merged_total": 1043,
+        "merged_total": 1041,
         "merged_prs": [
           15434,
           14660,
