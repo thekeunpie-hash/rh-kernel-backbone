@@ -1,18 +1,18 @@
-# Community Context Brief (Auto-generated 2026-12-09T08:33:35Z)
+# Community Context Brief (Auto-generated 2026-12-09T09:31:54Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:50, labeled:4], merged PRs=154 (#17284, #17282, #17281, #17270, #17269, #17268, #17263, #17257), main commits=43
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:296, unlabeled:22, merged:3], merged PRs=0 (none), main commits=6
-- **CollinYuanjieRen** (`CONTRIBUTOR`): privileged=[none], merged PRs=81 (#17280, #17271, #17260, #17258, #17251, #17244, #17242, #17241), main commits=44
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:51, labeled:4], merged PRs=153 (#17293, #17292, #17284, #17282, #17281, #17270, #17269, #17268), main commits=44
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:286, unlabeled:22, merged:3], merged PRs=0 (none), main commits=6
+- **CollinYuanjieRen** (`CONTRIBUTOR`): privileged=[none], merged PRs=80 (#17280, #17271, #17260, #17258, #17251, #17244, #17242, #17241), main commits=44
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=386 [#17278, #17277, #17276, #17275, #17273], batch_queue=0 [], opened=401
+- **alkor2000** (`CONTRIBUTOR`): merged=389 [#17291, #17290, #17289, #17288, #17287], batch_queue=0 [], opened=404
 - **gathre** (`CONTRIBUTOR`): merged=130 [#17090, #17089, #17088, #17087, #17086], batch_queue=0 [], opened=133
 - **jr721721** (`NONE`): merged=59 [#17091, #16951, #16949, #16948, #16947], batch_queue=0 [], opened=71
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=52 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=55
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=51 [#16765, #16756, #16739, #16734, #16676], batch_queue=0 [], opened=53
 - **raidwaleed** (`CONTRIBUTOR`): merged=28 [#16928, #16927, #16926, #16925, #16924], batch_queue=0 [], opened=30
 - **roy7** (`CONTRIBUTOR`): merged=12 [#16841, #16750, #16527, #16526, #16525], batch_queue=0 [], opened=12
 - **314857493** (`CONTRIBUTOR`): merged=10 [#16986, #16911, #16893, #16887, #16617], batch_queue=0 [], opened=12
@@ -29,7 +29,7 @@
 - **David Loeffler**: 55 msgs, 104 reactions
 - **Kim Morrison**: 70 msgs, 94 reactions
 - **Jonathan Roy**: 288 msgs, 72 reactions
-- **Riccardo Brasca**: 40 msgs, 66 reactions
+- **Riccardo Brasca**: 41 msgs, 68 reactions
 - **Chris Birkbeck**: 46 msgs, 42 reactions
 - **David Michael Roberts**: 20 msgs, 42 reactions
 - **Jack McCarthy**: 36 msgs, 35 reactions
