@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 682,
+  "commits_measured": 683,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "982bc3bde6faa374f385665ea06db9a4f7ae1e15",
-    "date": "2026-12-09T05:18:41Z",
-    "subject": "Merge pull request #17257 from leanprover-community/batch/m662-on-main",
-    "pr": 17257,
+    "sha": "99b3fc946d24be9a32116d2a995e77ba6d626b66",
+    "date": "2026-12-09T05:37:15Z",
+    "subject": "Merge pull request #17263 from leanprover-community/batch/m663-on-main",
+    "pr": 17263,
     "files": 809,
-    "lines": 490273,
-    "code": 298042,
-    "theorems": 19195,
+    "lines": 490309,
+    "code": 298063,
+    "theorems": 19198,
     "defs": 6049,
     "imports": 4974,
     "heartbeats": 0,
     "repeats": 65,
-    "statements": 18556
+    "statements": 18559
   },
-  "code_left_pct": 99.96,
-  "code_removed": 118,
+  "code_left_pct": 99.97,
+  "code_removed": 97,
   "recent_changes": [
+    {
+      "sha": "99b3fc946d24be9a32116d2a995e77ba6d626b66",
+      "date": "2026-12-09T05:37:15Z",
+      "subject": "Merge pull request #17263 from leanprover-community/batch/m663-on-main",
+      "pr": 17263,
+      "code": 298063,
+      "code_delta": 21,
+      "theorems_delta": 3
+    },
     {
       "sha": "e1fe89170da8d56e28fbfb835bdfd1d19ff72d9c",
       "date": "2026-12-09T05:02:51Z",
@@ -138,15 +147,6 @@
       "code": 297873,
       "code_delta": -11,
       "theorems_delta": 1
-    },
-    {
-      "sha": "86f1ac8d97a9c739572b10e36451d063339fdb68",
-      "date": "2026-12-09T00:31:19Z",
-      "subject": "Merge pull request #17196 from leanprover-community/batch/m650-on-main",
-      "pr": 17196,
-      "code": 297884,
-      "code_delta": -19,
-      "theorems_delta": -4
     }
   ],
   "series": [
@@ -2877,6 +2877,10 @@
     [
       "2026-12-09T05:18:41Z",
       298042
+    ],
+    [
+      "2026-12-09T05:37:15Z",
+      298063
     ]
   ]
 }
