@@ -1,14 +1,26 @@
 {
-  "generated_at": "2026-12-09T17:27:46Z",
+  "generated_at": "2026-12-09T18:26:52Z",
   "github": {
     "kim-em": {
       "association": "COLLABORATOR",
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
         {
+          "number": 17383,
+          "title": "chore: batch m690 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17382,
+          "title": "chore: batch m689 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 17375,
           "title": "chore: batch m688 of 1 approved small PRs",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -992,6 +1004,24 @@
       ],
       "prs_merged": [
         {
+          "number": 17383,
+          "title": "chore: batch m690 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17382,
+          "title": "chore: batch m689 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17375,
+          "title": "chore: batch m688 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 17373,
           "title": "chore: batch m687 of 4 approved small PRs",
           "state": "closed",
@@ -1947,711 +1977,57 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 48,
+      "main_commits": 51,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 59,
+        "merged": 61,
         "labeled": 11
       }
-    },
-    "Grativy6": {
-      "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 17374,
-          "title": "refactor(Reduction): use Tau Ceti to count the two prime-sum weights",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17125,
-          "title": "refactor(Reduction): reuse the two-cutoff estimate at integer arguments",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16390,
-          "title": "refactor(ComplexTheta): reuse the change of symmetric form for theta functions",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 17125,
-          "title": "refactor(Reduction): reuse the two-cutoff estimate at integer arguments",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16390,
-          "title": "refactor(ComplexTheta): reuse the change of symmetric form for theta functions",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "jr721721": {
-      "association": "NONE",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 17372,
-          "title": "refactor(Lib/PadicComparison/Descent/AlmostDescent): drop redundant p…",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17371,
-          "title": "refactor(New): reuse card_X₀ instead of re-proving it",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17370,
-          "title": "refactor: use coe_mem_Ô instead of re-proving it",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17369,
-          "title": "refactor(Lib/PadicHodge/Kisin/Charts): add IsAdicComplete instance fo…",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17091,
-          "title": "perf(New/Congruences/LocalLoss/CrystallineDefect): prove the exponent…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16951,
-          "title": "refactor(Lib/Shimura/ThetaModuli/PELThetaTori): extract intAction_res…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16949,
-          "title": "refactor(New/Reduction/Data/Magnitudes): extract hasLogBound_log",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16948,
-          "title": "refactor(Lib/General/Measure/QuadricDisintegration): add IsDisintegra…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16947,
-          "title": "refactor(Lib/GLn/SchurModule/Basic): extract rowSubst_X",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16946,
-          "title": "refactor(Lib/Adelic/TraceFormula/LineStabiliser): extract mem_map_com…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16945,
-          "title": "refactor(Lib/Cohomology/Hodge/CupProduct): extract IsExactFunctor.of_…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16944,
-          "title": "refactor(Lib/Weil/MixedModel/Slices): add IntegralFrame.blocks_mul_I …",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16943,
-          "title": "refactor(Lib/PadicComparison/HodgeTate/ExtCocycles): extract toTotalH…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16862,
-          "title": "refactor(Lib/General/Groups/CongruenceSubgroups): use Tau Ceti's Cont…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16861,
-          "title": "refactor(Lib/Cohomology/ProjectiveLine/ChernClass): use Tau Ceti's pr…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16860,
-          "title": "refactor(Lib/General/Groups/BesselGroups): use Tau Ceti's SplitIndex",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16859,
-          "title": "refactor(Lib/General/Topology): use Tau Ceti's MonoidHom.IsGeneratorM…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16858,
-          "title": "refactor(Lib/General/LinearAlgebra/MatrixPolynomials): use Tau Ceti f…",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 16857,
-          "title": "refactor(Lib/Adelic/TraceFormula/LevelAlgebra): use Tau Ceti's asAlge…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16856,
-          "title": "refactor(Lib/GaloisRep/Hilbert90/TameActions): use Tau Ceti's span_na…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16855,
-          "title": "refactor(Lib/Weil/Construction/AdelicRepresentation): use Tau Ceti's …",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16844,
-          "title": "refactor(Lib/General/NumberTheory/GaussValuation): use Tau Ceti's isA…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16827,
-          "title": "refactor(New/OneLift/HeckeValues/CentralAction): share class-represen…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16826,
-          "title": "refactor(New/Spanning/Unfolding/AmplitudeSums): share the decay-major…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16825,
-          "title": "refactor(New/Congruences/FirstOrder/TraceRelations): share block-diag…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16824,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): share the spanning …",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16823,
-          "title": "refactor(Lib/DiscreteSeries/Character/OpenOrbitIntegral): share `l j …",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16822,
-          "title": "refactor(Lib/Shimura/Uniformisation/HolomorphicFamilies): add HasThet…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16820,
-          "title": "refactor(Lib/ClassField/GreenbergWiles/SelmerRelations): use localZ1",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16818,
-          "title": "refactor(New/Derivatives/Divisibility/Count): add erasedDivisibilityB…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16817,
-          "title": "refactor(Lib/General/NumberTheory/ImaginaryQuadraticField): name prim…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16816,
-          "title": "refactor(New/Spanning/Unfolding/AmplitudeSums): name class majorant b…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16815,
-          "title": "refactor(Lib/Weil/Construction/FiniteMultiplier): name the subgroup Λ…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16800,
-          "title": "refactor(New/Spanning/RemainingTerms/OrthogonalLifts): add IsOrthogon…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16799,
-          "title": "refactor(New/UpperBound/Divisibility/LocalDivisibility): drop restate…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16798,
-          "title": "refactor(New/Spanning/Unfolding/Link): prove rank of frame-image colu…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16796,
-          "title": "refactor(Lib/Adelic/Adeles/LocalFactors): add isIntegralUnit_det_of_m…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16794,
-          "title": "refactor(Lib/PadicComparison/Primitive/PeriodCoefficients): name functor",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16792,
-          "title": "refactor(New/Determinant/Exchange/OneSquare): add rowSumPolyVector",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16791,
-          "title": "refactor(New/Spanning/Frames/Densities): name the orbital support set",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16790,
-          "title": "refactor(Lib/GLn/SchurModule/WeylKernel): name the frame array",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16789,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): name matrixIncl",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16787,
-          "title": "refactor(Lib/ClassField/LocalDuality/CrystallineDuality): name padicP…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16783,
-          "title": "Add piMatrixRep for the representation f' ∘ s",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16771,
-          "title": "Add toL2K for the L² map of continuous functions on K",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16769,
-          "title": "Name coordinatewise reduction modulo ℓ ^ m in TateDualBound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16768,
-          "title": "Name the vacuum matrix coefficient in VacuumSummability",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16709,
-          "title": "Add FinPlace.natCast_mem_iff_mem_below",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16707,
-          "title": "Add sumPullForm for the summed pull-back of weighted Hermitian forms",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16706,
-          "title": "Add coordIncl for the coordinate inclusion of Γ → T into Γ → ι → Bmax",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16705,
-          "title": "Name the space V ⊕ ⟨1⟩ moved to x ⊕ 1",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16703,
-          "title": "Name the fundamental exact sequence map as frobSubProd",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16701,
-          "title": "Reuse norm_lt_one_of_eq_mul_add_mul in the doubling bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16700,
-          "title": "Use Function.surjective_eval to pick a family with a given component",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16699,
-          "title": "Add Space.ratEmbed_inv_mul_embFin",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16698,
-          "title": "Use isHeckeFunction_basicDoubleCoset for finiteness of the Hecke indi…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16697,
-          "title": "Destructure Z1 membership without restating its carrier",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16695,
-          "title": "Drop restated types on exists_mem_congruenceSubgroup_of_inner_ne_zero…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16694,
-          "title": "Move weylGauge_add_le_max next to weylGauge_smul and use it",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16691,
-          "title": "Use AddSubgroup.inclusion in classMap and classMap₂",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 17091,
-          "title": "perf(New/Congruences/LocalLoss/CrystallineDefect): prove the exponent…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16951,
-          "title": "refactor(Lib/Shimura/ThetaModuli/PELThetaTori): extract intAction_res…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16949,
-          "title": "refactor(New/Reduction/Data/Magnitudes): extract hasLogBound_log",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16948,
-          "title": "refactor(Lib/General/Measure/QuadricDisintegration): add IsDisintegra…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16947,
-          "title": "refactor(Lib/GLn/SchurModule/Basic): extract rowSubst_X",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16945,
-          "title": "refactor(Lib/Cohomology/Hodge/CupProduct): extract IsExactFunctor.of_…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16943,
-          "title": "refactor(Lib/PadicComparison/HodgeTate/ExtCocycles): extract toTotalH…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16859,
-          "title": "refactor(Lib/General/Topology): use Tau Ceti's MonoidHom.IsGeneratorM…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16857,
-          "title": "refactor(Lib/Adelic/TraceFormula/LevelAlgebra): use Tau Ceti's asAlge…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16855,
-          "title": "refactor(Lib/Weil/Construction/AdelicRepresentation): use Tau Ceti's …",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16844,
-          "title": "refactor(Lib/General/NumberTheory/GaussValuation): use Tau Ceti's isA…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16827,
-          "title": "refactor(New/OneLift/HeckeValues/CentralAction): share class-represen…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16826,
-          "title": "refactor(New/Spanning/Unfolding/AmplitudeSums): share the decay-major…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16825,
-          "title": "refactor(New/Congruences/FirstOrder/TraceRelations): share block-diag…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16824,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): share the spanning …",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16823,
-          "title": "refactor(Lib/DiscreteSeries/Character/OpenOrbitIntegral): share `l j …",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16822,
-          "title": "refactor(Lib/Shimura/Uniformisation/HolomorphicFamilies): add HasThet…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16820,
-          "title": "refactor(Lib/ClassField/GreenbergWiles/SelmerRelations): use localZ1",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16818,
-          "title": "refactor(New/Derivatives/Divisibility/Count): add erasedDivisibilityB…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16817,
-          "title": "refactor(Lib/General/NumberTheory/ImaginaryQuadraticField): name prim…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16816,
-          "title": "refactor(New/Spanning/Unfolding/AmplitudeSums): name class majorant b…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16815,
-          "title": "refactor(Lib/Weil/Construction/FiniteMultiplier): name the subgroup Λ…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16800,
-          "title": "refactor(New/Spanning/RemainingTerms/OrthogonalLifts): add IsOrthogon…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16799,
-          "title": "refactor(New/UpperBound/Divisibility/LocalDivisibility): drop restate…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16798,
-          "title": "refactor(New/Spanning/Unfolding/Link): prove rank of frame-image colu…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16796,
-          "title": "refactor(Lib/Adelic/Adeles/LocalFactors): add isIntegralUnit_det_of_m…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16794,
-          "title": "refactor(Lib/PadicComparison/Primitive/PeriodCoefficients): name functor",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16792,
-          "title": "refactor(New/Determinant/Exchange/OneSquare): add rowSumPolyVector",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16791,
-          "title": "refactor(New/Spanning/Frames/Densities): name the orbital support set",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16790,
-          "title": "refactor(Lib/GLn/SchurModule/WeylKernel): name the frame array",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16789,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): name matrixIncl",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16787,
-          "title": "refactor(Lib/ClassField/LocalDuality/CrystallineDuality): name padicP…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16783,
-          "title": "Add piMatrixRep for the representation f' ∘ s",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16771,
-          "title": "Add toL2K for the L² map of continuous functions on K",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16769,
-          "title": "Name coordinatewise reduction modulo ℓ ^ m in TateDualBound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16768,
-          "title": "Name the vacuum matrix coefficient in VacuumSummability",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16709,
-          "title": "Add FinPlace.natCast_mem_iff_mem_below",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16707,
-          "title": "Add sumPullForm for the summed pull-back of weighted Hermitian forms",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16706,
-          "title": "Add coordIncl for the coordinate inclusion of Γ → T into Γ → ι → Bmax",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16705,
-          "title": "Name the space V ⊕ ⟨1⟩ moved to x ⊕ 1",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16701,
-          "title": "Reuse norm_lt_one_of_eq_mul_add_mul in the doubling bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16699,
-          "title": "Add Space.ratEmbed_inv_mul_embFin",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16698,
-          "title": "Use isHeckeFunction_basicDoubleCoset for finiteness of the Hecke indi…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16695,
-          "title": "Drop restated types on exists_mem_congruenceSubgroup_of_inner_ne_zero…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16694,
-          "title": "Move weylGauge_add_le_max next to weylGauge_smul and use it",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16691,
-          "title": "Use AddSubgroup.inclusion in classMap and classMap₂",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
     },
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 17381,
+          "title": "doc(Lib/Adelic/TraceFormula/OffPlace): document atPlace_offPlace",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17380,
+          "title": "doc(New/Congruences/Selmer/OneSystem): document relationMatrix_apply",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17379,
+          "title": "doc(New/Spanning/Multiplicities/EqualMultiplicities): document coe_rallisOnGood_apply",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17378,
+          "title": "refactor(Lib/CM/FormalGroup/InseparableDegree): extract rescale_translatedX_mul_sq_eq_aeval",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17377,
+          "title": "refactor(Lib/Weil/DualPair/ThetaIntegrals): extract norm_sumHomSliceFunctional_pairWeil_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17376,
+          "title": "refactor(Lib/Cohomology/Hodge/Site): extract univPoint_comp_sqZeroExt_map_univPointInv",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
           "number": 17368,
           "title": "doc(Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms): document hcParameter_strictAnti",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -5155,33 +4531,45 @@
           "title": "refactor(Lib/Weil): split helpers from IsVacuum.tsum_enorm_heisenbergOp_le",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16379,
-          "title": "refactor(Shimura/Uniformisation): extract helpers from exists_analyticFamily_positiveBall",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16377,
-          "title": "refactor(Lib/Weil/MixedModel/FockSections): extract Fourier evaluation and decay helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16375,
-          "title": "refactor(DualDatum): extract isotropic-shear helpers from exists_dualDatum",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16372,
-          "title": "refactor(EulerProduct): extract isBigO_one_of_tendsto_exp from hasPrimeDensity_of_tendsto",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 17381,
+          "title": "doc(Lib/Adelic/TraceFormula/OffPlace): document atPlace_offPlace",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17380,
+          "title": "doc(New/Congruences/Selmer/OneSystem): document relationMatrix_apply",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17379,
+          "title": "doc(New/Spanning/Multiplicities/EqualMultiplicities): document coe_rallisOnGood_apply",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17378,
+          "title": "refactor(Lib/CM/FormalGroup/InseparableDegree): extract rescale_translatedX_mul_sq_eq_aeval",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17377,
+          "title": "refactor(Lib/Weil/DualPair/ThetaIntegrals): extract norm_sumHomSliceFunctional_pairWeil_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17368,
+          "title": "doc(Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms): document hcParameter_strictAnti",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 17367,
           "title": "doc(New/Derivatives/Sharpness/Cases): document piMBar and resolutionVectors lemmas",
@@ -7635,34 +7023,718 @@
           "title": "refactor(Lib/Weil): split helpers from IsVacuum.tsum_enorm_heisenbergOp_le",
           "state": "closed",
           "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 132,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "Grativy6": {
+      "association": "CONTRIBUTOR",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 17374,
+          "title": "refactor(Reduction): use Tau Ceti to count the two prime-sum weights",
+          "state": "open",
+          "batch_queue": false
         },
         {
-          "number": 16379,
-          "title": "refactor(Shimura/Uniformisation): extract helpers from exists_analyticFamily_positiveBall",
+          "number": 17125,
+          "title": "refactor(Reduction): reuse the two-cutoff estimate at integer arguments",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 16377,
-          "title": "refactor(Lib/Weil/MixedModel/FockSections): extract Fourier evaluation and decay helpers",
+          "number": 16390,
+          "title": "refactor(ComplexTheta): reuse the change of symmetric form for theta functions",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 17125,
+          "title": "refactor(Reduction): reuse the two-cutoff estimate at integer arguments",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 16375,
-          "title": "refactor(DualDatum): extract isotropic-shear helpers from exists_dualDatum",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16372,
-          "title": "refactor(EulerProduct): extract isBigO_one_of_tendsto_exp from hasPrimeDensity_of_tendsto",
+          "number": 16390,
+          "title": "refactor(ComplexTheta): reuse the change of symmetric form for theta functions",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 127,
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "jr721721": {
+      "association": "NONE",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 17372,
+          "title": "refactor(Lib/PadicComparison/Descent/AlmostDescent): drop redundant p…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17371,
+          "title": "refactor(New): reuse card_X₀ instead of re-proving it",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17370,
+          "title": "refactor: use coe_mem_Ô instead of re-proving it",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17369,
+          "title": "refactor(Lib/PadicHodge/Kisin/Charts): add IsAdicComplete instance fo…",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17091,
+          "title": "perf(New/Congruences/LocalLoss/CrystallineDefect): prove the exponent…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16951,
+          "title": "refactor(Lib/Shimura/ThetaModuli/PELThetaTori): extract intAction_res…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16949,
+          "title": "refactor(New/Reduction/Data/Magnitudes): extract hasLogBound_log",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16948,
+          "title": "refactor(Lib/General/Measure/QuadricDisintegration): add IsDisintegra…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16947,
+          "title": "refactor(Lib/GLn/SchurModule/Basic): extract rowSubst_X",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16946,
+          "title": "refactor(Lib/Adelic/TraceFormula/LineStabiliser): extract mem_map_com…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16945,
+          "title": "refactor(Lib/Cohomology/Hodge/CupProduct): extract IsExactFunctor.of_…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16944,
+          "title": "refactor(Lib/Weil/MixedModel/Slices): add IntegralFrame.blocks_mul_I …",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16943,
+          "title": "refactor(Lib/PadicComparison/HodgeTate/ExtCocycles): extract toTotalH…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16862,
+          "title": "refactor(Lib/General/Groups/CongruenceSubgroups): use Tau Ceti's Cont…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16861,
+          "title": "refactor(Lib/Cohomology/ProjectiveLine/ChernClass): use Tau Ceti's pr…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16860,
+          "title": "refactor(Lib/General/Groups/BesselGroups): use Tau Ceti's SplitIndex",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16859,
+          "title": "refactor(Lib/General/Topology): use Tau Ceti's MonoidHom.IsGeneratorM…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16858,
+          "title": "refactor(Lib/General/LinearAlgebra/MatrixPolynomials): use Tau Ceti f…",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 16857,
+          "title": "refactor(Lib/Adelic/TraceFormula/LevelAlgebra): use Tau Ceti's asAlge…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16856,
+          "title": "refactor(Lib/GaloisRep/Hilbert90/TameActions): use Tau Ceti's span_na…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16855,
+          "title": "refactor(Lib/Weil/Construction/AdelicRepresentation): use Tau Ceti's …",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16844,
+          "title": "refactor(Lib/General/NumberTheory/GaussValuation): use Tau Ceti's isA…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16827,
+          "title": "refactor(New/OneLift/HeckeValues/CentralAction): share class-represen…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16826,
+          "title": "refactor(New/Spanning/Unfolding/AmplitudeSums): share the decay-major…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16825,
+          "title": "refactor(New/Congruences/FirstOrder/TraceRelations): share block-diag…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16824,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): share the spanning …",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16823,
+          "title": "refactor(Lib/DiscreteSeries/Character/OpenOrbitIntegral): share `l j …",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16822,
+          "title": "refactor(Lib/Shimura/Uniformisation/HolomorphicFamilies): add HasThet…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16820,
+          "title": "refactor(Lib/ClassField/GreenbergWiles/SelmerRelations): use localZ1",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16818,
+          "title": "refactor(New/Derivatives/Divisibility/Count): add erasedDivisibilityB…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16817,
+          "title": "refactor(Lib/General/NumberTheory/ImaginaryQuadraticField): name prim…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16816,
+          "title": "refactor(New/Spanning/Unfolding/AmplitudeSums): name class majorant b…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16815,
+          "title": "refactor(Lib/Weil/Construction/FiniteMultiplier): name the subgroup Λ…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16800,
+          "title": "refactor(New/Spanning/RemainingTerms/OrthogonalLifts): add IsOrthogon…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16799,
+          "title": "refactor(New/UpperBound/Divisibility/LocalDivisibility): drop restate…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16798,
+          "title": "refactor(New/Spanning/Unfolding/Link): prove rank of frame-image colu…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16796,
+          "title": "refactor(Lib/Adelic/Adeles/LocalFactors): add isIntegralUnit_det_of_m…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16794,
+          "title": "refactor(Lib/PadicComparison/Primitive/PeriodCoefficients): name functor",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16792,
+          "title": "refactor(New/Determinant/Exchange/OneSquare): add rowSumPolyVector",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16791,
+          "title": "refactor(New/Spanning/Frames/Densities): name the orbital support set",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16790,
+          "title": "refactor(Lib/GLn/SchurModule/WeylKernel): name the frame array",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16789,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): name matrixIncl",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16787,
+          "title": "refactor(Lib/ClassField/LocalDuality/CrystallineDuality): name padicP…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16783,
+          "title": "Add piMatrixRep for the representation f' ∘ s",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16771,
+          "title": "Add toL2K for the L² map of continuous functions on K",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16769,
+          "title": "Name coordinatewise reduction modulo ℓ ^ m in TateDualBound",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16768,
+          "title": "Name the vacuum matrix coefficient in VacuumSummability",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16709,
+          "title": "Add FinPlace.natCast_mem_iff_mem_below",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16707,
+          "title": "Add sumPullForm for the summed pull-back of weighted Hermitian forms",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16706,
+          "title": "Add coordIncl for the coordinate inclusion of Γ → T into Γ → ι → Bmax",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16705,
+          "title": "Name the space V ⊕ ⟨1⟩ moved to x ⊕ 1",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16703,
+          "title": "Name the fundamental exact sequence map as frobSubProd",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16701,
+          "title": "Reuse norm_lt_one_of_eq_mul_add_mul in the doubling bound",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16700,
+          "title": "Use Function.surjective_eval to pick a family with a given component",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16699,
+          "title": "Add Space.ratEmbed_inv_mul_embFin",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16698,
+          "title": "Use isHeckeFunction_basicDoubleCoset for finiteness of the Hecke indi…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16697,
+          "title": "Destructure Z1 membership without restating its carrier",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16695,
+          "title": "Drop restated types on exists_mem_congruenceSubgroup_of_inner_ne_zero…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16694,
+          "title": "Move weylGauge_add_le_max next to weylGauge_smul and use it",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16691,
+          "title": "Use AddSubgroup.inclusion in classMap and classMap₂",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 17372,
+          "title": "refactor(Lib/PadicComparison/Descent/AlmostDescent): drop redundant p…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17371,
+          "title": "refactor(New): reuse card_X₀ instead of re-proving it",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17370,
+          "title": "refactor: use coe_mem_Ô instead of re-proving it",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17091,
+          "title": "perf(New/Congruences/LocalLoss/CrystallineDefect): prove the exponent…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16951,
+          "title": "refactor(Lib/Shimura/ThetaModuli/PELThetaTori): extract intAction_res…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16949,
+          "title": "refactor(New/Reduction/Data/Magnitudes): extract hasLogBound_log",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16948,
+          "title": "refactor(Lib/General/Measure/QuadricDisintegration): add IsDisintegra…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16947,
+          "title": "refactor(Lib/GLn/SchurModule/Basic): extract rowSubst_X",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16945,
+          "title": "refactor(Lib/Cohomology/Hodge/CupProduct): extract IsExactFunctor.of_…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16943,
+          "title": "refactor(Lib/PadicComparison/HodgeTate/ExtCocycles): extract toTotalH…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16859,
+          "title": "refactor(Lib/General/Topology): use Tau Ceti's MonoidHom.IsGeneratorM…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16857,
+          "title": "refactor(Lib/Adelic/TraceFormula/LevelAlgebra): use Tau Ceti's asAlge…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16855,
+          "title": "refactor(Lib/Weil/Construction/AdelicRepresentation): use Tau Ceti's …",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16844,
+          "title": "refactor(Lib/General/NumberTheory/GaussValuation): use Tau Ceti's isA…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16827,
+          "title": "refactor(New/OneLift/HeckeValues/CentralAction): share class-represen…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16826,
+          "title": "refactor(New/Spanning/Unfolding/AmplitudeSums): share the decay-major…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16825,
+          "title": "refactor(New/Congruences/FirstOrder/TraceRelations): share block-diag…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16824,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): share the spanning …",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16823,
+          "title": "refactor(Lib/DiscreteSeries/Character/OpenOrbitIntegral): share `l j …",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16822,
+          "title": "refactor(Lib/Shimura/Uniformisation/HolomorphicFamilies): add HasThet…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16820,
+          "title": "refactor(Lib/ClassField/GreenbergWiles/SelmerRelations): use localZ1",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16818,
+          "title": "refactor(New/Derivatives/Divisibility/Count): add erasedDivisibilityB…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16817,
+          "title": "refactor(Lib/General/NumberTheory/ImaginaryQuadraticField): name prim…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16816,
+          "title": "refactor(New/Spanning/Unfolding/AmplitudeSums): name class majorant b…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16815,
+          "title": "refactor(Lib/Weil/Construction/FiniteMultiplier): name the subgroup Λ…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16800,
+          "title": "refactor(New/Spanning/RemainingTerms/OrthogonalLifts): add IsOrthogon…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16799,
+          "title": "refactor(New/UpperBound/Divisibility/LocalDivisibility): drop restate…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16798,
+          "title": "refactor(New/Spanning/Unfolding/Link): prove rank of frame-image colu…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16796,
+          "title": "refactor(Lib/Adelic/Adeles/LocalFactors): add isIntegralUnit_det_of_m…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16794,
+          "title": "refactor(Lib/PadicComparison/Primitive/PeriodCoefficients): name functor",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16792,
+          "title": "refactor(New/Determinant/Exchange/OneSquare): add rowSumPolyVector",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16791,
+          "title": "refactor(New/Spanning/Frames/Densities): name the orbital support set",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16790,
+          "title": "refactor(Lib/GLn/SchurModule/WeylKernel): name the frame array",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16789,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): name matrixIncl",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16787,
+          "title": "refactor(Lib/ClassField/LocalDuality/CrystallineDuality): name padicP…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16783,
+          "title": "Add piMatrixRep for the representation f' ∘ s",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16771,
+          "title": "Add toL2K for the L² map of continuous functions on K",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16769,
+          "title": "Name coordinatewise reduction modulo ℓ ^ m in TateDualBound",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16768,
+          "title": "Name the vacuum matrix coefficient in VacuumSummability",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16709,
+          "title": "Add FinPlace.natCast_mem_iff_mem_below",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16707,
+          "title": "Add sumPullForm for the summed pull-back of weighted Hermitian forms",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16706,
+          "title": "Add coordIncl for the coordinate inclusion of Γ → T into Γ → ι → Bmax",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16705,
+          "title": "Name the space V ⊕ ⟨1⟩ moved to x ⊕ 1",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16701,
+          "title": "Reuse norm_lt_one_of_eq_mul_add_mul in the doubling bound",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16699,
+          "title": "Add Space.ratEmbed_inv_mul_embFin",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16698,
+          "title": "Use isHeckeFunction_basicDoubleCoset for finiteness of the Hecke indi…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16695,
+          "title": "Drop restated types on exists_mem_congruenceSubgroup_of_inner_ne_zero…",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16694,
+          "title": "Move weylGauge_add_le_max next to weylGauge_smul and use it",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 16691,
+          "title": "Use AddSubgroup.inclusion in classMap and classMap₂",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -7728,7 +7800,7 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 2,
+      "main_commits": 1,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -8221,12 +8293,6 @@
           "title": "refactor(Lib/Shimura/ComplexTheta): use the analytic zero-product theorem",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16373,
-          "title": "refactor(Lib/DiscreteSeries/Bessel): use the exponential bound for ball volume growth",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8703,16 +8769,10 @@
           "title": "refactor(Lib/Shimura/ComplexTheta): use the analytic zero-product theorem",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16373,
-          "title": "refactor(Lib/DiscreteSeries/Bessel): use the exponential bound for ball volume growth",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 37,
+      "main_commits": 36,
       "merge_commits_authored": 1,
       "privileged_events": {}
     },
@@ -9101,10 +9161,10 @@
       ],
       "prs_merged": [],
       "prs_batch_queue": [],
-      "main_commits": 5,
-      "merge_commits_authored": 1,
+      "main_commits": 1,
+      "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 277,
+        "labeled": 264,
         "unlabeled": 21,
         "merged": 3
       }
@@ -11187,7 +11247,7 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 5,
+      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -11548,24 +11608,6 @@
           "title": "refactor(Discriminants): use TauCeti lattice discriminants",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 16378,
-          "title": "refactor: drop decidable equality from position group bounds",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16376,
-          "title": "refactor(DiscreteSeries): drop unused column equality from the Fock Laplacian commutator",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16374,
-          "title": "refactor(LinearAlgebra): keep index equality local in the column lattice lemmas",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -11760,24 +11802,6 @@
           "title": "refactor: allow a zero base in the Selmer count inequality",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16378,
-          "title": "refactor: drop decidable equality from position group bounds",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16376,
-          "title": "refactor(DiscreteSeries): drop unused column equality from the Fock Laplacian commutator",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16374,
-          "title": "refactor(LinearAlgebra): keep index equality local in the column lattice lemmas",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -11919,11 +11943,11 @@
     },
     "josephch405": {
       "association": "NONE",
-      "tier": "contributor",
+      "tier": "active_contributor",
       "prs_opened": [],
       "prs_merged": [],
       "prs_batch_queue": [],
-      "main_commits": 2,
+      "main_commits": 4,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -12018,7 +12042,7 @@
     },
     "Jonathan Roy": {
       "messages": 288,
-      "reactions_received": 73,
+      "reactions_received": 74,
       "topics": {
         "New results by Alpöge and anonymous author": 3,
         "New proof in 300k lines": 209,
@@ -12729,6 +12753,12 @@
       "snippet": "@_**Joseph Richey|494829** [dijo](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643740697): ```quote Lean 4.37 port is up: RH#5768 ``` Every time I see a PR number for "
     },
     {
+      "topic": "New results by Alpöge and anonymous author",
+      "sender": "Jonathan Roy",
+      "reactions": 10,
+      "snippet": "Perhaps he's trying to close the 14M->300K gap before initial release this time."
+    },
+    {
       "topic": "New proof in 300k lines",
       "sender": "Kim Morrison",
       "reactions": 10,
@@ -12757,12 +12787,6 @@
       "sender": "David Loeffler",
       "reactions": 10,
       "snippet": "(Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
-      "sender": "Jonathan Roy",
-      "reactions": 9,
-      "snippet": "Perhaps he's trying to close the 14M->300K gap before initial release this time."
     },
     {
       "topic": "Library design discrepancies between RH/Mathlib/TauCeti",
