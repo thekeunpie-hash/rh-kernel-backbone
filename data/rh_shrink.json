@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 687,
+  "commits_measured": 688,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,13 +23,13 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "366ea194cfa4c877bf05cdc18740fa8864cd7e3a",
-    "date": "2026-12-09T07:15:29Z",
-    "subject": "Merge pull request #17281 from leanprover-community/batch/m667-on-main",
-    "pr": 17281,
+    "sha": "142190d427c10c73ea37b67b796c3243cb6cddaf",
+    "date": "2026-12-09T07:32:56Z",
+    "subject": "Merge pull request #17282 from leanprover-community/batch/m668-on-main",
+    "pr": 17282,
     "files": 809,
-    "lines": 490402,
-    "code": 298122,
+    "lines": 490401,
+    "code": 298120,
     "theorems": 19203,
     "defs": 6049,
     "imports": 4974,
@@ -38,8 +38,17 @@
     "statements": 18564
   },
   "code_left_pct": 99.99,
-  "code_removed": 38,
+  "code_removed": 40,
   "recent_changes": [
+    {
+      "sha": "142190d427c10c73ea37b67b796c3243cb6cddaf",
+      "date": "2026-12-09T07:32:56Z",
+      "subject": "Merge pull request #17282 from leanprover-community/batch/m668-on-main",
+      "pr": 17282,
+      "code": 298120,
+      "code_delta": -2,
+      "theorems_delta": 0
+    },
     {
       "sha": "366ea194cfa4c877bf05cdc18740fa8864cd7e3a",
       "date": "2026-12-09T07:15:29Z",
@@ -138,15 +147,6 @@
       "code": 297995,
       "code_delta": 78,
       "theorems_delta": 2
-    },
-    {
-      "sha": "2a0b8dc37565bfded40a0dbc15c053ce9c196b80",
-      "date": "2026-12-09T02:47:26Z",
-      "subject": "Merge pull request #17222 from leanprover-community/batch/m655-on-main",
-      "pr": 17222,
-      "code": 297917,
-      "code_delta": 11,
-      "theorems_delta": 0
     }
   ],
   "series": [
@@ -2897,6 +2897,10 @@
     [
       "2026-12-09T07:15:29Z",
       298122
+    ],
+    [
+      "2026-12-09T07:32:56Z",
+      298120
     ]
   ]
 }
