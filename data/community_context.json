@@ -1,20 +1,38 @@
 {
-  "generated_at": "2026-12-10T02:46:03Z",
+  "generated_at": "2026-12-10T03:51:24Z",
   "github": {
     "CollinYuanjieRen": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 17547,
+          "title": "refactor(Lib/ClassField): compare the reciprocity sums in the character group",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17539,
+          "title": "refactor(Lib/Shimura): use holomorphicity of the translated datum point",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17536,
+          "title": "refactor(New/Spanning): share integrability of the framed coefficient",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
           "number": 17532,
           "title": "refactor(New/Appendix): reuse the principal minor comparison",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 17524,
           "title": "refactor(Lib/Shimura): pull the Hecke scalar through the real part",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -490,27 +508,21 @@
           "title": "refactor(New/Spanning): use invertibility of the adelic isometry for injectivity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16542,
-          "title": "refactor(Lib/CM): bound the theta pullback as a section",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16540,
-          "title": "refactor(Lib/CM): use opposite points in the fourth-root identity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16532,
-          "title": "refactor(New/Spanning): share the top-floor integrand across the substitution proof",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 17532,
+          "title": "refactor(New/Appendix): reuse the principal minor comparison",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17524,
+          "title": "refactor(Lib/Shimura): pull the Hecke scalar through the real part",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 17515,
           "title": "refactor(New/UpperBound): identify the reindexed diagonal form",
@@ -966,28 +978,10 @@
           "title": "refactor(New/Spanning): use invertibility of the adelic isometry for injectivity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16542,
-          "title": "refactor(Lib/CM): bound the theta pullback as a section",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16540,
-          "title": "refactor(Lib/CM): use opposite points in the fourth-root identity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16532,
-          "title": "refactor(New/Spanning): share the top-floor integrand across the substitution proof",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 20,
+      "main_commits": 21,
       "merge_commits_authored": 1,
       "privileged_events": {}
     },
@@ -996,45 +990,99 @@
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 17546,
+          "title": "refactor(Lib/Adelic/Witt): extract infinite and finite isotropic projection helpers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17545,
+          "title": "refactor(New/Congruences/Selmer): extract slope action helper in frob_sub_one_smul_tie_eq_zero_of_selmerOnLine",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17544,
+          "title": "refactor(New/Derivatives/FormalGroup): extract low-degree coefficient bound in exists_rescale_theta_eq_pow_mul_one_add_smul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17543,
+          "title": "refactor(Lib/General/LinearAlgebra): extract double-step lift helper in lift_ofPairs",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17542,
+          "title": "refactor(Lib/General/Geometry): extract connected neighbourhood helper in exists_mem_eventually_specializes",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17541,
+          "title": "refactor(New/UpperBound/Size): extract rational points image helper in stdClassesEquivGenus",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17540,
+          "title": "refactor(New/Congruences/LocalLoss): extract admissibility helper in inClass_localLattice",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17538,
+          "title": "refactor(New/OneLift/ComparisonOperator): remove three unneeded seals in ThreeExchanges",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17537,
+          "title": "refactor(New/OneLift/FalseLifts): split BottomOfTower into three modules",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
           "number": 17531,
           "title": "refactor(Lib/ClassField/Places/DecompositionCyclotomic): extract decompGroup.isEquiv_val_comap",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 17530,
           "title": "refactor(New/Congruences/FirstOrder/EvenClasses): extract map_cyclotomicChar_pow_smul",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 17529,
           "title": "refactor(Lib/GaloisRep/Main/AttachedRepresentations): extract isOpen_ker_of_eigenvalues",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 17528,
           "title": "refactor(Lib/ClassField/Global/Chebotarev): extract exists_mem_frobeniusPrimeSet_and_prime_q",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 17527,
           "title": "refactor(Lib/Weil/Periods/RealAndFinitePoints): extract isMulRightInvariant_haar_prod_bessel",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 17526,
           "title": "refactor(Lib/General/LinearAlgebra/MatrixNormBounds): extract norm_star_dotProduct_weylGramOver_mulVec_div_le",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 17525,
           "title": "refactor(Lib/Weil/TameGaussSum): extract TameLocalChar.ker_reduction",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -3400,51 +3448,51 @@
           "title": "refactor(New/Congruences/Selmer/RootsOfUnity): extract valuation and subring bridge helpers",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16539,
-          "title": "refactor(Lib/Shimura/Transfer/WeightOccurs): extract Weyl-exponent trace and jump helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16536,
-          "title": "refactor(New/Derivatives/Sharpness/BoundAttained): extract exists_smul_eq_sum_indicatorDatum",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16535,
-          "title": "refactor(New/UpperBound/Divisibility/ValuationAtNonSplitPrimes): extract IsMarked.ω_sum_smul_heckeSplit_mem_raises",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16533,
-          "title": "refactor(New/Congruences/GaloisRepresentations/RowsFromEigensystems): extract algFormMap eigenform and parahoric-type helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16531,
-          "title": "refactor(Lib/LocalGL/SphericalChainLemma): extract HasRootChain.exists_factor_and_isRoot",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16530,
-          "title": "refactor(Lib/DiscreteSeries/Character/FormalDegree): extract exists_smul_eq_orbitalNumerator",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16528,
-          "title": "refactor(Lib/Shimura/Eigenspace): extract IsEigenQuotient.eq_zero_of_hodgeTateMaps_eigenvector",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 17531,
+          "title": "refactor(Lib/ClassField/Places/DecompositionCyclotomic): extract decompGroup.isEquiv_val_comap",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17530,
+          "title": "refactor(New/Congruences/FirstOrder/EvenClasses): extract map_cyclotomicChar_pow_smul",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17529,
+          "title": "refactor(Lib/GaloisRep/Main/AttachedRepresentations): extract isOpen_ker_of_eigenvalues",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17528,
+          "title": "refactor(Lib/ClassField/Global/Chebotarev): extract exists_mem_frobeniusPrimeSet_and_prime_q",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17527,
+          "title": "refactor(Lib/Weil/Periods/RealAndFinitePoints): extract isMulRightInvariant_haar_prod_bessel",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17526,
+          "title": "refactor(Lib/General/LinearAlgebra/MatrixNormBounds): extract norm_star_dotProduct_weylGramOver_mulVec_div_le",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17525,
+          "title": "refactor(Lib/Weil/TameGaussSum): extract TameLocalChar.ker_reduction",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 17520,
           "title": "refactor(Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors): extract principalMinor_eq_matrix_principalMinor",
@@ -5778,42 +5826,6 @@
           "title": "refactor(New/Congruences/Selmer/RootsOfUnity): extract valuation and subring bridge helpers",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16539,
-          "title": "refactor(Lib/Shimura/Transfer/WeightOccurs): extract Weyl-exponent trace and jump helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16536,
-          "title": "refactor(New/Derivatives/Sharpness/BoundAttained): extract exists_smul_eq_sum_indicatorDatum",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16533,
-          "title": "refactor(New/Congruences/GaloisRepresentations/RowsFromEigensystems): extract algFormMap eigenform and parahoric-type helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16531,
-          "title": "refactor(Lib/LocalGL/SphericalChainLemma): extract HasRootChain.exists_factor_and_isRoot",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16530,
-          "title": "refactor(Lib/DiscreteSeries/Character/FormalDegree): extract exists_smul_eq_orbitalNumerator",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16528,
-          "title": "refactor(Lib/Shimura/Eigenspace): extract IsEigenQuotient.eq_zero_of_hodgeTateMaps_eigenvector",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -5825,6 +5837,18 @@
       "association": "COLLABORATOR",
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
+        {
+          "number": 17535,
+          "title": "chore: batch m712 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17534,
+          "title": "chore: batch m711 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 17523,
           "title": "chore: batch m710 of 3 approved small PRs",
@@ -6766,27 +6790,21 @@
           "title": "chore: batch m553 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16541,
-          "title": "chore: batch m552 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16537,
-          "title": "chore: batch m551 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16529,
-          "title": "chore: batch m550 of 7 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 17535,
+          "title": "chore: batch m712 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17534,
+          "title": "chore: batch m711 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 17523,
           "title": "chore: batch m710 of 3 approved small PRs",
@@ -7716,28 +7734,10 @@
           "title": "chore: batch m553 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16541,
-          "title": "chore: batch m552 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16537,
-          "title": "chore: batch m551 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16529,
-          "title": "chore: batch m550 of 7 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 46,
+      "main_commits": 45,
       "merge_commits_authored": 0,
       "privileged_events": {
         "merged": 60,
@@ -11800,17 +11800,11 @@
     },
     "DreamingOfClouds": {
       "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
+      "tier": "contributor",
       "prs_opened": [
         {
           "number": 16577,
           "title": "refactor(New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod): extract the lattice vector from le_norm_archCoords_sub",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16538,
-          "title": "refactor(Lib/PadicHodge/Crystalline/Regularity): extract the polynomial intertwining from IsKilledBy.of_jointly_injective",
           "state": "closed",
           "batch_queue": false
         }
@@ -11819,12 +11813,6 @@
         {
           "number": 16577,
           "title": "refactor(New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod): extract the lattice vector from le_norm_archCoords_sub",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16538,
-          "title": "refactor(Lib/PadicHodge/Crystalline/Regularity): extract the polynomial intertwining from IsKilledBy.of_jointly_injective",
           "state": "closed",
           "batch_queue": false
         }
@@ -11840,7 +11828,7 @@
       "prs_opened": [],
       "prs_merged": [],
       "prs_batch_queue": [],
-      "main_commits": 5,
+      "main_commits": 4,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -12364,7 +12352,7 @@
     },
     "Joseph Richey": {
       "messages": 9,
-      "reactions_received": 9,
+      "reactions_received": 10,
       "topics": {
         "New proof in 300k lines": 6,
         "Axiom conditional ERH announcement": 3
