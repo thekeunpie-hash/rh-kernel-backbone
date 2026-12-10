@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:05:27Z",
+  "generated_at": "2026-12-10T03:20:04Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "756759ba7",
-    "commit_date": "2026-12-10T02:52:57Z",
+    "sha": "0238554e0",
+    "commit_date": "2026-12-10T03:10:31Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "lean_files": 805,
-    "total_lines": 490102,
-    "total_bytes": 30161256,
+    "total_lines": 490157,
+    "total_bytes": 30164739,
     "import_lines": 7448,
-    "declarations": 25416,
+    "declarations": 25423,
     "backward_options": 1,
     "heartbeat_options": 0,
     "files_delta_vs_v021": -174382,
-    "lines_delta_vs_v021": -16884113,
-    "open_pr_count": 401,
-    "measured_at": "2026-12-10T03:05:27Z"
+    "lines_delta_vs_v021": -16884058,
+    "open_pr_count": 395,
+    "measured_at": "2026-12-10T03:20:04Z"
   },
   "live_history": [
     {
@@ -8815,6 +8815,18 @@
       "import_lines": 7448,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-10T03:10:31Z",
+      "sha": "0238554e0",
+      "label": "main@0238554e0",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 805,
+      "total_lines": 490157,
+      "declarations": 25423,
+      "import_lines": 7448,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -9329,8 +9341,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-10T03:05:27Z",
-    "total_merged_prs": 13284,
+    "measured_at": "2026-12-10T03:20:04Z",
+    "total_merged_prs": 13293,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -9354,14 +9366,14 @@
         "merged_batch_extra": 0,
         "merged_total": 730,
         "merged_prs": [
+          17535,
           17534,
           17523,
           17522,
           17521,
           17513,
           17512,
-          17503,
-          17502
+          17503
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
@@ -9454,17 +9466,13 @@
           "ops_review": "PR area/size auto-labeling (#154, #191) & repo values (#184)"
         },
         "bio": "Repository collaborator working on PR labeling automation (#154, #191), repository values documentation (#184), and technical-debt tracking (issue #229).",
-        "merged_direct": 7,
+        "merged_direct": 3,
         "merged_batch_extra": 0,
-        "merged_total": 7,
+        "merged_total": 3,
         "merged_prs": [
           6134,
           6073,
-          5802,
-          5618,
-          5617,
-          5616,
-          5615
+          5802
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
