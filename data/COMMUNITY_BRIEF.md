@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2026-12-10T13:38:37Z)
+# Community Context Brief (Auto-generated 2026-12-10T14:44:26Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:59, labeled:28], merged PRs=153 (#17570, #17566, #17553, #17550, #17549, #17535, #17534, #17523), main commits=44
