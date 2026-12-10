@@ -1,8 +1,8 @@
-# Community Context Brief (Auto-generated 2026-12-10T10:28:40Z)
+# Community Context Brief (Auto-generated 2026-12-10T11:25:29Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:60, labeled:28], merged PRs=157 (#17570, #17566, #17553, #17550, #17549, #17535, #17534, #17523), main commits=44
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:245, merged:7, unlabeled:3], merged PRs=7 (#17479, #17448, #17445, #17392, #17231, #17230, #16623), main commits=16
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:244, merged:7, unlabeled:3], merged PRs=7 (#17479, #17448, #17445, #17392, #17231, #17230, #16623), main commits=16
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
@@ -38,7 +38,7 @@
 - **Snir Broshi**: 16 msgs, 12 reactions
 - **Felix Pernegger**: 4 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
-- **Thomas Murrills**: 23 msgs, 10 reactions
+- **Thomas Murrills**: 22 msgs, 10 reactions
 - **Joseph Richey**: 9 msgs, 10 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
 - **William Knapp-Cravens**: 1 msgs, 10 reactions
