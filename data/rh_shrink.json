@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 739,
+  "commits_measured": 740,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,13 +23,13 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "144b47626e92af5d74f1258567697081f2e21bbb",
-    "date": "2026-12-10T04:15:32Z",
-    "subject": "Merge pull request #17550 from leanprover-community/batch/m714-on-main",
-    "pr": 17550,
+    "sha": "86c24787412c517942b2d61d5080b37cb591c70f",
+    "date": "2026-12-10T04:32:33Z",
+    "subject": "Merge pull request #17553 from leanprover-community/batch/m715-on-main",
+    "pr": 17553,
     "files": 807,
-    "lines": 490279,
-    "code": 298162,
+    "lines": 490274,
+    "code": 298157,
     "theorems": 19312,
     "defs": 5990,
     "imports": 4977,
@@ -38,8 +38,17 @@
     "statements": 18673
   },
   "code_left_pct": 100.0,
-  "code_removed": -2,
+  "code_removed": 3,
   "recent_changes": [
+    {
+      "sha": "86c24787412c517942b2d61d5080b37cb591c70f",
+      "date": "2026-12-10T04:32:33Z",
+      "subject": "Merge pull request #17553 from leanprover-community/batch/m715-on-main",
+      "pr": 17553,
+      "code": 298157,
+      "code_delta": -5,
+      "theorems_delta": 0
+    },
     {
       "sha": "144b47626e92af5d74f1258567697081f2e21bbb",
       "date": "2026-12-10T04:15:32Z",
@@ -138,15 +147,6 @@
       "code": 297986,
       "code_delta": 10,
       "theorems_delta": 3
-    },
-    {
-      "sha": "3dc242668aeb2144ac823049e4a203c4cd8f556c",
-      "date": "2026-12-09T23:47:10Z",
-      "subject": "Merge pull request #17501 from leanprover-community/batch/m703-on-main",
-      "pr": 17501,
-      "code": 297976,
-      "code_delta": -4,
-      "theorems_delta": 0
     }
   ],
   "series": [
@@ -3105,6 +3105,10 @@
     [
       "2026-12-10T04:15:32Z",
       298162
+    ],
+    [
+      "2026-12-10T04:32:33Z",
+      298157
     ]
   ]
 }
