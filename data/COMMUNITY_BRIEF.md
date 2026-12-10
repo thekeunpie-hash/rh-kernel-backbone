@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2026-12-10T17:08:11Z)
+# Community Context Brief (Auto-generated 2026-12-10T18:11:30Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:59, labeled:28], merged PRs=151 (#17570, #17566, #17553, #17550, #17549, #17535, #17534, #17523), main commits=44
@@ -9,8 +9,8 @@
 
 ## 2. Active Contributors (GitHub)
 - **alkor2000** (`CONTRIBUTOR`): merged=375 [#17558, #17557, #17556, #17555, #17554], batch_queue=0 [], opened=390
-- **gathre** (`CONTRIBUTOR`): merged=135 [#17433, #17432, #17431, #17430, #17429], batch_queue=0 [], opened=167
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=78 [#17565, #17559, #17552, #17548, #17547], batch_queue=0 [], opened=100
+- **gathre** (`CONTRIBUTOR`): merged=132 [#17433, #17432, #17431, #17430, #17429], batch_queue=0 [], opened=164
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=78 [#17565, #17559, #17552, #17548, #17547], batch_queue=0 [], opened=103
 - **jr721721** (`NONE`): merged=54 [#17395, #17388, #17386, #17384, #17372], batch_queue=0 [], opened=64
 - **raidwaleed** (`CONTRIBUTOR`): merged=28 [#16928, #16927, #16926, #16925, #16924], batch_queue=0 [], opened=30
 - **gmberton** (`CONTRIBUTOR`): merged=11 [#17469, #16854, #16853, #16852, #16851], batch_queue=0 [], opened=27
