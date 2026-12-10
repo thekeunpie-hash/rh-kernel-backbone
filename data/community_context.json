@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-12-10T22:29:51Z",
+  "generated_at": "2026-12-10T23:33:11Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 17673,
+          "title": "refactor(GreenbergWiles): include exponent zero in the cocycle bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17672,
+          "title": "refactor(GoodReduction): derive the isogeny scale's nonvanishing",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17671,
+          "title": "refactor(Landherr): derive self-adjointness of the Gram sign",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17670,
+          "title": "refactor(PolynomialVectors): keep index equality local to Fock commutators",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17668,
+          "title": "refactor: keep index equality local to the row-shear proof",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 17667,
           "title": "refactor: drop row decidable equality from oscillator commutation",
@@ -70,12 +100,6 @@
           "title": "refactor(TameCharts): drop nonzero premise from the root-fixing lemma",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16662,
-          "title": "refactor(GlobalSieve): drop DecidableEq from a private sum bound",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -114,12 +138,6 @@
           "title": "refactor(TameCharts): drop nonzero premise from the root-fixing lemma",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16662,
-          "title": "refactor(GlobalSieve): drop DecidableEq from a private sum bound",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -131,6 +149,12 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 17669,
+          "title": "chore(Lib/Adelic/Hecke/ClassSums): remove the unused sum_mul_out",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 17666,
           "title": "doc(README): update the file and line counts in the layout section",
@@ -1579,7 +1603,7 @@
         },
         {
           "number": 17511,
-          "title": "ci(literature-links): publish main's citations to a branch after each push",
+          "title": "chore(literature-links): keep no exported copy of the citations",
           "state": "open",
           "batch_queue": false
         },
@@ -1674,9 +1698,9 @@
       "main_commits": 18,
       "merge_commits_authored": 4,
       "privileged_events": {
+        "unlabeled": 4,
         "merged": 8,
-        "labeled": 230,
-        "unlabeled": 3
+        "labeled": 229
       }
     },
     "maaz7409": {
@@ -6368,24 +6392,6 @@
           "title": "refactor(Lib/General/NumberTheory/LatticeCovolumes): extract adelic box count and volume helpers",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16667,
-          "title": "refactor(Lib/PadicComparison/HodgeTate/PeriodMap): extract semilinearity and Frobenius-fixed twist helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16665,
-          "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): extract coeffCompBijective_counitCoeff_toCrysPoints",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16663,
-          "title": "refactor(Lib/Shimura/IntegralModel/UniversalFamily): extract valuation-ring case helpers from mem_map_span_of_periodic",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8566,24 +8572,6 @@
           "title": "refactor(Lib/General/NumberTheory/LatticeCovolumes): extract adelic box count and volume helpers",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16667,
-          "title": "refactor(Lib/PadicComparison/HodgeTate/PeriodMap): extract semilinearity and Frobenius-fixed twist helpers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16665,
-          "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): extract coeffCompBijective_counitCoeff_toCrysPoints",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16663,
-          "title": "refactor(Lib/Shimura/IntegralModel/UniversalFamily): extract valuation-ring case helpers from mem_map_span_of_periodic",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -9482,12 +9470,6 @@
           "title": "chore: batch m569 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16666,
-          "title": "chore: batch m568 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -10366,12 +10348,6 @@
           "title": "chore: batch m569 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16666,
-          "title": "chore: batch m568 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -11230,17 +11206,11 @@
     },
     "roeehacohen": {
       "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
+      "tier": "contributor",
       "prs_opened": [
         {
           "number": 16708,
           "title": "perf: use explicit exponent bounds in the one-sided estimate",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16664,
-          "title": "perf: use divisibility transitivity in the one-sided bound",
           "state": "closed",
           "batch_queue": false
         }
@@ -11249,12 +11219,6 @@
         {
           "number": 16708,
           "title": "perf: use explicit exponent bounds in the one-sided estimate",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16664,
-          "title": "perf: use divisibility transitivity in the one-sided bound",
           "state": "closed",
           "batch_queue": false
         }
