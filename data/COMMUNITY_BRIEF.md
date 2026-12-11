@@ -1,23 +1,24 @@
-# Community Context Brief (Auto-generated 2026-12-11T21:37:38Z)
+# Community Context Brief (Auto-generated 2026-12-11T22:40:01Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:39, merged:25], merged PRs=102 (#17963, #17959, #17570, #17566, #17553, #17550, #17549, #17535), main commits=37
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:215, merged:7, unlabeled:4], merged PRs=10 (#17725, #17677, #17645, #17511, #17479, #17448, #17445, #17392), main commits=24
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:22, merged:11], merged PRs=105 (#17972, #17969, #17966, #17963, #17959, #17570, #17566, #17553), main commits=23
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:209, merged:4, unlabeled:1], merged PRs=10 (#17725, #17677, #17645, #17511, #17479, #17448, #17445, #17392), main commits=8
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
 - **alkor2000** (`CONTRIBUTOR`): merged=259 [#17578, #17575, #17574, #17558, #17557], batch_queue=0 [], opened=270
-- **gathre** (`CONTRIBUTOR`): merged=111 [#17433, #17432, #17431, #17430, #17429], batch_queue=0 [], opened=182
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=78 [#17648, #17647, #17646, #17644, #17642], batch_queue=0 [], opened=179
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=130 [#17894, #17886, #17885, #17861, #17856], batch_queue=0 [], opened=178
+- **gathre** (`CONTRIBUTOR`): merged=104 [#17433, #17432, #17431, #17430, #17429], batch_queue=0 [], opened=175
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=33 [#17820, #17818, #17816, #17814, #17809], batch_queue=0 [], opened=135
+- **TulaltinKerman** (`CONTRIBUTOR`): merged=22 [#17890, #17883, #17880, #17799, #17765], batch_queue=0 [], opened=50
 - **jr721721** (`NONE`): merged=10 [#17639, #17395, #17388, #17386, #17384], batch_queue=0 [], opened=11
+- **YalinMertDurmaz** (`CONTRIBUTOR`): merged=7 [#17669, #17666, #17665, #17489, #17454], batch_queue=0 [], opened=11
 - **tarasdanty-glitch** (`CONTRIBUTOR`): merged=7 [#17250, #17249, #17228, #17216, #17213], batch_queue=0 [], opened=9
-- **TulaltinKerman** (`CONTRIBUTOR`): merged=5 [#17649, #17632, #17627, #17595, #17165], batch_queue=0 [], opened=50
-- **YalinMertDurmaz** (`CONTRIBUTOR`): merged=4 [#17489, #17454, #17444, #17390], batch_queue=0 [], opened=11
+- **gmberton** (`CONTRIBUTOR`): merged=4 [#17792, #17791, #17786, #17469], batch_queue=0 [], opened=29
+- **Grativy6** (`CONTRIBUTOR`): merged=3 [#17710, #17701, #17125], batch_queue=0 [], opened=6
 - **314857493** (`CONTRIBUTOR`): merged=2 [#17283, #16986], batch_queue=0 [], opened=2
-- **gmberton** (`CONTRIBUTOR`): merged=1 [#17469], batch_queue=0 [], opened=29
-- **Grativy6** (`CONTRIBUTOR`): merged=1 [#17125], batch_queue=0 [], opened=6
 - **maaz7409** (`CONTRIBUTOR`): merged=1 [#17352], batch_queue=0 [], opened=3
 
 ## 3. Most Active Zulip Participants (RH Threads)
@@ -58,8 +59,8 @@
 - [New proof in 300k lines] **Kim Morrison** (rx:12): We're on v4.37.0-rc1 now
 - [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:11): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂
 - [New proof in 300k lines] **Violeta Hernández** (rx:11): @_**Joseph Richey|494829** [dijo](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643740697): ```quote Lean 4.37 port is up: RH#5768 ``` Every time I see a PR number for 
-- [New results by Alpöge and anonymous author] **William Knapp-Cravens** (rx:10): Well folks, math was fun while it lasted
 - [New results by Alpöge and anonymous author] **Jonathan Roy** (rx:10): Perhaps he's trying to close the 14M->300K gap before initial release this time.
+- [New results by Alpöge and anonymous author] **William Knapp-Cravens** (rx:10): Well folks, math was fun while it lasted
 - [New proof in 300k lines] **Kim Morrison** (rx:10): @_**Luke B|1243347** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643866599): ```quote as is how quickly Tau Ceti manages merges ```  It's only the last 48 hour
 - [New proof in 300k lines] **Riccardo Brasca** (rx:10): Anyway please don't start a fight mathlib vs Tau Ceti here.
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
