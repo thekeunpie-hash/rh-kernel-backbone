@@ -1,25 +1,26 @@
-# Community Context Brief (Auto-generated 2026-12-11T22:40:01Z)
+# Community Context Brief (Auto-generated 2026-12-11T23:41:36Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:22, merged:11], merged PRs=105 (#17972, #17969, #17966, #17963, #17959, #17570, #17566, #17553), main commits=23
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:209, merged:4, unlabeled:1], merged PRs=10 (#17725, #17677, #17645, #17511, #17479, #17448, #17445, #17392), main commits=8
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:22, merged:9], merged PRs=107 (#17987, #17982, #17977, #17975, #17972, #17969, #17966, #17963), main commits=9
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:240, merged:4, unlabeled:1], merged PRs=10 (#17725, #17677, #17645, #17511, #17479, #17448, #17445, #17392), main commits=17
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=259 [#17578, #17575, #17574, #17558, #17557], batch_queue=0 [], opened=270
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=130 [#17894, #17886, #17885, #17861, #17856], batch_queue=0 [], opened=178
-- **gathre** (`CONTRIBUTOR`): merged=104 [#17433, #17432, #17431, #17430, #17429], batch_queue=0 [], opened=175
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=33 [#17820, #17818, #17816, #17814, #17809], batch_queue=0 [], opened=135
-- **TulaltinKerman** (`CONTRIBUTOR`): merged=22 [#17890, #17883, #17880, #17799, #17765], batch_queue=0 [], opened=50
-- **jr721721** (`NONE`): merged=10 [#17639, #17395, #17388, #17386, #17384], batch_queue=0 [], opened=11
+- **alkor2000** (`CONTRIBUTOR`): merged=255 [#17584, #17582, #17578, #17575, #17574], batch_queue=0 [], opened=264
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=163 [#17961, #17951, #17947, #17944, #17941], batch_queue=0 [], opened=180
+- **gathre** (`CONTRIBUTOR`): merged=99 [#17597, #17433, #17432, #17431, #17430], batch_queue=0 [], opened=169
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=57 [#17971, #17964, #17955, #17942, #17926], batch_queue=0 [], opened=143
+- **TulaltinKerman** (`CONTRIBUTOR`): merged=25 [#17932, #17919, #17910, #17890, #17883], batch_queue=0 [], opened=50
+- **jr721721** (`NONE`): merged=11 [#17948, #17639, #17395, #17388, #17386], batch_queue=0 [], opened=11
+- **gmberton** (`CONTRIBUTOR`): merged=7 [#17792, #17791, #17789, #17788, #17787], batch_queue=0 [], opened=29
 - **YalinMertDurmaz** (`CONTRIBUTOR`): merged=7 [#17669, #17666, #17665, #17489, #17454], batch_queue=0 [], opened=11
 - **tarasdanty-glitch** (`CONTRIBUTOR`): merged=7 [#17250, #17249, #17228, #17216, #17213], batch_queue=0 [], opened=9
-- **gmberton** (`CONTRIBUTOR`): merged=4 [#17792, #17791, #17786, #17469], batch_queue=0 [], opened=29
-- **Grativy6** (`CONTRIBUTOR`): merged=3 [#17710, #17701, #17125], batch_queue=0 [], opened=6
+- **Grativy6** (`CONTRIBUTOR`): merged=4 [#17965, #17710, #17701, #17125], batch_queue=0 [], opened=6
 - **314857493** (`CONTRIBUTOR`): merged=2 [#17283, #16986], batch_queue=0 [], opened=2
 - **maaz7409** (`CONTRIBUTOR`): merged=1 [#17352], batch_queue=0 [], opened=3
+- **EricHe98** (`CONTRIBUTOR`): merged=1 [#17953], batch_queue=0 [], opened=2
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 55 msgs, 104 reactions
