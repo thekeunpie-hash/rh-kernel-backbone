@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-11T18:26:28Z",
+  "generated_at": "2026-12-11T19:32:47Z",
   "github": {
     "CollinYuanjieRen": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 17946,
+          "title": "refactor(FormalGroup): bound the leading term by the two recursion estimates",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17944,
+          "title": "refactor(RemainingTerms): compute Hermitian nullities from matrix ranks",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17941,
+          "title": "refactor(FirstOrder): share the torsion calculation for injective linear maps",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17939,
+          "title": "refactor(GaloisRepresentations): use naturality of determinant and trace for lattices",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17937,
+          "title": "refactor(TraceFormula): share the column lift and use the GL action on residue vectors",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17935,
+          "title": "refactor(LocalLoss): factor the CM sign through the letter map",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 17933,
           "title": "refactor(ElementaryDivisors): compare the images of the Smith factors directly",
@@ -1030,18 +1066,6 @@
           "title": "refactor(Lib/DiscreteSeries): reuse the Weyl numerator exponent in the dimension formula",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16941,
-          "title": "refactor(Lib/Adelic): share the Hermitian pairing in archimedean coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16929,
-          "title": "refactor(Lib/Shimura/GoodReduction): reuse the shift-bound doubling theorem",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1392,18 +1416,6 @@
           "title": "refactor(Lib/DiscreteSeries): reuse the Weyl numerator exponent in the dimension formula",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16941,
-          "title": "refactor(Lib/Adelic): share the Hermitian pairing in archimedean coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16929,
-          "title": "refactor(Lib/Shimura/GoodReduction): reuse the shift-bound doubling theorem",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1411,322 +1423,52 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "TulaltinKerman": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 17932,
-          "title": "refactor(Lib): share Taylor rescaling under multiplication",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17923,
-          "title": "refactor(Lib): share the multiplication identity for rescaled uniformisation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17919,
-          "title": "refactor(Lib): exhibit the conjugate pair over each infinite place",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17910,
-          "title": "refactor(Lib): map the generic determinant under renaming",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17890,
-          "title": "refactor(Adelic): share the unweighted class sum at free level",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17883,
-          "title": "refactor(Spanning): use finite monotonicity to climb flags",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17880,
-          "title": "refactor(DiscreteSeries): separate diagonal inversion from conjugation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17799,
-          "title": "refactor(Shintani): compare the spans of genuine characters",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17765,
-          "title": "refactor(Bruhat): reuse affine substitution for radial integrals",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17759,
-          "title": "refactor(Shimura): reuse Tau Ceti theta-norm positivity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17758,
-          "title": "refactor(LinearAlgebra): reflect the stabilizer index product",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17744,
-          "title": "refactor(Groups): reuse block unitriangular conjugation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17743,
-          "title": "refactor(Analysis): share the Fourier integration-by-parts amplitude",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17730,
-          "title": "refactor(Analysis): reuse Tau Ceti Taylor-series uniqueness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17729,
-          "title": "refactor(NumberTheory): reuse growth bound for residue fields",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17721,
-          "title": "refactor(Analytic): isolate Newman's reference-line bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17720,
-          "title": "refactor(Geometry): separate minimal prime extension from the height bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17719,
-          "title": "refactor(ClassField): separate local and global norm compatibility",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17716,
-          "title": "refactor(Geometry): use tensor-product extensionality in chart products",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17715,
-          "title": "refactor(DiscreteSeries): share determinant nonvanishing in weight minors",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17714,
-          "title": "refactor(Patching): separate coefficient agreement from the leading term",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17712,
-          "title": "refactor(Cohomology): share the linear-equation encoding for divisibility",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17707,
-          "title": "refactor(NumberTheory): use unit exclusion for the conjugation witness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17684,
-          "title": "refactor(Cohomology): name the degree-zero sections of perfect charts",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17683,
-          "title": "refactor(DiscreteSeries): share the Fourier block-chart injectivity proof",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17682,
-          "title": "refactor(Padic): use valuation laws for normalized length",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17656,
-          "title": "refactor(ClassField/Places): use Tau Ceti's prime of an embedding",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17651,
-          "title": "refactor(DiscreteSeries): share the complex transvection normalization",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17649,
-          "title": "refactor(Cohomology): name the tangent determinant normalization",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17632,
-          "title": "refactor(Adic): use the telescope identities for shift difference",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17628,
-          "title": "refactor(Cohomology): use étale chart membership in diagonal proofs",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17627,
-          "title": "refactor(Analytic): reuse the multiplicative Haar integral formula",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17595,
-          "title": "refactor(Analytic): share the quadratic-twist Möbius coefficient bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17594,
-          "title": "refactor(Algebra): reuse Tau Ceti's quotient-length identities",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17593,
-          "title": "refactor(Geometry): reuse the product section for a frame quotient",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17572,
-          "title": "refactor(QuadField): apply the supplement at two directly",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17569,
-          "title": "refactor(Cohomology): streamline associated test-ring comparability",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17568,
-          "title": "refactor(DiscreteSeries/Bessel): use the frame-entry lemma directly",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17564,
-          "title": "refactor(GaloisRep): infer adjoin-root generator facts directly",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17563,
-          "title": "refactor(NumberTheory): reuse Tau Ceti coefficient-ring lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17562,
-          "title": "refactor(Cohomology): infer projective-space witnesses",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17561,
-          "title": "refactor(Theta): simplify layer matching proofs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17560,
-          "title": "refactor(Patching): reuse Tau Ceti's norm factorization lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17346,
-          "title": "refactor(GaloisRep): reuse Tau Ceti's tame Hilbert 90 lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17345,
-          "title": "refactor(CM): reuse Tau Ceti's Weierstrass product lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17341,
-          "title": "refactor(New/Spanning): reuse Tau Ceti's sieve bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17329,
-          "title": "refactor(Adelic): reuse Tau Ceti's subgroup splitting theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17166,
-          "title": "refactor(New/Derivatives/Divisibility): use Tau Ceti's p-adic normal form",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 17165,
-          "title": "refactor(New/Spanning/Frames): simplify the finite gauge construction and its use",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 17165,
-          "title": "refactor(New/Spanning/Frames): simplify the finite gauge construction and its use",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "contributor",
       "prs_opened": [
+        {
+          "number": 17945,
+          "title": "refactor: drop algebraic closure for common eigenvectors with prescribed eigenvalues",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17943,
+          "title": "refactor(BlockEmbeddings): extend stabilizer index formulas to infinite fields",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17942,
+          "title": "refactor(LineBundles): derive open membership in affine-line gluing",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17940,
+          "title": "refactor(LineBundles): recover domain membership from section values",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17938,
+          "title": "refactor(HaarModulus): relax hypotheses on restricted pushforwards",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17936,
+          "title": "refactor(HaarModulus): relax topology assumptions on Haar indices",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17934,
+          "title": "refactor(HaarModulus): derive measurability for Haar scaling",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 17931,
           "title": "refactor(MatricesNearIdentity): allow incomplete algebras in interval commutation",
@@ -2401,6 +2143,318 @@
         }
       ],
       "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "TulaltinKerman": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 17932,
+          "title": "refactor(Lib): share Taylor rescaling under multiplication",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17923,
+          "title": "refactor(Lib): share the multiplication identity for rescaled uniformisation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17919,
+          "title": "refactor(Lib): exhibit the conjugate pair over each infinite place",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17910,
+          "title": "refactor(Lib): map the generic determinant under renaming",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17890,
+          "title": "refactor(Adelic): share the unweighted class sum at free level",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17883,
+          "title": "refactor(Spanning): use finite monotonicity to climb flags",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17880,
+          "title": "refactor(DiscreteSeries): separate diagonal inversion from conjugation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17799,
+          "title": "refactor(Shintani): compare the spans of genuine characters",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17765,
+          "title": "refactor(Bruhat): reuse affine substitution for radial integrals",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17759,
+          "title": "refactor(Shimura): reuse Tau Ceti theta-norm positivity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17758,
+          "title": "refactor(LinearAlgebra): reflect the stabilizer index product",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17744,
+          "title": "refactor(Groups): reuse block unitriangular conjugation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17743,
+          "title": "refactor(Analysis): share the Fourier integration-by-parts amplitude",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17730,
+          "title": "refactor(Analysis): reuse Tau Ceti Taylor-series uniqueness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17729,
+          "title": "refactor(NumberTheory): reuse growth bound for residue fields",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17721,
+          "title": "refactor(Analytic): isolate Newman's reference-line bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17720,
+          "title": "refactor(Geometry): separate minimal prime extension from the height bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17719,
+          "title": "refactor(ClassField): separate local and global norm compatibility",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17716,
+          "title": "refactor(Geometry): use tensor-product extensionality in chart products",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17715,
+          "title": "refactor(DiscreteSeries): share determinant nonvanishing in weight minors",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17714,
+          "title": "refactor(Patching): separate coefficient agreement from the leading term",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17712,
+          "title": "refactor(Cohomology): share the linear-equation encoding for divisibility",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17707,
+          "title": "refactor(NumberTheory): use unit exclusion for the conjugation witness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17684,
+          "title": "refactor(Cohomology): name the degree-zero sections of perfect charts",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17683,
+          "title": "refactor(DiscreteSeries): share the Fourier block-chart injectivity proof",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17682,
+          "title": "refactor(Padic): use valuation laws for normalized length",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17656,
+          "title": "refactor(ClassField/Places): use Tau Ceti's prime of an embedding",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17651,
+          "title": "refactor(DiscreteSeries): share the complex transvection normalization",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17649,
+          "title": "refactor(Cohomology): name the tangent determinant normalization",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17632,
+          "title": "refactor(Adic): use the telescope identities for shift difference",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17628,
+          "title": "refactor(Cohomology): use étale chart membership in diagonal proofs",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17627,
+          "title": "refactor(Analytic): reuse the multiplicative Haar integral formula",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17595,
+          "title": "refactor(Analytic): share the quadratic-twist Möbius coefficient bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17594,
+          "title": "refactor(Algebra): reuse Tau Ceti's quotient-length identities",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17593,
+          "title": "refactor(Geometry): reuse the product section for a frame quotient",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17572,
+          "title": "refactor(QuadField): apply the supplement at two directly",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17569,
+          "title": "refactor(Cohomology): streamline associated test-ring comparability",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17568,
+          "title": "refactor(DiscreteSeries/Bessel): use the frame-entry lemma directly",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17564,
+          "title": "refactor(GaloisRep): infer adjoin-root generator facts directly",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17563,
+          "title": "refactor(NumberTheory): reuse Tau Ceti coefficient-ring lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17562,
+          "title": "refactor(Cohomology): infer projective-space witnesses",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17561,
+          "title": "refactor(Theta): simplify layer matching proofs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 17560,
+          "title": "refactor(Patching): reuse Tau Ceti's norm factorization lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17346,
+          "title": "refactor(GaloisRep): reuse Tau Ceti's tame Hilbert 90 lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17345,
+          "title": "refactor(CM): reuse Tau Ceti's Weierstrass product lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17341,
+          "title": "refactor(New/Spanning): reuse Tau Ceti's sieve bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17329,
+          "title": "refactor(Adelic): reuse Tau Ceti's subgroup splitting theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17166,
+          "title": "refactor(New/Derivatives/Divisibility): use Tau Ceti's p-adic normal form",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 17165,
+          "title": "refactor(New/Spanning/Frames): simplify the finite gauge construction and its use",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 17165,
+          "title": "refactor(New/Spanning/Frames): simplify the finite gauge construction and its use",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
       "prs_batch_queue": [],
       "main_commits": 0,
       "merge_commits_authored": 0,
@@ -4613,7 +4667,7 @@
       "merge_commits_authored": 4,
       "privileged_events": {
         "merged": 11,
-        "labeled": 183,
+        "labeled": 179,
         "unlabeled": 4
       }
     },
@@ -4769,7 +4823,7 @@
     },
     "maaz7409": {
       "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
+      "tier": "contributor",
       "prs_opened": [
         {
           "number": 17640,
@@ -4788,24 +4842,12 @@
           "title": "chore: drop two unused instance arguments",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16933,
-          "title": "chore: drop unused instance arguments",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
         {
           "number": 17352,
           "title": "chore: drop two unused instance arguments",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16933,
-          "title": "chore: drop unused instance arguments",
           "state": "closed",
           "batch_queue": false
         }
@@ -6672,48 +6714,6 @@
           "title": "refactor(Lib/Weil/Periods/Unfolding): extract not_survives_of_notMem_agreeingTranslates",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16939,
-          "title": "refactor(Lib/DiscreteSeries/Haar/GramPolar): extract ae_isUnit_mul_add_of_mem",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16938,
-          "title": "refactor(Lib/ClassField/HeckeCharacter/AlgebraicValues): extract norm_adeleExtension_locIdele_of_valuation_eq_p",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16937,
-          "title": "doc(Lib/Shimura/ThetaGroup): state iff explicitly in exists_translationLift_iff_picClass_eq_pull",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16936,
-          "title": "doc(New/Spanning/SecondMoment/FewTranslates): state both directions of isNearIsometry_iff_frobenius",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16935,
-          "title": "refactor(New/Spanning/Frames/Levels): extract lintegral_div_mconv_avg_mul_eq",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16932,
-          "title": "doc(New/Spanning/MainTerm/BadTypes): state full claims in helper docstrings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16931,
-          "title": "refactor(Lib/Weil/Periods/BesselIntegral): extract agreesWithStringMap_mul",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8276,48 +8276,6 @@
           "title": "refactor(Lib/Weil/Periods/Unfolding): extract not_survives_of_notMem_agreeingTranslates",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16939,
-          "title": "refactor(Lib/DiscreteSeries/Haar/GramPolar): extract ae_isUnit_mul_add_of_mem",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16938,
-          "title": "refactor(Lib/ClassField/HeckeCharacter/AlgebraicValues): extract norm_adeleExtension_locIdele_of_valuation_eq_p",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16937,
-          "title": "doc(Lib/Shimura/ThetaGroup): state iff explicitly in exists_translationLift_iff_picClass_eq_pull",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16936,
-          "title": "doc(New/Spanning/SecondMoment/FewTranslates): state both directions of isNearIsometry_iff_frobenius",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16935,
-          "title": "refactor(New/Spanning/Frames/Levels): extract lintegral_div_mconv_avg_mul_eq",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16932,
-          "title": "doc(New/Spanning/MainTerm/BadTypes): state full claims in helper docstrings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16931,
-          "title": "refactor(Lib/Weil/Periods/BesselIntegral): extract agreesWithStringMap_mul",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8940,24 +8898,6 @@
           "title": "chore: batch m614 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16940,
-          "title": "chore: batch m613 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16934,
-          "title": "chore: batch m612 of 16 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16930,
-          "title": "chore: batch m611 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9566,31 +9506,13 @@
           "title": "chore: batch m614 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 16940,
-          "title": "chore: batch m613 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16934,
-          "title": "chore: batch m612 of 16 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 16930,
-          "title": "chore: batch m611 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 43,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 46,
+        "labeled": 45,
         "merged": 40
       }
     },
