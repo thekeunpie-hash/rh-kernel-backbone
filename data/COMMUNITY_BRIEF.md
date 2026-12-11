@@ -1,21 +1,21 @@
-# Community Context Brief (Auto-generated 2026-12-11T19:32:47Z)
+# Community Context Brief (Auto-generated 2026-12-11T20:35:11Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:45, merged:40], merged PRs=101 (#17570, #17566, #17553, #17550, #17549, #17535, #17534, #17523), main commits=43
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:179, merged:11, unlabeled:4], merged PRs=10 (#17725, #17677, #17645, #17511, #17479, #17448, #17445, #17392), main commits=24
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:45, merged:39], merged PRs=101 (#17570, #17566, #17553, #17550, #17549, #17535, #17534, #17523), main commits=43
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:175, merged:11, unlabeled:4], merged PRs=10 (#17725, #17677, #17645, #17511, #17479, #17448, #17445, #17392), main commits=24
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=260 [#17558, #17557, #17556, #17555, #17554], batch_queue=0 [], opened=274
+- **alkor2000** (`CONTRIBUTOR`): merged=258 [#17558, #17557, #17556, #17555, #17554], batch_queue=0 [], opened=272
 - **gathre** (`CONTRIBUTOR`): merged=118 [#17433, #17432, #17431, #17430, #17429], batch_queue=0 [], opened=189
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=58 [#17565, #17559, #17552, #17548, #17547], batch_queue=0 [], opened=177
-- **jr721721** (`NONE`): merged=15 [#17395, #17388, #17386, #17384, #17372], batch_queue=0 [], opened=18
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=57 [#17565, #17559, #17552, #17548, #17547], batch_queue=0 [], opened=178
+- **jr721721** (`NONE`): merged=9 [#17395, #17388, #17386, #17384, #17372], batch_queue=0 [], opened=11
 - **tarasdanty-glitch** (`CONTRIBUTOR`): merged=7 [#17250, #17249, #17228, #17216, #17213], batch_queue=0 [], opened=9
 - **YalinMertDurmaz** (`CONTRIBUTOR`): merged=4 [#17489, #17454, #17444, #17390], batch_queue=0 [], opened=11
 - **314857493** (`CONTRIBUTOR`): merged=2 [#17283, #16986], batch_queue=0 [], opened=2
-- **TulaltinKerman** (`CONTRIBUTOR`): merged=1 [#17165], batch_queue=0 [], opened=49
+- **TulaltinKerman** (`CONTRIBUTOR`): merged=1 [#17165], batch_queue=0 [], opened=50
 - **gmberton** (`CONTRIBUTOR`): merged=1 [#17469], batch_queue=0 [], opened=29
 - **Grativy6** (`CONTRIBUTOR`): merged=1 [#17125], batch_queue=0 [], opened=5
 - **maaz7409** (`CONTRIBUTOR`): merged=1 [#17352], batch_queue=0 [], opened=3
@@ -45,7 +45,7 @@
 - **Ian Shillito**: 3 msgs, 8 reactions
 - **Marc Huisinga**: 2 msgs, 8 reactions
 - **Barinder S Banwait**: 6 msgs, 7 reactions
-- **Devin Watson**: 4 msgs, 7 reactions
+- **Mark MacDougal**: 4 msgs, 7 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:25): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
