@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 756,
+  "commits_measured": 757,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,23 +23,32 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "63371893f4c8d43a776041e5a17f1867e2cbdcb4",
-    "date": "2026-12-11T23:55:52Z",
-    "subject": "Merge pull request #17994 from leanprover-community/batch/m728-on-main",
-    "pr": 17994,
+    "sha": "bdef280786dc3c49130d70a8d5c1e5fa423856ac",
+    "date": "2026-12-12T00:13:50Z",
+    "subject": "Merge pull request #18001 from leanprover-community/batch/m729-on-main",
+    "pr": 18001,
     "files": 810,
-    "lines": 490027,
-    "code": 297815,
-    "theorems": 19341,
-    "defs": 5989,
-    "imports": 5008,
+    "lines": 489893,
+    "code": 297730,
+    "theorems": 19336,
+    "defs": 5991,
+    "imports": 5009,
     "heartbeats": 0,
     "repeats": 64,
-    "statements": 18702
+    "statements": 18698
   },
-  "code_left_pct": 99.88,
-  "code_removed": 345,
+  "code_left_pct": 99.86,
+  "code_removed": 430,
   "recent_changes": [
+    {
+      "sha": "bdef280786dc3c49130d70a8d5c1e5fa423856ac",
+      "date": "2026-12-12T00:13:50Z",
+      "subject": "Merge pull request #18001 from leanprover-community/batch/m729-on-main",
+      "pr": 18001,
+      "code": 297730,
+      "code_delta": -85,
+      "theorems_delta": -5
+    },
     {
       "sha": "63371893f4c8d43a776041e5a17f1867e2cbdcb4",
       "date": "2026-12-11T23:55:52Z",
@@ -138,15 +147,6 @@
       "code": 298177,
       "code_delta": 20,
       "theorems_delta": 5
-    },
-    {
-      "sha": "86c24787412c517942b2d61d5080b37cb591c70f",
-      "date": "2026-12-10T04:32:33Z",
-      "subject": "Merge pull request #17553 from leanprover-community/batch/m715-on-main",
-      "pr": 17553,
-      "code": 298157,
-      "code_delta": -5,
-      "theorems_delta": 0
     }
   ],
   "series": [
@@ -3173,6 +3173,10 @@
     [
       "2026-12-11T23:55:52Z",
       297815
+    ],
+    [
+      "2026-12-12T00:13:50Z",
+      297730
     ]
   ]
 }
