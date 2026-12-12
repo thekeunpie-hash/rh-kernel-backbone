@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:53:12Z",
+  "generated_at": "2026-12-12T00:03:19Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,20 +510,20 @@
     }
   ],
   "live_main": {
-    "sha": "84c2cb2ff",
-    "commit_date": "2026-12-11T23:36:31Z",
+    "sha": "63371893f",
+    "commit_date": "2026-12-11T23:55:52Z",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
-    "lean_files": 809,
-    "total_lines": 490008,
-    "total_bytes": 30141681,
-    "import_lines": 7473,
-    "declarations": 25458,
+    "lean_files": 810,
+    "total_lines": 490027,
+    "total_bytes": 30141396,
+    "import_lines": 7475,
+    "declarations": 25459,
     "backward_options": 1,
     "heartbeat_options": 0,
-    "files_delta_vs_v021": -174378,
-    "lines_delta_vs_v021": -16884207,
-    "open_pr_count": 494,
-    "measured_at": "2026-12-11T23:53:12Z"
+    "files_delta_vs_v021": -174377,
+    "lines_delta_vs_v021": -16884188,
+    "open_pr_count": 491,
+    "measured_at": "2026-12-12T00:03:19Z"
   },
   "live_history": [
     {
@@ -9043,6 +9043,18 @@
       "import_lines": 7473,
       "backward_options": 1,
       "heartbeat_options": 0
+    },
+    {
+      "date": "2026-12-11T23:55:52Z",
+      "sha": "63371893f",
+      "label": "main@63371893f",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "lean_files": 810,
+      "total_lines": 490027,
+      "declarations": 25459,
+      "import_lines": 7475,
+      "backward_options": 1,
+      "heartbeat_options": 0
     }
   ],
   "stacked_pr_queue": [
@@ -9557,8 +9569,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-11T23:53:12Z",
-    "total_merged_prs": 13565,
+    "measured_at": "2026-12-12T00:03:19Z",
+    "total_merged_prs": 13573,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -9578,18 +9590,18 @@
           "ops_review": "Merges PRs and batch PRs on main"
         },
         "bio": "Research software engineer at the Lean FRO and Mathlib maintainer. On leanprover-community/riemann-hypothesis, Kim runs the sharded AWS and donor-runner CI builds (#101), merged the reviewed cleanup batches (#115, #150) and the Lean 4.37.0-rc1 upgrade (#185, 2026-11-23), and on 2026-11-25 moved the Alpöge-lineage cleanup to branch `alpoge` and based `main` on the readable edition of lsernau/grh-lean.",
-        "merged_direct": 657,
+        "merged_direct": 658,
         "merged_batch_extra": 0,
-        "merged_total": 657,
+        "merged_total": 658,
         "merged_prs": [
+          17994,
           17987,
           17982,
           17977,
           17975,
           17972,
           17969,
-          17966,
-          17963
+          17966
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
