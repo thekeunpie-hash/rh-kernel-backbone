@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-13T03:27:26Z)
+# Community Context Brief (Auto-generated 2026-12-13T04:27:42Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:35, labeled:8], merged PRs=64 (#18106, #18104, #18100, #18096, #18091, #18087, #18086, #18084), main commits=38
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:157], merged PRs=7 (#17725, #17677, #17645, #17511, #17479, #17448, #17445), main commits=14
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:35, labeled:8], merged PRs=62 (#18106, #18104, #18100, #18096, #18091, #18087, #18086, #18084), main commits=38
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:156], merged PRs=7 (#17725, #17677, #17645, #17511, #17479, #17448, #17445), main commits=14
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=147 [#18093, #18089, #18085, #18080, #18068], batch_queue=0 [], opened=358
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=75 [#18090, #18088, #18079, #18077, #18075], batch_queue=0 [], opened=293
-- **alkor2000** (`CONTRIBUTOR`): merged=75 [#18064, #18043, #18040, #18027, #18025], batch_queue=0 [], opened=86
-- **gathre** (`CONTRIBUTOR`): merged=47 [#17875, #17874, #17872, #17866, #17865], batch_queue=0 [], opened=74
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=147 [#18093, #18089, #18085, #18080, #18068], batch_queue=0 [], opened=366
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=75 [#18090, #18088, #18079, #18077, #18075], batch_queue=0 [], opened=298
+- **alkor2000** (`CONTRIBUTOR`): merged=69 [#18064, #18043, #18040, #18027, #18025], batch_queue=0 [], opened=80
+- **gathre** (`CONTRIBUTOR`): merged=42 [#17875, #17874, #17872, #17866, #17865], batch_queue=0 [], opened=69
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=24 [#17932, #17919, #17910, #17890, #17883], batch_queue=0 [], opened=45
 - **EricHe98** (`CONTRIBUTOR`): merged=9 [#18092, #18083, #18072, #18061, #18051], batch_queue=0 [], opened=10
 - **YalinMertDurmaz** (`CONTRIBUTOR`): merged=8 [#17993, #17991, #17669, #17666, #17665], batch_queue=0 [], opened=12
@@ -25,7 +25,7 @@
 - **Kim Morrison**: 66 msgs, 89 reactions
 - **Jonathan Roy**: 288 msgs, 76 reactions
 - **Riccardo Brasca**: 38 msgs, 63 reactions
-- **Chris Birkbeck**: 44 msgs, 42 reactions
+- **Chris Birkbeck**: 44 msgs, 43 reactions
 - **David Michael Roberts**: 19 msgs, 40 reactions
 - **Jack McCarthy**: 37 msgs, 35 reactions
 - **Filippo A. E. Nuccio**: 13 msgs, 31 reactions
@@ -54,10 +54,10 @@
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
 - [New proof in 300k lines] **Luke B** (rx:13): A lot of credit on making that cleanup possible should go to Kim. I've been programming since the '90s, and I've never had onboarding onto a project go as smoothly as to Tau Ceti before. Reducing the minimum to get started to a one-liner th
 - [New proof in 300k lines] **Riccardo Brasca** (rx:13): It is worth to mention that there are interesting things in the first version that are not in the second one. So having both is *better* than only the second one.
+- [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:12): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂
 - [New results by Alpöge and anonymous author] **Jonathan Roy** (rx:12): Perhaps he's trying to close the 14M->300K gap before initial release this time.
 - [New proof in 300k lines] **David Loeffler** (rx:12): This is fantastic – the kind of cleanup I really was hoping for all along (cleaning up the mathematics, not just optimizing the build). It's making both Tau Ceti *and* RH better.
 - [New proof in 300k lines] **Kim Morrison** (rx:12): We're on v4.37.0-rc1 now
-- [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:11): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂
 - [New proof in 300k lines] **Violeta Hernández** (rx:11): @_**Joseph Richey|494829** [dijo](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643740697): ```quote Lean 4.37 port is up: RH#5768 ``` Every time I see a PR number for 
 - [New results by Alpöge and anonymous author] **William Knapp-Cravens** (rx:10): Well folks, math was fun while it lasted
 - [New proof in 300k lines] **Kim Morrison** (rx:10): @_**Luke B|1243347** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643866599): ```quote as is how quickly Tau Ceti manages merges ```  It's only the last 48 hour
