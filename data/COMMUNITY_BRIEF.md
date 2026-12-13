@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-13T16:38:49Z)
+# Community Context Brief (Auto-generated 2026-12-13T17:41:52Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:29, labeled:17], merged PRs=40 (#18106, #18104, #18100, #18096, #18091, #18087, #18086, #18084), main commits=38
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:95, merged:1], merged PRs=2 (#17726, #17725), main commits=16
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:28, labeled:17], merged PRs=40 (#18106, #18104, #18100, #18096, #18091, #18087, #18086, #18084), main commits=38
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:93, merged:1], merged PRs=0 (none), main commits=16
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=94 [#18093, #18089, #18085, #18080, #18068], batch_queue=0 [], opened=403
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=43 [#18090, #18088, #18079, #18077, #18075], batch_queue=0 [], opened=332
-- **TulaltinKerman** (`CONTRIBUTOR`): merged=16 [#17932, #17919, #17910, #17890, #17883], batch_queue=0 [], opened=23
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=87 [#18093, #18089, #18085, #18080, #18068], batch_queue=0 [], opened=414
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=39 [#18090, #18088, #18079, #18077, #18075], batch_queue=0 [], opened=331
 - **gathre** (`CONTRIBUTOR`): merged=15 [#17875, #17874, #17872, #17866, #17865], batch_queue=0 [], opened=72
+- **TulaltinKerman** (`CONTRIBUTOR`): merged=11 [#17932, #17919, #17910, #17890, #17883], batch_queue=0 [], opened=15
 - **alkor2000** (`CONTRIBUTOR`): merged=10 [#18064, #18043, #18040, #18027, #18025], batch_queue=0 [], opened=86
 - **EricHe98** (`CONTRIBUTOR`): merged=9 [#18092, #18083, #18072, #18061, #18051], batch_queue=0 [], opened=10
 - **gmberton** (`CONTRIBUTOR`): merged=6 [#17792, #17791, #17789, #17788, #17787], batch_queue=0 [], opened=12
@@ -28,7 +28,7 @@
 - **Chris Birkbeck**: 45 msgs, 46 reactions
 - **David Michael Roberts**: 19 msgs, 40 reactions
 - **Jack McCarthy**: 37 msgs, 35 reactions
-- **Filippo A. E. Nuccio**: 13 msgs, 31 reactions
+- **Filippo A. E. Nuccio**: 13 msgs, 32 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Luke B**: 3 msgs, 13 reactions
 - **Snir Broshi**: 16 msgs, 12 reactions
@@ -48,7 +48,7 @@
 - **Mark MacDougal**: 4 msgs, 7 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
-- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:25): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
+- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:26): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
