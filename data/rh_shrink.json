@@ -6,7 +6,7 @@
     "method": "text search over .lean files under src/, one point per main commit (rh-shrink collect.py)",
     "schema_version": 7
   },
-  "commits_measured": 792,
+  "commits_measured": 793,
   "original": {
     "sha": "47fcde57c49eedd5a6352f4c8745d30bebbe4b0b",
     "date": "2026-11-25T22:24:29Z",
@@ -23,13 +23,13 @@
     "statements": 17676
   },
   "latest": {
-    "sha": "df358b128ea52f86162c0f342abac7db43e5bd11",
-    "date": "2026-12-13T20:47:34Z",
-    "subject": "Merge pull request #18795 from leanprover-community/batch/m763-on-main",
-    "pr": 18795,
+    "sha": "34bf0e2cd944a4d841df9c8e7aa1cea966ebb297",
+    "date": "2026-12-13T21:07:16Z",
+    "subject": "Merge pull request #18802 from leanprover-community/batch/m764-on-main",
+    "pr": 18802,
     "files": 821,
-    "lines": 490855,
-    "code": 297840,
+    "lines": 490804,
+    "code": 297787,
     "theorems": 19351,
     "defs": 5994,
     "imports": 5016,
@@ -37,9 +37,18 @@
     "repeats": 64,
     "statements": 18713
   },
-  "code_left_pct": 99.89,
-  "code_removed": 320,
+  "code_left_pct": 99.87,
+  "code_removed": 373,
   "recent_changes": [
+    {
+      "sha": "34bf0e2cd944a4d841df9c8e7aa1cea966ebb297",
+      "date": "2026-12-13T21:07:16Z",
+      "subject": "Merge pull request #18802 from leanprover-community/batch/m764-on-main",
+      "pr": 18802,
+      "code": 297787,
+      "code_delta": -53,
+      "theorems_delta": 0
+    },
     {
       "sha": "df358b128ea52f86162c0f342abac7db43e5bd11",
       "date": "2026-12-13T20:47:34Z",
@@ -138,15 +147,6 @@
       "code": 297803,
       "code_delta": 4,
       "theorems_delta": 1
-    },
-    {
-      "sha": "965f902a8774816785a121ea13f673ffcf4f1121",
-      "date": "2026-12-12T06:31:35Z",
-      "subject": "Merge pull request #18082 from leanprover-community/batch/m750-on-main",
-      "pr": 18082,
-      "code": 297799,
-      "code_delta": 2,
-      "theorems_delta": 0
     }
   ],
   "series": [
@@ -3317,6 +3317,10 @@
     [
       "2026-12-13T20:47:34Z",
       297840
+    ],
+    [
+      "2026-12-13T21:07:16Z",
+      297787
     ]
   ]
 }
