@@ -1,18 +1,18 @@
-# Community Context Brief (Auto-generated 2026-12-14T09:54:26Z)
+# Community Context Brief (Auto-generated 2026-12-14T10:55:37Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:22, labeled:11], merged PRs=62 (#19006, #19003, #18997, #18992, #18990, #18985, #18982, #18928), main commits=22
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:241, unlabeled:3, merged:1], merged PRs=1 (#18888), main commits=1
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:25, labeled:8], merged PRs=60 (#19027, #19017, #19012, #19006, #19003, #18997, #18992, #18990), main commits=25
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:249, unlabeled:3, merged:1], merged PRs=1 (#18888), main commits=1
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=2 (#18994, #18909), main commits=5
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=360 [#18999, #18998, #18981, #18979, #18977], batch_queue=0 [], opened=420
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=142 [#18996, #18995, #18993, #18991, #18989], batch_queue=0 [], opened=327
-- **alkor2000** (`CONTRIBUTOR`): merged=48 [#18988, #18987, #18965, #18947, #18943], batch_queue=0 [], opened=132
-- **EricHe98** (`CONTRIBUTOR`): merged=7 [#18108, #18092, #18083, #18072, #18061], batch_queue=0 [], opened=7
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=363 [#19010, #19007, #19001, #18999, #18998], batch_queue=0 [], opened=422
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=145 [#19011, #19009, #19005, #19004, #19002], batch_queue=0 [], opened=324
+- **alkor2000** (`CONTRIBUTOR`): merged=45 [#18988, #18987, #18965, #18947, #18943], batch_queue=0 [], opened=136
+- **EricHe98** (`CONTRIBUTOR`): merged=6 [#18108, #18092, #18083, #18072, #18061], batch_queue=0 [], opened=6
 - **gathre** (`CONTRIBUTOR`): merged=4 [#18555, #18547, #18543, #18533], batch_queue=0 [], opened=33
 - **jr721721** (`NONE`): merged=3 [#18270, #18210, #18207], batch_queue=0 [], opened=5
 - **maaz7409** (`CONTRIBUTOR`): merged=2 [#18221, #18218], batch_queue=0 [], opened=2
