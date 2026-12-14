@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-14T05:50:47Z",
+  "generated_at": "2026-12-14T06:51:52Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 18971,
+          "title": "refactor(Mass): prove the conductor ideal has finite index over any number field",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18969,
+          "title": "refactor(Gain): require integrality only of the correction vector",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18967,
+          "title": "refactor(LatticesOfCorank): state the congruence criterion over a subring",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18966,
+          "title": "refactor(LinkLattice): generalize the intersection index formulas to subrings",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18963,
+          "title": "refactor(OrthogonalLifts): prove the column lattice index divisibilities over a subring",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18961,
+          "title": "refactor(FrameParts): approximate finite adelic matrix solutions over any number field",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 18959,
           "title": "refactor(RealTheta): use orthonormality at infinity for realMatrix",
@@ -1942,42 +1978,6 @@
           "title": "refactor: drop field finiteness from the Frobenius root mapping lemma",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 17968,
-          "title": "refactor: derive the base bound in the theta character norm formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17967,
-          "title": "refactor: drop field finiteness from the unit power identity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17964,
-          "title": "refactor: evaluate Hall products over arbitrary fields",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17962,
-          "title": "refactor: use the profinite target for generators modulo the kernel",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17960,
-          "title": "refactor: allow zero order in the p-adic primitive root lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17958,
-          "title": "refactor: derive finite residue field in the module length bound",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2712,12 +2712,6 @@
           "title": "refactor: generalize perfection of saturated images",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 17964,
-          "title": "refactor: evaluate Hall products over arbitrary fields",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -2729,6 +2723,36 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 18970,
+          "title": "refactor(New/Spanning): identify the selected columns in the determinant comparison",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18968,
+          "title": "refactor(New/UpperBound/ElementaryDivisors): lift the scaled vector through the diagonal directly",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18964,
+          "title": "refactor(Lib/PadicComparison): use the divided-power recurrence in both shift cases",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18962,
+          "title": "refactor(New/Congruences/FirstOrder): read the Taylor–Wiles place conditions directly",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 18960,
+          "title": "refactor(Lib/PadicHodge): reuse the weighted tensor identity in the trace limit",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 18957,
           "title": "refactor(Lib/General): apply the additive map to the shift recurrence",
@@ -5176,12 +5200,6 @@
           "title": "refactor(ElementaryDivisors): use graded substitution for the letter degree",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 17961,
-          "title": "refactor(OneVector): use conjugacy of the two quadric shift pairings",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7248,12 +7266,6 @@
           "title": "refactor(ElementaryDivisors): use graded substitution for the letter degree",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 17961,
-          "title": "refactor(OneVector): use conjugacy of the two quadric shift pairings",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -7265,6 +7277,12 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 18965,
+          "title": "refactor(Lib/ClassField/HeckeL/IdelicThetaSum): allow r = 0 and ε = 0 in tent stability bounds",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 18947,
           "title": "refactor(Lib/Shimura/ComplexTheta/DimensionFormula): extract Gaussian majorant in summable_and_analyticAt_tsum",
@@ -7483,7 +7501,7 @@
         },
         {
           "number": 18757,
-          "title": "refactor(Lib/DiscreteSeries/FlenstedJensen/FlagDensities): extract pointwise density helper",
+          "title": "perf(Lib/DiscreteSeries/FlenstedJensen/FlagDensities): replace slow simp in lintegral_openOrbit_le",
           "state": "open",
           "batch_queue": false
         },
@@ -8686,30 +8704,6 @@
           "title": "chore: batch m723 of 11 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 17969,
-          "title": "chore: batch m722 of 55 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17966,
-          "title": "chore: batch m721 of 57 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17963,
-          "title": "chore: batch m720 of 28 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17959,
-          "title": "chore: batch m719 of 7 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9088,30 +9082,6 @@
         {
           "number": 17972,
           "title": "chore: batch m723 of 11 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17969,
-          "title": "chore: batch m722 of 55 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17966,
-          "title": "chore: batch m721 of 57 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17963,
-          "title": "chore: batch m720 of 28 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 17959,
-          "title": "chore: batch m719 of 7 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -9721,22 +9691,9 @@
           "title": "refactor(Lib/Analytic): use Tau Ceti's Mellin bounds for the mollifier",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 17965,
-          "title": "refactor(New/Derivatives): reuse the permutation bound on coupling degrees",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
-      "prs_merged": [
-        {
-          "number": 17965,
-          "title": "refactor(New/Derivatives): reuse the permutation bound on coupling degrees",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
+      "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 0,
       "merge_commits_authored": 0,
