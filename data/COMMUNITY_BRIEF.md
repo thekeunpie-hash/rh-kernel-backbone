@@ -1,38 +1,39 @@
-# Community Context Brief (Auto-generated 2026-12-14T22:18:56Z)
+# Community Context Brief (Auto-generated 2026-12-14T23:20:50Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:43, labeled:11], merged PRs=73 (#19264, #19260, #19256, #19253, #19250, #19244, #19238, #19234), main commits=38
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:216], merged PRs=1 (#18888), main commits=0
-- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=71 (#19219, #19177, #19172, #19171, #19170, #19167, #19165, #19164), main commits=39
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:45, labeled:11], merged PRs=76 (#19278, #19274, #19270, #19264, #19260, #19256, #19253, #19250), main commits=38
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:211], merged PRs=1 (#18888), main commits=0
+- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=77 (#19268, #19267, #19266, #19265, #19246, #19242, #19219, #19177), main commits=41
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=319 [#19257, #19255, #19254, #19252, #19249], batch_queue=0 [], opened=374
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=156 [#19251, #19248, #19243, #19233, #19232], batch_queue=0 [], opened=293
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=321 [#19271, #19269, #19262, #19261, #19259], batch_queue=0 [], opened=375
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=155 [#19251, #19248, #19243, #19233, #19232], batch_queue=0 [], opened=290
 - **gathre** (`CONTRIBUTOR`): merged=23 [#19116, #19115, #19112, #18564, #18555], batch_queue=0 [], opened=57
-- **jr721721** (`NONE`): merged=10 [#19173, #19077, #19076, #19072, #19070], batch_queue=0 [], opened=10
+- **jr721721** (`NONE`): merged=9 [#19173, #19077, #19076, #19072, #19070], batch_queue=0 [], opened=9
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=7 [#19207, #19193, #19181, #19163, #19146], batch_queue=0 [], opened=11
 - **Egbertjing** (`CONTRIBUTOR`): merged=2 [#19152, #19148], batch_queue=0 [], opened=4
 - **314857493** (`CONTRIBUTOR`): merged=2 [#18994, #18909], batch_queue=0 [], opened=2
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **David Loeffler**: 57 msgs, 124 reactions
+- **David Loeffler**: 57 msgs, 126 reactions
 - **Kim Morrison**: 58 msgs, 89 reactions
 - **Jonathan Roy**: 288 msgs, 76 reactions
 - **Riccardo Brasca**: 38 msgs, 63 reactions
 - **Chris Birkbeck**: 44 msgs, 43 reactions
+- **Jack McCarthy**: 38 msgs, 40 reactions
 - **David Michael Roberts**: 19 msgs, 40 reactions
-- **Jack McCarthy**: 37 msgs, 36 reactions
 - **Filippo A. E. Nuccio**: 13 msgs, 32 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
-- **Marcelo Lynch**: 19 msgs, 19 reactions
+- **Marcelo Lynch**: 21 msgs, 23 reactions
 - **Chris Henson**: 1 msgs, 15 reactions
 - **Snir Broshi**: 19 msgs, 13 reactions
 - **Luke B**: 3 msgs, 13 reactions
+- **Kevin Buzzard**: 10 msgs, 12 reactions
 - **Joseph Richey**: 9 msgs, 11 reactions
-- **Felix Pernegger**: 5 msgs, 11 reactions
+- **Felix Pernegger**: 6 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Thomas Murrills**: 21 msgs, 10 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
@@ -42,18 +43,17 @@
 - **Rohan Arun**: 18 msgs, 9 reactions
 - **Michael Stoll**: 2 msgs, 9 reactions
 - **Ian Shillito**: 3 msgs, 8 reactions
-- **Marc Huisinga**: 2 msgs, 8 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:26): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
+- [New results by Alpöge and anonymous author] **David Loeffler** (rx:17): @_**Kang-Hao (Kenny) Lu|340318** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650074062): ```quote Could anyone bother to decode the shtukas pa
 - [New results by Alpöge and anonymous author] **Chris Henson** (rx:15): I had held out some hope this delay meant that Anthropic would course correct and release a properly hosted project instead of lobbing this maintenance responsibility at the open-source community. What a disappointment.
-- [New results by Alpöge and anonymous author] **David Loeffler** (rx:15): @_**Kang-Hao (Kenny) Lu|340318** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650074062): ```quote Could anyone bother to decode the shtukas pa
+- [New results by Alpöge and anonymous author] **Marcelo Lynch** (rx:14): ah, looks like it's even worse and the code is deliberately obfuscated  ```spoiler :robot: on obfuscation Yes, **extensively and systematically obfuscated**.  For example, the central arithmetic structure is literally named:  ```lean struct
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
 - [New proof in 300k lines] **Luke B** (rx:13): A lot of credit on making that cleanup possible should go to Kim. I've been programming since the '90s, and I've never had onboarding onto a project go as smoothly as to Tau Ceti before. Reducing the minimum to get started to a one-liner th
 - [New proof in 300k lines] **Riccardo Brasca** (rx:13): It is worth to mention that there are interesting things in the first version that are not in the second one. So having both is *better* than only the second one.
-- [New results by Alpöge and anonymous author] **Marcelo Lynch** (rx:12): ah, looks like it's even worse and the code is deliberately obfuscated  ```spoiler :robot: on obfuscation Yes, **extensively and systematically obfuscated**.  For example, the central arithmetic structure is literally named:  ```lean struct
 - [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:12): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂
 - [New results by Alpöge and anonymous author] **Jonathan Roy** (rx:12): Perhaps he's trying to close the 14M->300K gap before initial release this time.
 - [New proof in 300k lines] **David Loeffler** (rx:12): This is fantastic – the kind of cleanup I really was hoping for all along (cleaning up the mathematics, not just optimizing the build). It's making both Tau Ceti *and* RH better.
