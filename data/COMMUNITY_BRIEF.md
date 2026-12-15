@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-15T02:24:02Z)
+# Community Context Brief (Auto-generated 2026-12-15T03:24:56Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:51, labeled:12], merged PRs=85 (#19305, #19299, #19295, #19293, #19289, #19286, #19285, #19281), main commits=44
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:52, labeled:12], merged PRs=88 (#19310, #19309, #19307, #19305, #19299, #19295, #19293, #19289), main commits=46
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:210], merged PRs=1 (#18888), main commits=0
-- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=80 (#19284, #19283, #19282, #19280, #19268, #19267, #19266, #19265), main commits=47
+- **alkor2000** (`CONTRIBUTOR`): privileged=[none], merged PRs=82 (#19303, #19298, #19284, #19283, #19282, #19280, #19268, #19267), main commits=44
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=313 [#19294, #19291, #19290, #19287, #19277], batch_queue=0 [], opened=366
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=152 [#19251, #19248, #19243, #19240, #19233], batch_queue=0 [], opened=282
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=315 [#19306, #19304, #19300, #19297, #19294], batch_queue=0 [], opened=364
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=152 [#19251, #19248, #19243, #19240, #19233], batch_queue=0 [], opened=281
 - **gathre** (`CONTRIBUTOR`): merged=23 [#19116, #19115, #19112, #18564, #18555], batch_queue=0 [], opened=57
 - **jr721721** (`NONE`): merged=9 [#19173, #19077, #19076, #19072, #19070], batch_queue=0 [], opened=9
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=7 [#19207, #19193, #19181, #19163, #19146], batch_queue=0 [], opened=11
@@ -18,7 +18,7 @@
 - **314857493** (`CONTRIBUTOR`): merged=2 [#18994, #18909], batch_queue=0 [], opened=2
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **David Loeffler**: 57 msgs, 133 reactions
+- **David Loeffler**: 57 msgs, 136 reactions
 - **Kim Morrison**: 58 msgs, 89 reactions
 - **Jonathan Roy**: 288 msgs, 76 reactions
 - **Riccardo Brasca**: 38 msgs, 63 reactions
@@ -29,7 +29,7 @@
 - **Marcelo Lynch**: 22 msgs, 29 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Chris Henson**: 2 msgs, 18 reactions
-- **Kevin Buzzard**: 10 msgs, 15 reactions
+- **Kevin Buzzard**: 10 msgs, 16 reactions
 - **Snir Broshi**: 19 msgs, 13 reactions
 - **Luke B**: 3 msgs, 13 reactions
 - **Joseph Richey**: 9 msgs, 11 reactions
@@ -42,11 +42,11 @@
 - **Toby Gee**: 1 msgs, 10 reactions
 - **Rohan Arun**: 18 msgs, 9 reactions
 - **Michael Stoll**: 2 msgs, 9 reactions
-- **Ian Shillito**: 3 msgs, 8 reactions
+- **Adam Topaz**: 8 msgs, 8 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:27): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
-- [New results by Alpöge and anonymous author] **David Loeffler** (rx:22): @_**Kang-Hao (Kenny) Lu|340318** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650074062): ```quote Could anyone bother to decode the shtukas pa
+- [New results by Alpöge and anonymous author] **David Loeffler** (rx:25): @_**Kang-Hao (Kenny) Lu|340318** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650074062): ```quote Could anyone bother to decode the shtukas pa
 - [New results by Alpöge and anonymous author] **Marcelo Lynch** (rx:19): ah, looks like it's even worse and the code is deliberately obfuscated  ```spoiler :robot: on obfuscation Yes, **extensively and systematically obfuscated**.  For example, the central arithmetic structure is literally named:  ```lean struct
 - [New results by Alpöge and anonymous author] **Chris Henson** (rx:18): I had held out some hope this delay meant that Anthropic would course correct and release a properly hosted project instead of lobbing this maintenance responsibility at the open-source community. What a disappointment.
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
