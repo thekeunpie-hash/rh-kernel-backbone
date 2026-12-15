@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-15T20:55:48Z)
+# Community Context Brief (Auto-generated 2026-12-15T21:57:07Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:69, labeled:22], merged PRs=140 (#19572, #19564, #19560, #19556, #19552, #19546, #19538, #19534), main commits=55
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:69, labeled:22], merged PRs=144 (#19584, #19580, #19576, #19574, #19572, #19564, #19560, #19556), main commits=54
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:204], merged PRs=1 (#18888), main commits=0
-- **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=5 (#19465, #19355, #19318, #18994, #18909), main commits=7
+- **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=5 (#19465, #19355, #19318, #18994, #18909), main commits=5
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=286 [#19561, #19558, #19557, #19549, #19547], batch_queue=0 [], opened=331
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=143 [#19551, #19530, #19528, #19515, #19504], batch_queue=0 [], opened=242
-- **alkor2000** (`CONTRIBUTOR`): merged=129 [#19554, #19550, #19548, #19541, #19539], batch_queue=0 [], opened=215
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=285 [#19568, #19565, #19563, #19562, #19561], batch_queue=0 [], opened=324
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=144 [#19573, #19551, #19530, #19528, #19515], batch_queue=0 [], opened=240
+- **alkor2000** (`CONTRIBUTOR`): merged=132 [#19570, #19567, #19554, #19553, #19550], batch_queue=0 [], opened=220
 - **jr721721** (`NONE`): merged=19 [#19436, #19435, #19433, #19432, #19431], batch_queue=0 [], opened=20
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=8 [#19462, #19207, #19193, #19181, #19163], batch_queue=0 [], opened=14
 - **gathre** (`CONTRIBUTOR`): merged=3 [#19116, #19115, #19112], batch_queue=0 [], opened=24
@@ -30,7 +30,7 @@
 - **Marcelo Lynch**: 22 msgs, 33 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Chris Henson**: 2 msgs, 24 reactions
-- **Timothy Chow**: 9 msgs, 19 reactions
+- **Timothy Chow**: 9 msgs, 21 reactions
 - **Kevin Buzzard**: 10 msgs, 18 reactions
 - **Snir Broshi**: 19 msgs, 13 reactions
 - **Luke B**: 3 msgs, 13 reactions
@@ -68,6 +68,6 @@
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:10): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
+- [New results by Alpöge and anonymous author] **Alex Meiburg** (rx:9): @_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d
 - [New results by Alpöge and anonymous author] **Adam Topaz** (rx:9): I'll go introduce myself to $$\mathbb{Z}$$ now.
 - [New results by Alpöge and anonymous author] **David Loeffler** (rx:9): Are Anthropic and OAI now competing to see who can make their results *less* comprehensible?
-- [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
