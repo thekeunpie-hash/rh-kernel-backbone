@@ -1,14 +1,38 @@
 {
-  "generated_at": "2026-12-15T03:24:56Z",
+  "generated_at": "2026-12-15T04:26:45Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
         {
+          "number": 19326,
+          "title": "refactor(Lib/General): add principalMinor_diagonal and use it across callers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19322,
+          "title": "refactor(Lib/Weil): move and generalize map_schurJet to ThetaJets",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19316,
+          "title": "chore(Lib/General): drop unused private imports in MinorProducts",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19314,
+          "title": "refactor(Lib/GLn): add norm_star_dotProduct_weylGramOver_mulVec_sq_le and use it across callers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
           "number": 19312,
           "title": "refactor(New/Congruences): share smul_constantAt across Lifting",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -20,13 +44,13 @@
         {
           "number": 19302,
           "title": "refactor(Lib/Weil): add heckePolyOp_comm and use it in TestedForms",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 19301,
           "title": "refactor(Lib/General): add Place.lintegral_mul_left and use it across callers",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -38,7 +62,7 @@
         {
           "number": 19296,
           "title": "refactor(Lib/SiegelWeil): share adeleMatrix_lineShift",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -1060,21 +1084,15 @@
           "title": "refactor(New/UpperBound/Objects): extract finite_param_insert",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18315,
-          "title": "refactor(Lib/Shimura/Uniformisation): extract specMap_fstHom_comp_specMap_algebraMap",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18312,
-          "title": "refactor(Lib/GLn/SchurModule): extract diagramWeight_one_row",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 19312,
+          "title": "refactor(New/Congruences): share smul_constantAt across Lifting",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 19303,
           "title": "chore(Lib/DiscreteSeries): drop unused private imports in CuspKernel",
@@ -1082,8 +1100,26 @@
           "batch_queue": false
         },
         {
+          "number": 19302,
+          "title": "refactor(Lib/Weil): add heckePolyOp_comm and use it in TestedForms",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19301,
+          "title": "refactor(Lib/General): add Place.lintegral_mul_left and use it across callers",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 19298,
           "title": "refactor(New/Congruences): share gal_smul_constantAt across Lifting",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19296,
+          "title": "refactor(Lib/SiegelWeil): share adeleMatrix_lineShift",
           "state": "closed",
           "batch_queue": false
         },
@@ -1554,39 +1590,1164 @@
           "title": "refactor(New/UpperBound/Objects): extract finite_param_insert",
           "state": "closed",
           "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 49,
+      "merge_commits_authored": 4,
+      "privileged_events": {}
+    },
+    "kim-em": {
+      "association": "COLLABORATOR",
+      "tier": "maintainer_or_collaborator",
+      "prs_opened": [
+        {
+          "number": 19325,
+          "title": "chore: batch m852 of 3 approved small PRs",
+          "state": "open",
+          "batch_queue": false
         },
         {
-          "number": 18315,
-          "title": "refactor(Lib/Shimura/Uniformisation): extract specMap_fstHom_comp_specMap_algebraMap",
+          "number": 19324,
+          "title": "chore: batch m851 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 18312,
-          "title": "refactor(Lib/GLn/SchurModule): extract diagramWeight_one_row",
+          "number": 19320,
+          "title": "chore: batch m850 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19310,
+          "title": "chore: batch m849 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19309,
+          "title": "chore: batch m848 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19307,
+          "title": "chore: batch m847 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19305,
+          "title": "chore: batch m846 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19299,
+          "title": "chore: batch m845 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19295,
+          "title": "chore: batch m844 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19293,
+          "title": "chore: batch m843 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19289,
+          "title": "chore: batch m842 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19286,
+          "title": "chore: batch m841 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19285,
+          "title": "chore: batch m840 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19281,
+          "title": "chore: batch m839 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19279,
+          "title": "chore: batch m838 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19278,
+          "title": "chore: batch m837 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19274,
+          "title": "chore: batch m836 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19270,
+          "title": "chore: batch m835 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19264,
+          "title": "chore: batch m834 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19260,
+          "title": "chore: batch m833 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19256,
+          "title": "chore: batch m832 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19253,
+          "title": "chore: batch m831 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19250,
+          "title": "chore: batch m830 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19244,
+          "title": "chore: batch m829 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19238,
+          "title": "chore: batch m828 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19234,
+          "title": "chore: batch m827 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19230,
+          "title": "chore: batch m826 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19225,
+          "title": "chore: batch m825 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19220,
+          "title": "chore: batch m824 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19215,
+          "title": "chore: batch m823 of 11 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19208,
+          "title": "chore: batch m822 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19198,
+          "title": "chore: batch m821 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19192,
+          "title": "chore: batch m820 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19186,
+          "title": "chore: batch m819 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19179,
+          "title": "chore: batch m818 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19166,
+          "title": "chore: batch m817 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19159,
+          "title": "chore: batch m816 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19154,
+          "title": "chore: batch m815 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19149,
+          "title": "chore: batch m814 of 15 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19144,
+          "title": "chore: batch m813 of 13 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19137,
+          "title": "chore: batch m812 of 7 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19108,
+          "title": "chore: batch m811 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19098,
+          "title": "chore: batch m810 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19093,
+          "title": "chore: batch m809 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19091,
+          "title": "chore: batch m808 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19086,
+          "title": "chore: batch m807 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19081,
+          "title": "chore: batch m806 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19074,
+          "title": "chore: batch m805 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19060,
+          "title": "chore: batch m804 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19054,
+          "title": "chore: batch m803 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19047,
+          "title": "chore: batch m802 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19044,
+          "title": "chore: batch m801 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19039,
+          "title": "chore: batch m800 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19033,
+          "title": "chore: batch m799 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19027,
+          "title": "chore: batch m798 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19017,
+          "title": "chore: batch m797 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19012,
+          "title": "chore: batch m796 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19006,
+          "title": "chore: batch m794 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19003,
+          "title": "chore: batch m793 of 15 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18997,
+          "title": "chore: batch m792 of 7 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18992,
+          "title": "chore: batch m791 of 12 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18990,
+          "title": "chore: batch m790 of 17 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18985,
+          "title": "chore: batch m789 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18982,
+          "title": "chore: batch m788 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18928,
+          "title": "chore: batch m787 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18923,
+          "title": "chore: batch m786 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18919,
+          "title": "chore: batch m785 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18915,
+          "title": "chore: batch m784 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18906,
+          "title": "chore: batch m783 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18898,
+          "title": "chore: batch m782 of 13 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18894,
+          "title": "chore: batch m781 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18885,
+          "title": "chore: batch m778 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18881,
+          "title": "chore: batch m777 of 10 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18878,
+          "title": "chore: batch m776 of 29 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18870,
+          "title": "chore: batch m775 of 17 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18864,
+          "title": "chore: batch m774 of 27 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18857,
+          "title": "chore: batch m773 of 32 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18851,
+          "title": "chore: batch m772 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18848,
+          "title": "chore: batch m771 of 40 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18832,
+          "title": "chore: batch m770 of 26 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18829,
+          "title": "chore: batch m769 of 41 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18820,
+          "title": "chore: batch m768 of 24 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18816,
+          "title": "chore: batch m767 of 34 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18810,
+          "title": "chore: batch m766 of 23 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18806,
+          "title": "chore: batch m765 of 31 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18802,
+          "title": "chore: batch m764 of 32 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18795,
+          "title": "chore: batch m763 of 27 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18790,
+          "title": "chore: batch m762 of 20 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18784,
+          "title": "chore: batch m761 of 12 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18780,
+          "title": "chore: batch m760 of 24 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18776,
+          "title": "chore: batch m759 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 19324,
+          "title": "chore: batch m851 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19320,
+          "title": "chore: batch m850 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19310,
+          "title": "chore: batch m849 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19309,
+          "title": "chore: batch m848 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19307,
+          "title": "chore: batch m847 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19305,
+          "title": "chore: batch m846 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19299,
+          "title": "chore: batch m845 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19295,
+          "title": "chore: batch m844 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19293,
+          "title": "chore: batch m843 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19289,
+          "title": "chore: batch m842 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19286,
+          "title": "chore: batch m841 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19285,
+          "title": "chore: batch m840 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19281,
+          "title": "chore: batch m839 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19279,
+          "title": "chore: batch m838 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19278,
+          "title": "chore: batch m837 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19274,
+          "title": "chore: batch m836 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19270,
+          "title": "chore: batch m835 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19264,
+          "title": "chore: batch m834 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19260,
+          "title": "chore: batch m833 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19256,
+          "title": "chore: batch m832 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19253,
+          "title": "chore: batch m831 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19250,
+          "title": "chore: batch m830 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19244,
+          "title": "chore: batch m829 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19238,
+          "title": "chore: batch m828 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19234,
+          "title": "chore: batch m827 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19230,
+          "title": "chore: batch m826 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19225,
+          "title": "chore: batch m825 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19220,
+          "title": "chore: batch m824 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19215,
+          "title": "chore: batch m823 of 11 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19208,
+          "title": "chore: batch m822 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19198,
+          "title": "chore: batch m821 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19192,
+          "title": "chore: batch m820 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19186,
+          "title": "chore: batch m819 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19179,
+          "title": "chore: batch m818 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19166,
+          "title": "chore: batch m817 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19159,
+          "title": "chore: batch m816 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19154,
+          "title": "chore: batch m815 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19149,
+          "title": "chore: batch m814 of 15 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19144,
+          "title": "chore: batch m813 of 13 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19137,
+          "title": "chore: batch m812 of 7 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19108,
+          "title": "chore: batch m811 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19098,
+          "title": "chore: batch m810 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19093,
+          "title": "chore: batch m809 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19091,
+          "title": "chore: batch m808 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19086,
+          "title": "chore: batch m807 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19081,
+          "title": "chore: batch m806 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19074,
+          "title": "chore: batch m805 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19060,
+          "title": "chore: batch m804 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19054,
+          "title": "chore: batch m803 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19047,
+          "title": "chore: batch m802 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19044,
+          "title": "chore: batch m801 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19039,
+          "title": "chore: batch m800 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19033,
+          "title": "chore: batch m799 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19027,
+          "title": "chore: batch m798 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19017,
+          "title": "chore: batch m797 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19012,
+          "title": "chore: batch m796 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19006,
+          "title": "chore: batch m794 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19003,
+          "title": "chore: batch m793 of 15 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18997,
+          "title": "chore: batch m792 of 7 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18992,
+          "title": "chore: batch m791 of 12 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18990,
+          "title": "chore: batch m790 of 17 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18985,
+          "title": "chore: batch m789 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18982,
+          "title": "chore: batch m788 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18928,
+          "title": "chore: batch m787 of 6 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18923,
+          "title": "chore: batch m786 of 3 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18919,
+          "title": "chore: batch m785 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18915,
+          "title": "chore: batch m784 of 5 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18906,
+          "title": "chore: batch m783 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18898,
+          "title": "chore: batch m782 of 13 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18894,
+          "title": "chore: batch m781 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18885,
+          "title": "chore: batch m778 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18881,
+          "title": "chore: batch m777 of 10 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18878,
+          "title": "chore: batch m776 of 29 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18870,
+          "title": "chore: batch m775 of 17 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18864,
+          "title": "chore: batch m774 of 27 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18857,
+          "title": "chore: batch m773 of 32 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18851,
+          "title": "chore: batch m772 of 8 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18848,
+          "title": "chore: batch m771 of 40 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18832,
+          "title": "chore: batch m770 of 26 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18829,
+          "title": "chore: batch m769 of 41 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18820,
+          "title": "chore: batch m768 of 24 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18816,
+          "title": "chore: batch m767 of 34 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18810,
+          "title": "chore: batch m766 of 23 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18806,
+          "title": "chore: batch m765 of 31 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18802,
+          "title": "chore: batch m764 of 32 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18795,
+          "title": "chore: batch m763 of 27 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18790,
+          "title": "chore: batch m762 of 20 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18784,
+          "title": "chore: batch m761 of 12 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18780,
+          "title": "chore: batch m760 of 24 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 18776,
+          "title": "chore: batch m759 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 44,
-      "merge_commits_authored": 4,
-      "privileged_events": {}
+      "main_commits": 46,
+      "merge_commits_authored": 0,
+      "privileged_events": {
+        "merged": 52,
+        "labeled": 12
+      }
     },
     "CollinYuanjieRen": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 19323,
+          "title": "refactor(Lib/General): use the unit action directly in lintegral_mul_left",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19321,
+          "title": "refactor(New/Spanning): share the orthogonality criterion for frame columns",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19319,
+          "title": "refactor(New/Spanning): use Gram invariance for the negative frame pairing",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19317,
+          "title": "refactor(New/OneLift): prove twisted translation invariance without a case split",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19315,
+          "title": "refactor(New/Spanning): share the translation law for the correlation modulus",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19313,
+          "title": "refactor(New/Spanning): reuse the frame stabilizer in the unipotent class argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 19311,
           "title": "refactor(New/Reduction): share the exponential upper bound from HasLogUpper",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 19308,
           "title": "refactor(Lib/DiscreteSeries): reuse the torus identity for permuted alternants",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -3724,45 +4885,27 @@
           "title": "refactor(New/Spanning): simplify continuity of the convolution weight factor",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18324,
-          "title": "refactor(Lib/GaloisRep): prove continuity of the conjugated representation in GL",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18323,
-          "title": "refactor(Lib/SiegelWeil): compose the three section shears directly",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 18321,
-          "title": "refactor(Lib/DiscreteSeries): use mapQLinear for the action on the range",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18316,
-          "title": "refactor(Lib/Weil): transport the Gram and Witt identities by matrix multiplication",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 18314,
-          "title": "refactor(New/UpperBound): project the stacked string map to its finite part",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18313,
-          "title": "refactor(Lib/SiegelWeil): use the integral frame relations for the left inverse",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 19313,
+          "title": "refactor(New/Spanning): reuse the frame stabilizer in the unipotent class argument",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19311,
+          "title": "refactor(New/Reduction): share the exponential upper bound from HasLogUpper",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19308,
+          "title": "refactor(Lib/DiscreteSeries): reuse the torus identity for permuted alternants",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 19306,
           "title": "refactor(New/OneLift): reuse the carrier weight formula in the third exchange",
@@ -5628,1107 +6771,54 @@
           "title": "refactor(New/Spanning): simplify continuity of the convolution weight factor",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18324,
-          "title": "refactor(Lib/GaloisRep): prove continuity of the conjugated representation in GL",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18321,
-          "title": "refactor(Lib/DiscreteSeries): use mapQLinear for the action on the range",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18314,
-          "title": "refactor(New/UpperBound): project the stacked string map to its finite part",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18313,
-          "title": "refactor(Lib/SiegelWeil): use the integral frame relations for the left inverse",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 84,
+      "main_commits": 85,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "kim-em": {
-      "association": "COLLABORATOR",
-      "tier": "maintainer_or_collaborator",
+    "314857493": {
+      "association": "CONTRIBUTOR",
+      "tier": "active_contributor",
       "prs_opened": [
         {
-          "number": 19310,
-          "title": "chore: batch m849 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19309,
-          "title": "chore: batch m848 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19307,
-          "title": "chore: batch m847 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19305,
-          "title": "chore: batch m846 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19299,
-          "title": "chore: batch m845 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19295,
-          "title": "chore: batch m844 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19293,
-          "title": "chore: batch m843 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19289,
-          "title": "chore: batch m842 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19286,
-          "title": "chore: batch m841 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19285,
-          "title": "chore: batch m840 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19281,
-          "title": "chore: batch m839 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19279,
-          "title": "chore: batch m838 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19278,
-          "title": "chore: batch m837 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19274,
-          "title": "chore: batch m836 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19270,
-          "title": "chore: batch m835 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19264,
-          "title": "chore: batch m834 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19260,
-          "title": "chore: batch m833 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19256,
-          "title": "chore: batch m832 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19253,
-          "title": "chore: batch m831 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19250,
-          "title": "chore: batch m830 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19244,
-          "title": "chore: batch m829 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19238,
-          "title": "chore: batch m828 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19234,
-          "title": "chore: batch m827 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19230,
-          "title": "chore: batch m826 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19225,
-          "title": "chore: batch m825 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19220,
-          "title": "chore: batch m824 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19215,
-          "title": "chore: batch m823 of 11 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19208,
-          "title": "chore: batch m822 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19198,
-          "title": "chore: batch m821 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19192,
-          "title": "chore: batch m820 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19186,
-          "title": "chore: batch m819 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19179,
-          "title": "chore: batch m818 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19166,
-          "title": "chore: batch m817 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19159,
-          "title": "chore: batch m816 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19154,
-          "title": "chore: batch m815 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19149,
-          "title": "chore: batch m814 of 15 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19144,
-          "title": "chore: batch m813 of 13 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19137,
-          "title": "chore: batch m812 of 7 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19108,
-          "title": "chore: batch m811 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19098,
-          "title": "chore: batch m810 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19093,
-          "title": "chore: batch m809 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19091,
-          "title": "chore: batch m808 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19086,
-          "title": "chore: batch m807 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19081,
-          "title": "chore: batch m806 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19074,
-          "title": "chore: batch m805 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19060,
-          "title": "chore: batch m804 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19054,
-          "title": "chore: batch m803 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19047,
-          "title": "chore: batch m802 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19044,
-          "title": "chore: batch m801 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19039,
-          "title": "chore: batch m800 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19033,
-          "title": "chore: batch m799 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19027,
-          "title": "chore: batch m798 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19017,
-          "title": "chore: batch m797 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19012,
-          "title": "chore: batch m796 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19006,
-          "title": "chore: batch m794 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19003,
-          "title": "chore: batch m793 of 15 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18997,
-          "title": "chore: batch m792 of 7 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18992,
-          "title": "chore: batch m791 of 12 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18990,
-          "title": "chore: batch m790 of 17 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18985,
-          "title": "chore: batch m789 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18982,
-          "title": "chore: batch m788 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18928,
-          "title": "chore: batch m787 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18923,
-          "title": "chore: batch m786 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18919,
-          "title": "chore: batch m785 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18915,
-          "title": "chore: batch m784 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18906,
-          "title": "chore: batch m783 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18898,
-          "title": "chore: batch m782 of 13 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18894,
-          "title": "chore: batch m781 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18885,
-          "title": "chore: batch m778 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18881,
-          "title": "chore: batch m777 of 10 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18878,
-          "title": "chore: batch m776 of 29 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18870,
-          "title": "chore: batch m775 of 17 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18864,
-          "title": "chore: batch m774 of 27 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18857,
-          "title": "chore: batch m773 of 32 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18851,
-          "title": "chore: batch m772 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18848,
-          "title": "chore: batch m771 of 40 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18832,
-          "title": "chore: batch m770 of 26 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18829,
-          "title": "chore: batch m769 of 41 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18820,
-          "title": "chore: batch m768 of 24 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18816,
-          "title": "chore: batch m767 of 34 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18810,
-          "title": "chore: batch m766 of 23 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18806,
-          "title": "chore: batch m765 of 31 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18802,
-          "title": "chore: batch m764 of 32 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18795,
-          "title": "chore: batch m763 of 27 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18790,
-          "title": "chore: batch m762 of 20 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18784,
-          "title": "chore: batch m761 of 12 approved small PRs",
-          "state": "closed",
+          "number": 19318,
+          "title": "refactor(Lib/GaloisRep/LocalGlobal/IwahoriCompatibility): extract exists_step_lift_index_lt",
+          "state": "open",
           "batch_queue": false
         },
         {
-          "number": 18780,
-          "title": "chore: batch m760 of 24 approved small PRs",
+          "number": 18994,
+          "title": "refactor(Lib/Shimura/Uniformisation/LieExponential): extract exists_holomorphic_chart_of_sectionCoords",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 18776,
-          "title": "chore: batch m759 of 2 approved small PRs",
+          "number": 18909,
+          "title": "refactor(Lib/Shimura/ThetaModuli/FlatClosure): extract exists_isFlatClosure_of_ker_eq",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_merged": [
         {
-          "number": 19310,
-          "title": "chore: batch m849 of 2 approved small PRs",
+          "number": 18994,
+          "title": "refactor(Lib/Shimura/Uniformisation/LieExponential): extract exists_holomorphic_chart_of_sectionCoords",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 19309,
-          "title": "chore: batch m848 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19307,
-          "title": "chore: batch m847 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19305,
-          "title": "chore: batch m846 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19299,
-          "title": "chore: batch m845 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19295,
-          "title": "chore: batch m844 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19293,
-          "title": "chore: batch m843 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19289,
-          "title": "chore: batch m842 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19286,
-          "title": "chore: batch m841 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19285,
-          "title": "chore: batch m840 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19281,
-          "title": "chore: batch m839 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19279,
-          "title": "chore: batch m838 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19278,
-          "title": "chore: batch m837 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19274,
-          "title": "chore: batch m836 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19270,
-          "title": "chore: batch m835 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19264,
-          "title": "chore: batch m834 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19260,
-          "title": "chore: batch m833 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19256,
-          "title": "chore: batch m832 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19253,
-          "title": "chore: batch m831 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19250,
-          "title": "chore: batch m830 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19244,
-          "title": "chore: batch m829 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19238,
-          "title": "chore: batch m828 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19234,
-          "title": "chore: batch m827 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19230,
-          "title": "chore: batch m826 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19225,
-          "title": "chore: batch m825 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19220,
-          "title": "chore: batch m824 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19215,
-          "title": "chore: batch m823 of 11 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19208,
-          "title": "chore: batch m822 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19198,
-          "title": "chore: batch m821 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19192,
-          "title": "chore: batch m820 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19186,
-          "title": "chore: batch m819 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19179,
-          "title": "chore: batch m818 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19166,
-          "title": "chore: batch m817 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19159,
-          "title": "chore: batch m816 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19154,
-          "title": "chore: batch m815 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19149,
-          "title": "chore: batch m814 of 15 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19144,
-          "title": "chore: batch m813 of 13 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19137,
-          "title": "chore: batch m812 of 7 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19108,
-          "title": "chore: batch m811 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19098,
-          "title": "chore: batch m810 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19093,
-          "title": "chore: batch m809 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19091,
-          "title": "chore: batch m808 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19086,
-          "title": "chore: batch m807 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19081,
-          "title": "chore: batch m806 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19074,
-          "title": "chore: batch m805 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19060,
-          "title": "chore: batch m804 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19054,
-          "title": "chore: batch m803 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19047,
-          "title": "chore: batch m802 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19044,
-          "title": "chore: batch m801 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19039,
-          "title": "chore: batch m800 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19033,
-          "title": "chore: batch m799 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19027,
-          "title": "chore: batch m798 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19017,
-          "title": "chore: batch m797 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19012,
-          "title": "chore: batch m796 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19006,
-          "title": "chore: batch m794 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19003,
-          "title": "chore: batch m793 of 15 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18997,
-          "title": "chore: batch m792 of 7 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18992,
-          "title": "chore: batch m791 of 12 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18990,
-          "title": "chore: batch m790 of 17 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18985,
-          "title": "chore: batch m789 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18982,
-          "title": "chore: batch m788 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18928,
-          "title": "chore: batch m787 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18923,
-          "title": "chore: batch m786 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18919,
-          "title": "chore: batch m785 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18915,
-          "title": "chore: batch m784 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18906,
-          "title": "chore: batch m783 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18898,
-          "title": "chore: batch m782 of 13 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18894,
-          "title": "chore: batch m781 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18885,
-          "title": "chore: batch m778 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18881,
-          "title": "chore: batch m777 of 10 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18878,
-          "title": "chore: batch m776 of 29 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18870,
-          "title": "chore: batch m775 of 17 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18864,
-          "title": "chore: batch m774 of 27 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18857,
-          "title": "chore: batch m773 of 32 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18851,
-          "title": "chore: batch m772 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18848,
-          "title": "chore: batch m771 of 40 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18832,
-          "title": "chore: batch m770 of 26 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18829,
-          "title": "chore: batch m769 of 41 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18820,
-          "title": "chore: batch m768 of 24 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18816,
-          "title": "chore: batch m767 of 34 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18810,
-          "title": "chore: batch m766 of 23 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18806,
-          "title": "chore: batch m765 of 31 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18802,
-          "title": "chore: batch m764 of 32 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18795,
-          "title": "chore: batch m763 of 27 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18790,
-          "title": "chore: batch m762 of 20 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18784,
-          "title": "chore: batch m761 of 12 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18780,
-          "title": "chore: batch m760 of 24 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18776,
-          "title": "chore: batch m759 of 2 approved small PRs",
+          "number": 18909,
+          "title": "refactor(Lib/Shimura/ThetaModuli/FlatClosure): extract exists_isFlatClosure_of_ker_eq",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 46,
+      "main_commits": 0,
       "merge_commits_authored": 0,
-      "privileged_events": {
-        "merged": 52,
-        "labeled": 12
-      }
+      "privileged_events": {}
     },
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
@@ -8395,30 +8485,6 @@
           "title": "refactor: weaken the logarithmic shift assumptions",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18322,
-          "title": "refactor(SiegelWeil): allow dependent isotropic columns",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18319,
-          "title": "refactor(Bessel): relax the matrix size bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18317,
-          "title": "refactor(Voronoi): use additive torsion-freeness for the witness",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18311,
-          "title": "refactor: localize the family norm factorization",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9327,16 +9393,10 @@
           "title": "refactor(Ainf): localize divisibility to two translates",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18317,
-          "title": "refactor(Voronoi): use additive torsion-freeness for the witness",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 52,
+      "main_commits": 50,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -10137,42 +10197,6 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "314857493": {
-      "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 18994,
-          "title": "refactor(Lib/Shimura/Uniformisation/LieExponential): extract exists_holomorphic_chart_of_sectionCoords",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18909,
-          "title": "refactor(Lib/Shimura/ThetaModuli/FlatClosure): extract exists_isFlatClosure_of_ker_eq",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 18994,
-          "title": "refactor(Lib/Shimura/Uniformisation/LieExponential): extract exists_holomorphic_chart_of_sectionCoords",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18909,
-          "title": "refactor(Lib/Shimura/ThetaModuli/FlatClosure): extract exists_isFlatClosure_of_ker_eq",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "Deicyde": {
       "association": "COLLABORATOR",
       "tier": "maintainer_or_collaborator",
@@ -10196,7 +10220,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 210
+        "labeled": 209
       }
     },
     "davidnarganes": {
@@ -10212,29 +10236,6 @@
         {
           "number": 18333,
           "title": "feat(comparator): prove the statements equivalent for ζ and L(χ, s) as textbooks define them",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "stephen-mcelhose": {
-      "association": "NONE",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 18320,
-          "title": "refactor(main): write outer New.zeros_on_line steps in term mode",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18318,
-          "title": "refactor(colength): compact ColengthDvd.of_dvd to direct pattern match",
           "state": "open",
           "batch_queue": false
         }
@@ -10279,7 +10280,7 @@
   "zulip_stats": {
     "Andrew Sutherland": {
       "messages": 3,
-      "reactions_received": 5,
+      "reactions_received": 6,
       "topics": {
         "New results by Alpöge and anonymous author": 1,
         "Discussion: Alpöge Proves the Riemann Hypothesis": 2
@@ -10391,7 +10392,7 @@
     },
     "Jack McCarthy": {
       "messages": 38,
-      "reactions_received": 42,
+      "reactions_received": 43,
       "topics": {
         "New results by Alpöge and anonymous author": 2,
         "Adding comments to (… :) in the repo": 1,
@@ -10429,7 +10430,7 @@
     },
     "Mario Carneiro": {
       "messages": 1,
-      "reactions_received": 1,
+      "reactions_received": 2,
       "topics": {
         "New results by Alpöge and anonymous author": 1
       }
@@ -10454,6 +10455,32 @@
       "reactions_received": 0,
       "topics": {
         "New results by Alpöge and anonymous author": 1
+      }
+    },
+    "shorya": {
+      "messages": 2,
+      "reactions_received": 0,
+      "topics": {
+        "New results by Alpöge and anonymous author": 2
+      }
+    },
+    "Trey Cherry": {
+      "messages": 1,
+      "reactions_received": 1,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1
+      }
+    },
+    "Filippo A. E. Nuccio": {
+      "messages": 13,
+      "reactions_received": 33,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1,
+        "New proof in 300k lines": 6,
+        "Semantic alignment with literature": 2,
+        "Getting the standard material from Masullo into Tau Ceti": 1,
+        "Preserving formalisations no longer needed for GRH": 1,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 2
       }
     },
     "Vilim Lendvaj": {
@@ -10594,32 +10621,6 @@
       "reactions_received": 8,
       "topics": {
         "New results by Alpöge and anonymous author": 3
-      }
-    },
-    "shorya": {
-      "messages": 2,
-      "reactions_received": 0,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2
-      }
-    },
-    "Trey Cherry": {
-      "messages": 1,
-      "reactions_received": 1,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1
-      }
-    },
-    "Filippo A. E. Nuccio": {
-      "messages": 13,
-      "reactions_received": 33,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1,
-        "New proof in 300k lines": 6,
-        "Semantic alignment with literature": 2,
-        "Getting the standard material from Masullo into Tau Ceti": 1,
-        "Preserving formalisations no longer needed for GRH": 1,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 2
       }
     },
     "Yakov Pechersky": {
@@ -11228,6 +11229,12 @@
     },
     {
       "topic": "New results by Alpöge and anonymous author",
+      "sender": "Jack McCarthy",
+      "reactions": 7,
+      "snippet": "The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth"
+    },
+    {
+      "topic": "New results by Alpöge and anonymous author",
       "sender": "Mark MacDougal",
       "reactions": 7,
       "snippet": "Levent shouldn't have tweeted anything until he was ready to release the entire Lean code."
@@ -11243,12 +11250,6 @@
       "sender": "David Loeffler",
       "reactions": 7,
       "snippet": "We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
-      "sender": "Jack McCarthy",
-      "reactions": 6,
-      "snippet": "The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth"
     },
     {
       "topic": "New results by Alpöge and anonymous author",
