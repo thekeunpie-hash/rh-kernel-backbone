@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-15T22:58:21Z)
+# Community Context Brief (Auto-generated 2026-12-15T23:59:28Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:66, labeled:22], merged PRs=147 (#19600, #19594, #19587, #19584, #19580, #19576, #19574, #19572), main commits=54
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:205, unlabeled:1], merged PRs=1 (#18888), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:64, labeled:25], merged PRs=150 (#19612, #19606, #19603, #19600, #19594, #19587, #19584, #19580), main commits=52
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:207, unlabeled:1], merged PRs=1 (#18888), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=5 (#19465, #19355, #19318, #18994, #18909), main commits=4
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=279 [#19589, #19568, #19565, #19563, #19562], batch_queue=0 [], opened=322
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=144 [#19588, #19583, #19578, #19575, #19573], batch_queue=0 [], opened=240
-- **alkor2000** (`CONTRIBUTOR`): merged=132 [#19582, #19570, #19569, #19567, #19554], batch_queue=0 [], opened=219
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=278 [#19601, #19593, #19590, #19589, #19568], batch_queue=0 [], opened=320
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=145 [#19599, #19591, #19588, #19583, #19578], batch_queue=0 [], opened=239
+- **alkor2000** (`CONTRIBUTOR`): merged=138 [#19597, #19596, #19592, #19582, #19581], batch_queue=0 [], opened=218
 - **jr721721** (`NONE`): merged=19 [#19436, #19435, #19433, #19432, #19431], batch_queue=0 [], opened=20
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=8 [#19462, #19207, #19193, #19181, #19163], batch_queue=0 [], opened=14
 - **gathre** (`CONTRIBUTOR`): merged=3 [#19116, #19115, #19112], batch_queue=0 [], opened=24
@@ -24,25 +24,25 @@
 - **Kim Morrison**: 58 msgs, 89 reactions
 - **Jonathan Roy**: 289 msgs, 76 reactions
 - **Riccardo Brasca**: 38 msgs, 63 reactions
-- **Jack McCarthy**: 38 msgs, 48 reactions
+- **Jack McCarthy**: 38 msgs, 49 reactions
 - **Chris Birkbeck**: 44 msgs, 43 reactions
 - **David Michael Roberts**: 21 msgs, 43 reactions
 - **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
 - **Marcelo Lynch**: 22 msgs, 33 reactions
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Chris Henson**: 2 msgs, 24 reactions
-- **Timothy Chow**: 9 msgs, 21 reactions
+- **Timothy Chow**: 9 msgs, 22 reactions
 - **Kevin Buzzard**: 10 msgs, 18 reactions
 - **Snir Broshi**: 19 msgs, 13 reactions
 - **Luke B**: 3 msgs, 13 reactions
 - **Joseph Richey**: 9 msgs, 11 reactions
+- **Weiyi Wang**: 7 msgs, 11 reactions
 - **Felix Pernegger**: 6 msgs, 11 reactions
 - **Ian Shillito**: 3 msgs, 11 reactions
 - **William Knapp-Cravens**: 1 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Thomas Murrills**: 20 msgs, 10 reactions
 - **Adam Topaz**: 8 msgs, 10 reactions
-- **Weiyi Wang**: 7 msgs, 10 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
 - **Alex Meiburg**: 2 msgs, 10 reactions
 
@@ -52,11 +52,11 @@
 - [New results by Alpöge and anonymous author] **Chris Henson** (rx:23): I had held out some hope this delay meant that Anthropic would course correct and release a properly hosted project instead of lobbing this maintenance responsibility at the open-source community. What a disappointment.
 - [New results by Alpöge and anonymous author] **Marcelo Lynch** (rx:22): ah, looks like it's even worse and the code is deliberately obfuscated  ```spoiler :robot: on obfuscation Yes, **extensively and systematically obfuscated**.  For example, the central arithmetic structure is literally named:  ```lean struct
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
+- [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:13): The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
 - [New proof in 300k lines] **Luke B** (rx:13): A lot of credit on making that cleanup possible should go to Kim. I've been programming since the '90s, and I've never had onboarding onto a project go as smoothly as to Tau Ceti before. Reducing the minimum to get started to a one-liner th
 - [New proof in 300k lines] **Riccardo Brasca** (rx:13): It is worth to mention that there are interesting things in the first version that are not in the second one. So having both is *better* than only the second one.
-- [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:12): The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth
 - [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:12): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂
 - [New results by Alpöge and anonymous author] **Jonathan Roy** (rx:12): Perhaps he's trying to close the 14M->300K gap before initial release this time.
 - [New proof in 300k lines] **David Loeffler** (rx:12): This is fantastic – the kind of cleanup I really was hoping for all along (cleaning up the mathematics, not just optimizing the build). It's making both Tau Ceti *and* RH better.
@@ -70,5 +70,5 @@
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:10): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
+- [New results by Alpöge and anonymous author] **Weiyi Wang** (rx:9): Then I don't think there is anything that can and should be discussed here until better code is released
 - [New results by Alpöge and anonymous author] **Adam Topaz** (rx:9): I'll go introduce myself to $$\mathbb{Z}$$ now.
-- [New results by Alpöge and anonymous author] **David Loeffler** (rx:9): Are Anthropic and OAI now competing to see who can make their results *less* comprehensible?
