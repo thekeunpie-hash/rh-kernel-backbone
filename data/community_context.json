@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-16T18:18:23Z",
+  "generated_at": "2026-12-16T19:19:09Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 19845,
+          "title": "refactor(IntegralPowerSeries): reuse Tau Ceti for rescaling substitutions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19844,
+          "title": "refactor(CuspidalTypes): reuse Tau Ceti for irreducible characteristic polynomials",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19843,
+          "title": "refactor(RightDerivatives): reuse Tau Ceti's range action",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 19842,
           "title": "refactor(ProfiniteGalois): reuse continuity of equivariant maps",
@@ -1274,24 +1292,6 @@
         {
           "number": 18844,
           "title": "refactor: reuse Tau Ceti's prime density results (248 fewer lines)",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 18843,
-          "title": "refactor: reuse Tau Ceti's sieve systems (247 fewer lines)",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 18842,
-          "title": "refactor: drop primality from the inert nondivisibility criterion",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18841,
-          "title": "refactor: reuse Tau Ceti's tame Hilbert 90 results (232 fewer lines)",
           "state": "open",
           "batch_queue": false
         }
@@ -9946,7 +9946,7 @@
       "main_commits": 56,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 63,
+        "merged": 61,
         "labeled": 31
       }
     },
@@ -10830,7 +10830,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 219,
+        "labeled": 228,
         "unlabeled": 1
       }
     },
@@ -10948,10 +10948,10 @@
       }
     },
     "Adam Topaz": {
-      "messages": 8,
+      "messages": 9,
       "reactions_received": 10,
       "topics": {
-        "New results by Alpöge and anonymous author": 8
+        "New results by Alpöge and anonymous author": 9
       }
     },
     "Timothy Chow": {
@@ -11028,7 +11028,7 @@
     },
     "Kim Morrison": {
       "messages": 59,
-      "reactions_received": 96,
+      "reactions_received": 97,
       "topics": {
         "New results by Alpöge and anonymous author": 1,
         "New proof in 300k lines": 29,
@@ -11062,11 +11062,18 @@
       }
     },
     "Andrew Sutherland": {
-      "messages": 3,
-      "reactions_received": 8,
+      "messages": 4,
+      "reactions_received": 16,
       "topics": {
-        "New results by Alpöge and anonymous author": 1,
+        "New results by Alpöge and anonymous author": 2,
         "Discussion: Alpöge Proves the Riemann Hypothesis": 2
+      }
+    },
+    "Jiaxi Mo": {
+      "messages": 1,
+      "reactions_received": 0,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1
       }
     },
     "David Loeffler": {
@@ -11817,6 +11824,18 @@
       "snippet": "This is particularly true if said usual suspects engage enthusiastically with the data provided by their top competitor."
     },
     {
+      "topic": "New results by Alpöge and anonymous author",
+      "sender": "Kim Morrison",
+      "reactions": 8,
+      "snippet": "@_**Weiyi Wang|873350** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650448164): ```quote Then I don't think there is anything that can and sho"
+    },
+    {
+      "topic": "New results by Alpöge and anonymous author",
+      "sender": "Andrew Sutherland",
+      "reactions": 8,
+      "snippet": "For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss"
+    },
+    {
       "topic": "New proof in 300k lines",
       "sender": "David Michael Roberts",
       "reactions": 8,
@@ -11860,12 +11879,6 @@
     },
     {
       "topic": "New results by Alpöge and anonymous author",
-      "sender": "Kim Morrison",
-      "reactions": 7,
-      "snippet": "@_**Weiyi Wang|873350** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650448164): ```quote Then I don't think there is anything that can and sho"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
       "sender": "Andrew Sutherland",
       "reactions": 7,
       "snippet": "https://math.mit.edu/~drew/alpoge-anon-claude/"
@@ -11881,12 +11894,6 @@
       "sender": "Mark MacDougal",
       "reactions": 7,
       "snippet": "Levent shouldn't have tweeted anything until he was ready to release the entire Lean code."
-    },
-    {
-      "topic": "New proof in 300k lines",
-      "sender": "Kim Morrison",
-      "reactions": 7,
-      "snippet": "(One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL"
     }
   ]
 }

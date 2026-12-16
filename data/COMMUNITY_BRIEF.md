@@ -1,8 +1,8 @@
-# Community Context Brief (Auto-generated 2026-12-16T18:18:24Z)
+# Community Context Brief (Auto-generated 2026-12-16T19:19:09Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:63, labeled:31], merged PRs=175 (#19791, #19777, #19771, #19769, #19767, #19764, #19760, #19759), main commits=56
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:219, unlabeled:1], merged PRs=1 (#18888), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:61, labeled:31], merged PRs=175 (#19791, #19777, #19771, #19769, #19767, #19764, #19760, #19759), main commits=56
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:228, unlabeled:1], merged PRs=1 (#18888), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=7 (#19728, #19709, #19465, #19355, #19318, #18994, #18909), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
@@ -21,7 +21,7 @@
 
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 57 msgs, 146 reactions
-- **Kim Morrison**: 59 msgs, 96 reactions
+- **Kim Morrison**: 59 msgs, 97 reactions
 - **Jonathan Roy**: 288 msgs, 75 reactions
 - **Riccardo Brasca**: 38 msgs, 63 reactions
 - **Jack McCarthy**: 38 msgs, 49 reactions
@@ -34,6 +34,7 @@
 - **Timothy Chow**: 9 msgs, 22 reactions
 - **Kevin Buzzard**: 10 msgs, 18 reactions
 - **Alex Meiburg**: 2 msgs, 17 reactions
+- **Andrew Sutherland**: 4 msgs, 16 reactions
 - **Snir Broshi**: 19 msgs, 13 reactions
 - **Weiyi Wang**: 7 msgs, 13 reactions
 - **Mauricio Collares**: 6 msgs, 13 reactions
@@ -44,7 +45,6 @@
 - **Ian Shillito**: 3 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Thomas Murrills**: 21 msgs, 10 reactions
-- **Adam Topaz**: 8 msgs, 10 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New results by Alpöge and anonymous author] **David Loeffler** (rx:33): @_**Kang-Hao (Kenny) Lu|340318** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650074062): ```quote Could anyone bother to decode the shtukas pa
