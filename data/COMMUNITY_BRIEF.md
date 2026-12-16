@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-16T03:02:20Z)
+# Community Context Brief (Auto-generated 2026-12-16T04:03:19Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:61, labeled:27], merged PRs=159 (#19665, #19651, #19649, #19645, #19636, #19631, #19626, #19620), main commits=52
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:213, unlabeled:1], merged PRs=1 (#18888), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:60, labeled:28], merged PRs=162 (#19675, #19672, #19669, #19665, #19651, #19649, #19645, #19636), main commits=51
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:214, unlabeled:1], merged PRs=1 (#18888), main commits=0
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=275 [#19648, #19647, #19644, #19641, #19639], batch_queue=0 [], opened=317
-- **alkor2000** (`CONTRIBUTOR`): merged=145 [#19638, #19637, #19628, #19627, #19625], batch_queue=0 [], opened=217
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=144 [#19643, #19635, #19633, #19630, #19623], batch_queue=0 [], opened=230
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=276 [#19668, #19661, #19659, #19648, #19647], batch_queue=0 [], opened=315
+- **alkor2000** (`CONTRIBUTOR`): merged=148 [#19656, #19654, #19653, #19638, #19637], batch_queue=0 [], opened=215
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=146 [#19667, #19660, #19652, #19650, #19643], batch_queue=0 [], opened=230
 - **jr721721** (`NONE`): merged=19 [#19436, #19435, #19433, #19432, #19431], batch_queue=0 [], opened=20
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=10 [#19646, #19618, #19462, #19207, #19193], batch_queue=0 [], opened=17
 - **314857493** (`CONTRIBUTOR`): merged=5 [#19465, #19355, #19318, #18994, #18909], batch_queue=0 [], opened=5
