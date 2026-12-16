@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-16T20:20:25Z)
+# Community Context Brief (Auto-generated 2026-12-16T21:22:11Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:60, labeled:30], merged PRs=173 (#19791, #19777, #19771, #19769, #19767, #19764, #19760, #19759), main commits=56
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:230, unlabeled:1], merged PRs=1 (#18888), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:59, labeled:29], merged PRs=173 (#19791, #19777, #19771, #19769, #19767, #19764, #19760, #19759), main commits=56
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:239, unlabeled:1], merged PRs=1 (#18888), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=7 (#19728, #19709, #19465, #19355, #19318, #18994, #18909), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=261 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=289
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=260 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=288
 - **alkor2000** (`CONTRIBUTOR`): merged=155 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=215
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=132 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=212
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=130 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=213
 - **jr721721** (`NONE`): merged=23 [#19751, #19750, #19749, #19747, #19436], batch_queue=0 [], opened=31
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=10 [#19646, #19618, #19462, #19207, #19193], batch_queue=0 [], opened=17
 - **gathre** (`CONTRIBUTOR`): merged=3 [#19116, #19115, #19112], batch_queue=0 [], opened=24
@@ -22,7 +22,7 @@
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 57 msgs, 146 reactions
 - **Kim Morrison**: 59 msgs, 97 reactions
-- **Jonathan Roy**: 288 msgs, 75 reactions
+- **Jonathan Roy**: 289 msgs, 75 reactions
 - **Riccardo Brasca**: 38 msgs, 63 reactions
 - **Jack McCarthy**: 38 msgs, 49 reactions
 - **Chris Birkbeck**: 44 msgs, 43 reactions
@@ -32,9 +32,9 @@
 - **Artie Khovanov**: 11 msgs, 26 reactions
 - **Chris Henson**: 2 msgs, 25 reactions
 - **Timothy Chow**: 9 msgs, 22 reactions
-- **Andrew Sutherland**: 4 msgs, 19 reactions
+- **Andrew Sutherland**: 4 msgs, 22 reactions
 - **Kevin Buzzard**: 10 msgs, 18 reactions
-- **Alex Meiburg**: 2 msgs, 17 reactions
+- **Alex Meiburg**: 2 msgs, 18 reactions
 - **Snir Broshi**: 19 msgs, 13 reactions
 - **Weiyi Wang**: 7 msgs, 13 reactions
 - **Mauricio Collares**: 6 msgs, 13 reactions
@@ -51,7 +51,8 @@
 - [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:27): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
 - [New results by Alpöge and anonymous author] **Chris Henson** (rx:23): I had held out some hope this delay meant that Anthropic would course correct and release a properly hosted project instead of lobbing this maintenance responsibility at the open-source community. What a disappointment.
 - [New results by Alpöge and anonymous author] **Marcelo Lynch** (rx:22): ah, looks like it's even worse and the code is deliberately obfuscated  ```spoiler :robot: on obfuscation Yes, **extensively and systematically obfuscated**.  For example, the central arithmetic structure is literally named:  ```lean struct
-- [New results by Alpöge and anonymous author] **Alex Meiburg** (rx:17): @_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d
+- [New results by Alpöge and anonymous author] **Alex Meiburg** (rx:18): @_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d
+- [New results by Alpöge and anonymous author] **Andrew Sutherland** (rx:14): For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:13): The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
@@ -65,7 +66,6 @@
 - [New proof in 300k lines] **Kim Morrison** (rx:12): We're on v4.37.0-rc1 now
 - [New results by Alpöge and anonymous author] **Kevin Buzzard** (rx:11): People are working under the assumption that deliberate obfuscation is what happened and I have credible evidence that they are wrong, but I do not yet have a clear explanation of what actually happened.
 - [New results by Alpöge and anonymous author] **Weiyi Wang** (rx:11): Then I don't think there is anything that can and should be discussed here until better code is released
-- [New results by Alpöge and anonymous author] **Andrew Sutherland** (rx:11): For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss
 - [New proof in 300k lines] **Violeta Hernández** (rx:11): @_**Joseph Richey|494829** [dijo](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643740697): ```quote Lean 4.37 port is up: RH#5768 ``` Every time I see a PR number for 
 - [New proof in 300k lines] **Kim Morrison** (rx:10): @_**Luke B|1243347** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643866599): ```quote as is how quickly Tau Ceti manages merges ```  It's only the last 48 hour
 - [New proof in 300k lines] **Riccardo Brasca** (rx:10): Anyway please don't start a fight mathlib vs Tau Ceti here.

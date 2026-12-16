@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-16T20:20:25Z",
+  "generated_at": "2026-12-16T21:22:11Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 19857,
+          "title": "refactor(KillingPolynomials): reuse Tau Ceti for diagonal power minors",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19856,
+          "title": "refactor(ProfiniteGalois): reuse local constancy of orbit maps",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19855,
+          "title": "refactor(EtaleCharts): reuse Tau Ceti for unique formally étale lifts",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 19854,
           "title": "refactor(ComplexPlace): reuse Tau Ceti for the top-floor chart norm bound",
@@ -1264,18 +1282,6 @@
           "title": "refactor: derive the first-factor degree bound from the scale inequalities",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18855,
-          "title": "refactor: use an upper bound on the determinant count",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18854,
-          "title": "refactor(Lib/PadicHodge/Crystalline): remove unused eq_span_same_weight",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2056,18 +2062,6 @@
         {
           "number": 18863,
           "title": "refactor: require only the real component in `zeroTermFin_eq`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18855,
-          "title": "refactor: use an upper bound on the determinant count",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18854,
-          "title": "refactor(Lib/PadicHodge/Crystalline): remove unused eq_span_same_weight",
           "state": "closed",
           "batch_queue": false
         }
@@ -4176,8 +4170,8 @@
       "main_commits": 56,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 60,
-        "labeled": 30
+        "merged": 59,
+        "labeled": 29
       }
     },
     "alkor2000": {
@@ -8339,12 +8333,6 @@
           "title": "refactor(Lib/GaloisRep): identify both trivial level spaces with invariants",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18853,
-          "title": "refactor(New/Congruences): use conjugation stability for the odd part",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9907,12 +9895,6 @@
           "title": "refactor(Lib/GaloisRep): identify both trivial level spaces with invariants",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18853,
-          "title": "refactor(New/Congruences): use conjugation stability for the odd part",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -10800,7 +10782,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 230,
+        "labeled": 239,
         "unlabeled": 1
       }
     },
@@ -10982,7 +10964,7 @@
     },
     "Alex Meiburg": {
       "messages": 2,
-      "reactions_received": 17,
+      "reactions_received": 18,
       "topics": {
         "New results by Alpöge and anonymous author": 2
       }
@@ -11015,7 +10997,7 @@
     },
     "Junyan Xu": {
       "messages": 4,
-      "reactions_received": 2,
+      "reactions_received": 3,
       "topics": {
         "New results by Alpöge and anonymous author": 1,
         "Axiom conditional ERH announcement": 3
@@ -11033,7 +11015,7 @@
     },
     "Andrew Sutherland": {
       "messages": 4,
-      "reactions_received": 19,
+      "reactions_received": 22,
       "topics": {
         "New results by Alpöge and anonymous author": 2,
         "Discussion: Alpöge Proves the Riemann Hypothesis": 2
@@ -11052,6 +11034,24 @@
       "topics": {
         "New results by Alpöge and anonymous author": 1,
         "Library design discrepancies between RH/Mathlib/TauCeti": 1
+      }
+    },
+    "Jonathan Roy": {
+      "messages": 289,
+      "reactions_received": 75,
+      "topics": {
+        "New results by Alpöge and anonymous author": 4,
+        "Adding comments to (… :) in the repo": 5,
+        "Can generalization go too far? How much is too much?": 22,
+        "New proof in 300k lines": 208,
+        "maxHeartbeats for RH repo": 13,
+        "Tracking #adaptation_note use in RH": 2,
+        "\"First of kind\" PRs needing human comment": 21,
+        "Interactive map of the proof structure": 1,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 6,
+        "Ultra-Compact GRH <55K Lines": 5,
+        "Why clean up the proof": 1,
+        "Cleaning up Levent's proof": 1
       }
     },
     "David Loeffler": {
@@ -11128,24 +11128,6 @@
       "reactions_received": 11,
       "topics": {
         "New results by Alpöge and anonymous author": 3
-      }
-    },
-    "Jonathan Roy": {
-      "messages": 288,
-      "reactions_received": 75,
-      "topics": {
-        "New results by Alpöge and anonymous author": 3,
-        "Adding comments to (… :) in the repo": 5,
-        "Can generalization go too far? How much is too much?": 22,
-        "New proof in 300k lines": 208,
-        "maxHeartbeats for RH repo": 13,
-        "Tracking #adaptation_note use in RH": 2,
-        "\"First of kind\" PRs needing human comment": 21,
-        "Interactive map of the proof structure": 1,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 6,
-        "Ultra-Compact GRH <55K Lines": 5,
-        "Why clean up the proof": 1,
-        "Cleaning up Levent's proof": 1
       }
     },
     "shorya": {
@@ -11653,8 +11635,14 @@
     {
       "topic": "New results by Alpöge and anonymous author",
       "sender": "Alex Meiburg",
-      "reactions": 17,
+      "reactions": 18,
       "snippet": "@_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d"
+    },
+    {
+      "topic": "New results by Alpöge and anonymous author",
+      "sender": "Andrew Sutherland",
+      "reactions": 14,
+      "snippet": "For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss"
     },
     {
       "topic": "New proof in 300k lines",
@@ -11733,12 +11721,6 @@
       "sender": "Weiyi Wang",
       "reactions": 11,
       "snippet": "Then I don't think there is anything that can and should be discussed here until better code is released"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
-      "sender": "Andrew Sutherland",
-      "reactions": 11,
-      "snippet": "For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss"
     },
     {
       "topic": "New proof in 300k lines",
