@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-16T17:16:52Z",
+  "generated_at": "2026-12-16T18:18:23Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 19842,
+          "title": "refactor(ProfiniteGalois): reuse continuity of equivariant maps",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19841,
+          "title": "refactor(IwasawaDecomposition): reuse Tau Ceti for sign reindexing",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19837,
+          "title": "refactor(KillingPolynomials): reuse Tau Ceti for the scalar-block criterion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19834,
+          "title": "refactor(ModelFunction): reuse Tau Ceti for the holomorphic weight shift",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 19833,
           "title": "refactor: reuse Tau Ceti in the RightDerivatives chain rule",
@@ -1270,42 +1294,6 @@
           "title": "refactor: reuse Tau Ceti's tame Hilbert 90 results (232 fewer lines)",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 18840,
-          "title": "refactor: reuse Tau Ceti's Tauberian estimates (114 fewer lines)",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 18839,
-          "title": "refactor: reuse Tau Ceti's norm deformation results (409 fewer lines)",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 18838,
-          "title": "refactor: reuse Tau Ceti's grid paths (313 fewer lines)",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 18837,
-          "title": "chore(New/Congruences/Selmer): remove unused tied class counts (122 fewer lines)",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18835,
-          "title": "refactor(New/Derivatives/Field): pass prime-power coprimality to the zeta action",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18833,
-          "title": "refactor: use nondivisibility for powers of the Legendre symbol",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2112,18 +2100,6 @@
           "title": "refactor: use a covering condition for gluing integral matrices",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18837,
-          "title": "chore(New/Congruences/Selmer): remove unused tied class counts (122 fewer lines)",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18835,
-          "title": "refactor(New/Derivatives/Field): pass prime-power coprimality to the zeta action",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -2131,206 +2107,40 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "maaz7409": {
-      "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 19832,
-          "title": "refactor: use Tau Ceti's range_mulVecLin_fromCols in place of New.colSpan_fromCols",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19819,
-          "title": "refactor: drop the unused finiteness hypothesis of heckeFun_comp_inv_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19811,
-          "title": "chore: drop unused instance arguments from four lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19720,
-          "title": "chore: drop unused [IsLocalRing B] from exists_isSectionLift_thetaLaw",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19276,
-          "title": "chore: drop unused [DecidableEq Φ] from four private declarations in MinorBasis",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 19720,
-          "title": "chore: drop unused [IsLocalRing B] from exists_isSectionLift_thetaLaw",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19276,
-          "title": "chore: drop unused [DecidableEq Φ] from four private declarations in MinorBasis",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 1,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "weiwensangsang": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 19831,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixFrame): delegate matrix and factorization lemmas to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19830,
-          "title": "refactor(Lib/PadicHodge/Characters): delegate unramified character periods and twists to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19829,
-          "title": "refactor(Lib/PadicHodge/Crystalline): delegate HodgeTateJumps proofs to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19828,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): use Tau Ceti for period-matrix basis and frame lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19827,
-          "title": "refactor(Lib/PadicHodge/Limit/TraceLimit): use Tau Ceti for Hodge–Tate trace bounds and limits",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19826,
-          "title": "refactor(Lib/PadicHodge): unify Amax with Tau Ceti and delegate period-ring proofs",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19824,
-          "title": "refactor(Cohomology/PointClass): use Tau Ceti for projective line product, prime lifting, and Ext transfer",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19822,
-          "title": "refactor(Lib/PadicHodge/Crystalline/Regularity): use Tau Ceti for regularity, retractions, and polynomial transfer",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19821,
-          "title": "refactor(Lib/PadicHodge/Kisin/Charts): reuse Tau Ceti chart, Frobenius, and fixed-subalgebra results",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19820,
-          "title": "refactor(Lib/LocalGL/Iwahori/SortedExponents): use Tau Ceti for sorted pro-p Iwahori exponents",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19818,
-          "title": "refactor(Lib/LocalGL/Green): use Tau Ceti for label characters, idempotents, and twists",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19816,
-          "title": "refactor(Lib/LocalGL/Shintani/CosetDescent): use Tau Ceti for Shintani character lifts",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19813,
-          "title": "refactor(Lib/LocalGL/Green/TauFunctions): delegate Green character proofs to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19683,
-          "title": "refactor(Cohomology/Etale): reuse Tau Ceti TestRing and projective_free",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "joethegrapedev": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 19823,
-          "title": "refactor(MatricesNearIdentity): reuse the inverse perturbation bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19770,
-          "title": "refactor(OneLift): reuse Tau Ceti’s range-compression determinant",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19721,
-          "title": "refactor(MatricesNearIdentity): reuse Mathlib’s Frobenius trace bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19674,
-          "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19500,
-          "title": "doc(GramDeterminant): describe basis completion",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19427,
-          "title": "refactor(MatrixPolynomials): reuse evaluation modulo a vanishing polynomial",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 19840,
+          "title": "refactor(Lib/DiscreteSeries/Theta/BlockRule): delegate mem_centeredBlock to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19839,
+          "title": "chore(Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds): remove unused simp arguments",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19838,
+          "title": "chore(Lib/LocalGL/Green/CuspidalFunctions): remove unused isSemisimple_of_moebius_ne_zero",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19836,
+          "title": "refactor(Lib/General/Algebra/BlockFittingBound): delegate torsionBy_eq_top_of_length_lt_addVal to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19835,
+          "title": "refactor(New/Congruences/FirstOrder/HeckeStrings): use Tau Ceti for root separation",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 19817,
           "title": "refactor(Lib/GLn/SchurModule/Basic): delegate fockPairing_comm to jetPairing_comm",
@@ -2345,20 +2155,20 @@
         },
         {
           "number": 19812,
-          "title": "refactor(Lib/General/NumberTheory/LargeResidueField): use Tau Ceti lemmas directly",
+          "title": "refactor(Lib/General/NumberTheory/LargeResidueField): use Tau Ceti for residue-field and growth bounds",
           "state": "open",
           "batch_queue": false
         },
         {
           "number": 19810,
           "title": "refactor(New/UpperBound/Objects/PoincareMap): use Tau Ceti for level unfolding",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 19805,
           "title": "doc(CM): add docstrings for torsionValue_pow and IsHeightBounded.pow",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -4499,6 +4309,202 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
+    "maaz7409": {
+      "association": "CONTRIBUTOR",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 19832,
+          "title": "refactor: use Tau Ceti's range_mulVecLin_fromCols in place of New.colSpan_fromCols",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19819,
+          "title": "refactor: drop the unused finiteness hypothesis of heckeFun_comp_inv_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19811,
+          "title": "chore: drop unused instance arguments from four lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19720,
+          "title": "chore: drop unused [IsLocalRing B] from exists_isSectionLift_thetaLaw",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19276,
+          "title": "chore: drop unused [DecidableEq Φ] from four private declarations in MinorBasis",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 19720,
+          "title": "chore: drop unused [IsLocalRing B] from exists_isSectionLift_thetaLaw",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19276,
+          "title": "chore: drop unused [DecidableEq Φ] from four private declarations in MinorBasis",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 1,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "weiwensangsang": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 19831,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixFrame): delegate matrix and factorization lemmas to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19830,
+          "title": "refactor(Lib/PadicHodge/Characters): delegate unramified character periods and twists to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19829,
+          "title": "refactor(Lib/PadicHodge/Crystalline): delegate HodgeTateJumps proofs to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19828,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): use Tau Ceti for period-matrix basis and frame lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19827,
+          "title": "refactor(Lib/PadicHodge/Limit/TraceLimit): use Tau Ceti for Hodge–Tate trace bounds and limits",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19826,
+          "title": "refactor(Lib/PadicHodge): unify Amax with Tau Ceti and delegate period-ring proofs",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19824,
+          "title": "refactor(Cohomology/PointClass): use Tau Ceti for projective line product, prime lifting, and Ext transfer",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19822,
+          "title": "refactor(Lib/PadicHodge/Crystalline/Regularity): use Tau Ceti for regularity, retractions, and polynomial transfer",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19821,
+          "title": "refactor(Lib/PadicHodge/Kisin/Charts): reuse Tau Ceti chart, Frobenius, and fixed-subalgebra results",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19820,
+          "title": "refactor(Lib/LocalGL/Iwahori/SortedExponents): use Tau Ceti for sorted pro-p Iwahori exponents",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19818,
+          "title": "refactor(Lib/LocalGL/Green): use Tau Ceti for label characters, idempotents, and twists",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19816,
+          "title": "refactor(Lib/LocalGL/Shintani/CosetDescent): use Tau Ceti for Shintani character lifts",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19813,
+          "title": "refactor(Lib/LocalGL/Green/TauFunctions): delegate Green character proofs to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19683,
+          "title": "refactor(Cohomology/Etale): reuse Tau Ceti TestRing and projective_free",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "joethegrapedev": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 19823,
+          "title": "refactor(MatricesNearIdentity): reuse the inverse perturbation bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19770,
+          "title": "refactor(OneLift): reuse Tau Ceti’s range-compression determinant",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19721,
+          "title": "refactor(MatricesNearIdentity): reuse Mathlib’s Frobenius trace bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19674,
+          "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19500,
+          "title": "doc(GramDeterminant): describe basis completion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19427,
+          "title": "refactor(MatrixPolynomials): reuse evaluation modulo a vanishing polynomial",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "CollinYuanjieRen": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
@@ -6242,18 +6248,6 @@
           "title": "refactor(Lib/Cyclotomic): cancel the unit Euler factor in the floor sum bound",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18836,
-          "title": "refactor(Lib/Adelic): evaluate algebraic forms against a linear functional",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 18834,
-          "title": "refactor(New/Congruences): use the attached trace limit for the descent pair",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7828,12 +7822,6 @@
           "title": "refactor(Lib/Cyclotomic): cancel the unit Euler factor in the floor sum bound",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18834,
-          "title": "refactor(New/Congruences): use the attached trace limit for the descent pair",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8900,12 +8888,6 @@
           "title": "chore: batch m771 of 40 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18832,
-          "title": "chore: batch m770 of 26 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9958,20 +9940,14 @@
           "title": "chore: batch m771 of 40 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18832,
-          "title": "chore: batch m770 of 26 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 56,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 64,
-        "labeled": 33
+        "merged": 63,
+        "labeled": 31
       }
     },
     "jr721721": {
@@ -10854,7 +10830,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 213,
+        "labeled": 219,
         "unlabeled": 1
       }
     },
