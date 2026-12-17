@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-17T22:47:47Z)
+# Community Context Brief (Auto-generated 2026-12-17T23:49:10Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:44, labeled:24], merged PRs=126 (#19853, #19791, #19777, #19771, #19769, #19767, #19764, #19760), main commits=57
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:187], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:41, labeled:31], merged PRs=125 (#19853, #19791, #19777, #19771, #19769, #19767, #19764, #19760), main commits=57
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:180], merged PRs=0 (none), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=5 (#19728, #19709, #19465, #19355, #19318), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=167 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=181
-- **alkor2000** (`CONTRIBUTOR`): merged=120 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=263
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=42 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=180
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=166 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=180
+- **alkor2000** (`CONTRIBUTOR`): merged=119 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=267
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=41 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=178
 - **jr721721** (`NONE`): merged=14 [#19751, #19750, #19749, #19747, #19436], batch_queue=0 [], opened=22
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=3 [#19646, #19618, #19462], batch_queue=0 [], opened=6
 - **maaz7409** (`CONTRIBUTOR`): merged=2 [#19720, #19276], batch_queue=0 [], opened=6
@@ -25,7 +25,7 @@
 - **Jack McCarthy**: 38 msgs, 49 reactions
 - **David Michael Roberts**: 21 msgs, 43 reactions
 - **Chris Birkbeck**: 43 msgs, 42 reactions
-- **Artie Khovanov**: 12 msgs, 41 reactions
+- **Artie Khovanov**: 12 msgs, 42 reactions
 - **Marcelo Lynch**: 24 msgs, 38 reactions
 - **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
 - **Andrew Sutherland**: 5 msgs, 26 reactions
@@ -52,12 +52,12 @@
 - [New results by Alpöge and anonymous author] **Alex Meiburg** (rx:19): @_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d
 - [New results by Alpöge and anonymous author] **Andrew Sutherland** (rx:18): For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
+- [New results by Alpöge and anonymous author] **Artie Khovanov** (rx:13): @_**Kim Morrison|110087** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650623447): ```quote Telling someone not to do so is inappropriate, irre
 - [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:13): The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
 - [New proof in 300k lines] **Luke B** (rx:13): A lot of credit on making that cleanup possible should go to Kim. I've been programming since the '90s, and I've never had onboarding onto a project go as smoothly as to Tau Ceti before. Reducing the minimum to get started to a one-liner th
 - [New proof in 300k lines] **Riccardo Brasca** (rx:13): It is worth to mention that there are interesting things in the first version that are not in the second one. So having both is *better* than only the second one.
-- [New results by Alpöge and anonymous author] **Artie Khovanov** (rx:12): @_**Kim Morrison|110087** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650623447): ```quote Telling someone not to do so is inappropriate, irre
 - [New results by Alpöge and anonymous author] **William Knapp-Cravens** (rx:12): Well folks, math was fun while it lasted
 - [New results by Alpöge and anonymous author] **Chris Birkbeck** (rx:12): Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂
 - [New results by Alpöge and anonymous author] **Jonathan Roy** (rx:12): Perhaps he's trying to close the 14M->300K gap before initial release this time.
