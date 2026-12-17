@@ -1,8 +1,8 @@
-# Community Context Brief (Auto-generated 2026-12-17T12:35:57Z)
+# Community Context Brief (Auto-generated 2026-12-17T13:37:01Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:48, labeled:24], merged PRs=138 (#19853, #19791, #19777, #19771, #19769, #19767, #19764, #19760), main commits=57
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:203, unlabeled:1], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:47, labeled:24], merged PRs=138 (#19853, #19791, #19777, #19771, #19769, #19767, #19764, #19760), main commits=57
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:202, unlabeled:1], merged PRs=0 (none), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=5 (#19728, #19709, #19465, #19355, #19318), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
@@ -10,13 +10,12 @@
 
 ## 2. Active Contributors (GitHub)
 - **CollinYuanjieRen** (`CONTRIBUTOR`): merged=186 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=203
-- **alkor2000** (`CONTRIBUTOR`): merged=130 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=202
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=58 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=177
+- **alkor2000** (`CONTRIBUTOR`): merged=130 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=207
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=58 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=179
 - **jr721721** (`NONE`): merged=15 [#19751, #19750, #19749, #19747, #19436], batch_queue=0 [], opened=23
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=9 [#19646, #19618, #19462, #19207, #19193], batch_queue=0 [], opened=16
 - **maaz7409** (`CONTRIBUTOR`): merged=2 [#19720, #19276], batch_queue=0 [], opened=5
 - **Egbertjing** (`CONTRIBUTOR`): merged=2 [#19152, #19148], batch_queue=0 [], opened=2
-- **gathre** (`CONTRIBUTOR`): merged=1 [#19116], batch_queue=0 [], opened=34
 - **YalinMertDurmaz** (`CONTRIBUTOR`): merged=1 [#19577], batch_queue=0 [], opened=2
 
 ## 3. Most Active Zulip Participants (RH Threads)
@@ -24,13 +23,13 @@
 - **Kim Morrison**: 59 msgs, 98 reactions
 - **Jonathan Roy**: 289 msgs, 75 reactions
 - **Riccardo Brasca**: 38 msgs, 63 reactions
-- **Jack McCarthy**: 39 msgs, 52 reactions
+- **Jack McCarthy**: 39 msgs, 53 reactions
 - **David Michael Roberts**: 21 msgs, 43 reactions
 - **Chris Birkbeck**: 43 msgs, 42 reactions
 - **Artie Khovanov**: 12 msgs, 39 reactions
 - **Marcelo Lynch**: 23 msgs, 37 reactions
 - **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
-- **Andrew Sutherland**: 4 msgs, 25 reactions
+- **Andrew Sutherland**: 5 msgs, 25 reactions
 - **Chris Henson**: 2 msgs, 25 reactions
 - **Timothy Chow**: 9 msgs, 23 reactions
 - **Kevin Buzzard**: 10 msgs, 18 reactions

@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-12-17T12:35:57Z",
+  "generated_at": "2026-12-17T13:37:01Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20124,
+          "title": "refactor(New/Spanning/Frames/RealShells): extract scaledVolumeRatio_pos",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20123,
+          "title": "chore(New/Congruences/GaloisRepresentations/BaseLevelOfLabel): simplify terminal simp only lists",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20122,
+          "title": "chore(New/Congruences/LocalLoss/TateDualBound): drop unused Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20120,
+          "title": "doc(Lib/Weil/Periods/StringPowers): document stringPower_apply_inl and stringPower_apply_inr",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20119,
+          "title": "chore(New/Congruences/Lifting/KisinCokernelBound): squeeze non-terminal simp calls",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20117,
           "title": "chore(New/OneLift/ComparisonOperator/HolomorphicIsolation): squeeze non-terminal simp in norm_apply_one_le_of_forall_isPeak",
@@ -2010,6 +2040,18 @@
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 20121,
+          "title": "refactor(DiscreteSeries/Holomorphic/ModelFunction): reuse Tau Ceti circle mean and uniqueness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20118,
+          "title": "refactor(HaarModulus): reuse Tau Ceti for the principal ideal index",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
           "number": 20115,
           "title": "refactor(GeometricPoints): reuse Tau Ceti flatness of stalk spectra",
           "state": "open",
@@ -3473,7 +3515,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 203,
+        "labeled": 202,
         "unlabeled": 1
       }
     },
@@ -3642,58 +3684,9 @@
           "title": "doc(Lib/LocalGL/Iwahori): document colVector_eq_zero_of_not_exists",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19122,
-          "title": "doc(Lib/DiscreteSeries/Theta): document oscRaise_eq",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19121,
-          "title": "doc(Lib/ClassField/Global): document ideleAt_locIdele_div_star_eq_one",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19120,
-          "title": "doc(Lib/CM/Integrality): document torsionValue_pow",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19119,
-          "title": "doc(Lib/CM): document mem_quadInt_of_eq_quadGen_or_conj",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19118,
-          "title": "doc(New/UpperBound/Objects): document scalar_commute_upOperator",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19117,
-          "title": "doc(New/Appendix/DiscreteSeries): document mul_frame_blocks_iff",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19116,
-          "title": "doc(Lib/Weil/Periods): document ratCoordMatrix_inr_inl_eq_zero",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
-      "prs_merged": [
-        {
-          "number": 19116,
-          "title": "doc(Lib/Weil/Periods): document ratCoordMatrix_inr_inl_eq_zero",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
+      "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 0,
       "merge_commits_authored": 0,
@@ -6498,7 +6491,7 @@
       "main_commits": 57,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 48,
+        "merged": 47,
         "labeled": 24
       }
     },
@@ -9508,6 +9501,13 @@
     }
   },
   "zulip_stats": {
+    "Adam Topaz": {
+      "messages": 9,
+      "reactions_received": 10,
+      "topics": {
+        "New results by Alpöge and anonymous author": 9
+      }
+    },
     "Benjamin": {
       "messages": 4,
       "reactions_received": 1,
@@ -9648,10 +9648,10 @@
       }
     },
     "Andrew Sutherland": {
-      "messages": 4,
+      "messages": 5,
       "reactions_received": 25,
       "topics": {
-        "New results by Alpöge and anonymous author": 2,
+        "New results by Alpöge and anonymous author": 3,
         "Discussion: Alpöge Proves the Riemann Hypothesis": 2
       }
     },
@@ -9660,13 +9660,6 @@
       "reactions_received": 0,
       "topics": {
         "New results by Alpöge and anonymous author": 1
-      }
-    },
-    "Adam Topaz": {
-      "messages": 9,
-      "reactions_received": 10,
-      "topics": {
-        "New results by Alpöge and anonymous author": 9
       }
     },
     "Jz Pan": {
@@ -9705,7 +9698,7 @@
     },
     "Jack McCarthy": {
       "messages": 39,
-      "reactions_received": 52,
+      "reactions_received": 53,
       "topics": {
         "New results by Alpöge and anonymous author": 3,
         "New proof in 300k lines": 25,
