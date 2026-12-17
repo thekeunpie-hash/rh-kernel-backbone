@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-17T04:28:31Z",
+  "generated_at": "2026-12-17T05:29:20Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20067,
+          "title": "refactor(Combinatorics): reuse Tau Ceti Schur bialternant formula",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20066,
+          "title": "refactor(PointsOfProperSchemes): reuse the closed immersion factorization theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20063,
+          "title": "refactor(ImaginaryQuadraticField): reuse the residue-degree Frobenius criterion",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20061,
           "title": "refactor(Lib/GaloisRep/BaseChange/GlobalRoot): reuse the root quotient gluing lemma",
@@ -1000,12 +1018,6 @@
           "title": "refactor(MatrixPolynomials): use TauCeti for nonvanishing of generic minors",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19062,
-          "title": "refactor(TraceComparison): take the product of signs over any even family",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1422,12 +1434,6 @@
           "title": "refactor(KernelBound): prove countability of GL over any countable semiring",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19062,
-          "title": "refactor(TraceComparison): take the product of signs over any even family",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1439,6 +1445,24 @@
       "association": "CONTRIBUTOR",
       "tier": "contributor",
       "prs_opened": [
+        {
+          "number": 20065,
+          "title": "refactor(BijectiveComparisons): reuse Tau Ceti fibre criterion for bijective comparisons",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20064,
+          "title": "refactor(FloorMeasures): use Tau Ceti for Plancherel inequalities",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20062,
+          "title": "refactor(Lib/CM/Integrality/IntegralSections): reuse Tau Ceti theta normal form and coefficient integrality",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20059,
           "title": "refactor(New/Derivatives/Vacuum/JetIntegrality): use TauCeti.jetPairing_map_prod_pow_mul_subst_mem",
@@ -3717,18 +3741,6 @@
           "title": "refactor(Lib/PadicComparison/Primitive/ComparisonTheorem): extract PadicTest.exists_lift_generic_point",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19063,
-          "title": "refactor(New/Spanning/Frames/Gains): extract Gauge.eNorm_doubleIntegral_sq_le_of_char",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19061,
-          "title": "refactor(New/UpperBound/Seesaw/Cut): weaken k < D.m to k ≤ D.m in card_le_residueMatrixCount",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4551,12 +4563,6 @@
         {
           "number": 19068,
           "title": "refactor(Lib/PadicComparison/Primitive/ComparisonTheorem): extract PadicTest.exists_lift_generic_point",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19061,
-          "title": "refactor(New/UpperBound/Seesaw/Cut): weaken k < D.m to k ≤ D.m in card_le_residueMatrixCount",
           "state": "closed",
           "batch_queue": false
         }
@@ -5445,12 +5451,6 @@
           "title": "chore: batch m805 of 6 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19060,
-          "title": "chore: batch m804 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6323,19 +6323,13 @@
           "title": "chore: batch m805 of 6 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19060,
-          "title": "chore: batch m804 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 57,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 51,
+        "merged": 50,
         "labeled": 24
       }
     },
@@ -7721,12 +7715,6 @@
           "title": "refactor(Lib/PadicHodge): share the cyclotomic twist identity for Hodge–Tate forms",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19065,
-          "title": "refactor(New/Derivatives): use copy substitution from Tau Ceti directly",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8905,12 +8893,6 @@
           "title": "refactor(Lib/PadicHodge): share the cyclotomic twist identity for Hodge–Tate forms",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19065,
-          "title": "refactor(New/Derivatives): use copy substitution from Tau Ceti directly",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -9101,12 +9083,6 @@
           "title": "refactor(New/Congruences/Lifting): move Letter.HasSignBefore to SideP…",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19064,
-          "title": "refactor(Lib/PadicHodge, New/Congruences): name the embeddings above …",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9239,12 +9215,6 @@
         {
           "number": 19066,
           "title": "refactor(New/Congruences/Lifting): move Letter.HasSignBefore to SideP…",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19064,
-          "title": "refactor(Lib/PadicHodge, New/Congruences): name the embeddings above …",
           "state": "closed",
           "batch_queue": false
         }
