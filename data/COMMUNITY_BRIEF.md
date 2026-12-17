@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2026-12-17T09:33:08Z)
+# Community Context Brief (Auto-generated 2026-12-17T10:34:44Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:49, labeled:24], merged PRs=139 (#19853, #19791, #19777, #19771, #19769, #19767, #19764, #19760), main commits=57
@@ -9,9 +9,9 @@
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=189 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=206
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=187 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=204
 - **alkor2000** (`CONTRIBUTOR`): merged=135 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=201
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=61 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=171
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=60 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=173
 - **jr721721** (`NONE`): merged=15 [#19751, #19750, #19749, #19747, #19436], batch_queue=0 [], opened=23
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=9 [#19646, #19618, #19462, #19207, #19193], batch_queue=0 [], opened=16
 - **gathre** (`CONTRIBUTOR`): merged=3 [#19116, #19115, #19112], batch_queue=0 [], opened=38
