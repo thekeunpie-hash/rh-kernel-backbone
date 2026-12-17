@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-17T19:44:10Z",
+  "generated_at": "2026-12-17T20:45:40Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20207,
+          "title": "refactor(Lib/Cohomology/Etale): reuse locally constant product splitting",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20206,
+          "title": "refactor(FlenstedJensen/Defs): reuse Tau Ceti for strict ordering of twoRho",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20204,
+          "title": "refactor(Weil/MixedModel): reuse Tau Ceti for the real frame measure",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20197,
+          "title": "refactor(LargeResidueField): reuse Tau Ceti’s ramification index bound",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20196,
           "title": "refactor(Weil/MixedModel): reuse Tau Ceti for the conductor of a projected character",
@@ -1072,24 +1096,6 @@
           "title": "refactor(WeightCongruence): allow any uniform bound constant",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19205,
-          "title": "refactor(TangentCount): index the functionals by the open interval",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19199,
-          "title": "refactor(LineStabiliser): deduce nonvanishing from the column equation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19196,
-          "title": "refactor(Cyclotomic): recover the nonzero exponent from the Stickelberger bound",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1350,18 +1356,6 @@
           "title": "refactor(WeightCongruence): allow any uniform bound constant",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19205,
-          "title": "refactor(TangentCount): index the functionals by the open interval",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19199,
-          "title": "refactor(LineStabiliser): deduce nonvanishing from the column equation",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1369,10 +1363,105 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
+    "joethegrapedev": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 20205,
+          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20161,
+          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19823,
+          "title": "refactor(MatricesNearIdentity): reuse the inverse perturbation bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19770,
+          "title": "refactor(OneLift): reuse Tau Ceti’s range-compression determinant",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19721,
+          "title": "refactor(MatricesNearIdentity): reuse Mathlib’s Frobenius trace bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19674,
+          "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19500,
+          "title": "doc(GramDeterminant): describe basis completion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19427,
+          "title": "refactor(MatrixPolynomials): reuse evaluation modulo a vanishing polynomial",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20203,
+          "title": "chore(Lib/Shimura/IntegralModel): drop unused open Obj in BallImmersion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20202,
+          "title": "chore(Lib/Cohomology): remove unused classical in LerayHirsch",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20201,
+          "title": "chore(Lib/Weil/DualPair): replace non-terminal simp in homSource and homTarget",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20200,
+          "title": "chore(Lib/General/Analysis): drop unused Mathlib imports in GaussianIntegral",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20199,
+          "title": "doc(New/Spanning/Unfolding): add missing docstrings in SquareExpansion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20198,
+          "title": "chore(New/Derivatives/Sharpness): replace deprecated Finsupp.add_apply in Cases",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20195,
           "title": "chore(Lib/SiegelWeil/Tower): remove unused simp arguments in LargeSideConstantTerm",
@@ -3589,59 +3678,6 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "joethegrapedev": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 20161,
-          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19823,
-          "title": "refactor(MatricesNearIdentity): reuse the inverse perturbation bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19770,
-          "title": "refactor(OneLift): reuse Tau Ceti’s range-compression determinant",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19721,
-          "title": "refactor(MatricesNearIdentity): reuse Mathlib’s Frobenius trace bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19674,
-          "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19500,
-          "title": "doc(GramDeterminant): describe basis completion",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19427,
-          "title": "refactor(MatrixPolynomials): reuse evaluation modulo a vanishing polynomial",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "maaz7409": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
@@ -3748,7 +3784,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 190,
+        "labeled": 189,
         "unlabeled": 1
       }
     },
@@ -3838,30 +3874,6 @@
           "number": 20084,
           "title": "doc(New/Determinant/Exchange): document RowColExchangeIdentity.descendCone",
           "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19204,
-          "title": "doc(Lib/DiscreteSeries/Bessel): document isCompact_homogeneousBall",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19203,
-          "title": "doc(New/Determinant/Exchange): document contDiff_frameProjection",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19202,
-          "title": "doc(Lib/GaloisRep/Main): document symmetrise_sqrtChar_eq_zero_iff",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19201,
-          "title": "doc(Lib/Weil/Construction): document omega_val",
-          "state": "closed",
           "batch_queue": false
         }
       ],
@@ -5774,12 +5786,6 @@
           "title": "chore: batch m822 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19198,
-          "title": "chore: batch m821 of 6 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6548,12 +6554,6 @@
         {
           "number": 19208,
           "title": "chore: batch m822 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19198,
-          "title": "chore: batch m821 of 6 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -7673,18 +7673,6 @@
           "title": "refactor(New/Derivatives): reuse the near-weight bound for the total degree",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19200,
-          "title": "refactor(Lib/CM): reuse the isogeny height bound for twisted translates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19197,
-          "title": "refactor(New/OneLift): factor coset indicators through the discrete quotient",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8701,18 +8689,6 @@
           "title": "refactor(New/Derivatives): reuse the near-weight bound for the total degree",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19200,
-          "title": "refactor(Lib/CM): reuse the isogeny height bound for twisted translates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19197,
-          "title": "refactor(New/OneLift): factor coset indicators through the discrete quotient",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -9088,12 +9064,6 @@
           "title": "refactor(Lib): transport idempotence through Iwasawa conjugation",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19195,
-          "title": "refactor(Lib): track support containment in the Tate–Sen pivot induction",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9338,11 +9308,11 @@
       }
     },
     "Jack McCarthy": {
-      "messages": 39,
-      "reactions_received": 53,
+      "messages": 38,
+      "reactions_received": 49,
       "topics": {
         "New results by Alpöge and anonymous author": 3,
-        "New proof in 300k lines": 25,
+        "New proof in 300k lines": 24,
         "Can generalization go too far? How much is too much?": 5,
         "\"First of kind\" PRs needing human comment": 3,
         "Pruned or Rewritten? Paper Dicussion": 1,
@@ -9851,10 +9821,10 @@
       }
     },
     "Roland Wiese": {
-      "messages": 2,
-      "reactions_received": 0,
+      "messages": 3,
+      "reactions_received": 1,
       "topics": {
-        "Interactive map of the proof structure": 2
+        "Interactive map of the proof structure": 3
       }
     },
     "Hermann Stamm-Wilbrandt": {
