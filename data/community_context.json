@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-17T02:26:40Z",
+  "generated_at": "2026-12-17T03:27:18Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 19889,
+          "title": "refactor(TestCategory): use Tau Ceti for tensor product regularity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19888,
+          "title": "refactor(CrystallineFrobenius): use Tau Ceti for divisibility of ideal products",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19887,
+          "title": "refactor(ThetaSections): reuse the removable singularity lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19886,
+          "title": "refactor(CongruenceLevelMatching): reuse characteristic polynomial invariance",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 19885,
           "title": "refactor(Lib/General/LinearAlgebra/HermiteForm): reuse relative Smith factorization",
@@ -1312,12 +1336,6 @@
           "title": "refactor: restrict the Tate twist evaluation conditions to even cocycles",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18884,
-          "title": "refactor: derive the inverse identities in the Tate twist triangle lemmas",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2056,12 +2074,6 @@
         {
           "number": 18889,
           "title": "refactor: restrict the Tate twist evaluation conditions to even cocycles",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18884,
-          "title": "refactor: derive the inverse identities in the Tate twist triangle lemmas",
           "state": "closed",
           "batch_queue": false
         }
@@ -5362,12 +5374,6 @@
           "title": "chore: batch m781 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18885,
-          "title": "chore: batch m778 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6370,12 +6376,6 @@
         {
           "number": 18894,
           "title": "chore: batch m781 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18885,
-          "title": "chore: batch m778 of 8 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -8255,18 +8255,6 @@
           "title": "refactor(New/UpperBound): share the mass calculation for matrix indicators",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18887,
-          "title": "refactor(Lib/Adelic): compare the polynomial kernels by inclusion",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18886,
-          "title": "refactor(New/Spanning): use double coset equality for the defect",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9769,18 +9757,6 @@
           "title": "refactor(New/UpperBound): share the mass calculation for matrix indicators",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 18887,
-          "title": "refactor(Lib/Adelic): compare the polynomial kernels by inclusion",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 18886,
-          "title": "refactor(New/Spanning): use double coset equality for the defect",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -10668,7 +10644,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 238,
+        "labeled": 236,
         "unlabeled": 1
       }
     },
@@ -10704,35 +10680,6 @@
     }
   },
   "zulip_stats": {
-    "Marcelo Lynch": {
-      "messages": 22,
-      "reactions_received": 34,
-      "topics": {
-        "New results by Alpöge and anonymous author": 13,
-        "New proof in 300k lines": 6,
-        "idea: upstreaming-extension for vscode": 3
-      }
-    },
-    "Jack McCarthy": {
-      "messages": 38,
-      "reactions_received": 50,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2,
-        "New proof in 300k lines": 25,
-        "Can generalization go too far? How much is too much?": 5,
-        "\"First of kind\" PRs needing human comment": 3,
-        "Pruned or Rewritten? Paper Dicussion": 1,
-        "Preserving formalisations no longer needed for GRH": 1,
-        "Adding comments to (… :) in the repo": 1
-      }
-    },
-    "Benjamin": {
-      "messages": 4,
-      "reactions_received": 1,
-      "topics": {
-        "New results by Alpöge and anonymous author": 4
-      }
-    },
     "Chris Henson": {
       "messages": 2,
       "reactions_received": 25,
@@ -10762,6 +10709,13 @@
       "reactions_received": 10,
       "topics": {
         "New results by Alpöge and anonymous author": 9
+      }
+    },
+    "Benjamin": {
+      "messages": 4,
+      "reactions_received": 1,
+      "topics": {
+        "New results by Alpöge and anonymous author": 4
       }
     },
     "Mirek Olšák": {
@@ -10926,6 +10880,28 @@
       "topics": {
         "New results by Alpöge and anonymous author": 2,
         "New proof in 300k lines": 10
+      }
+    },
+    "Jack McCarthy": {
+      "messages": 39,
+      "reactions_received": 50,
+      "topics": {
+        "New results by Alpöge and anonymous author": 3,
+        "New proof in 300k lines": 25,
+        "Can generalization go too far? How much is too much?": 5,
+        "\"First of kind\" PRs needing human comment": 3,
+        "Pruned or Rewritten? Paper Dicussion": 1,
+        "Preserving formalisations no longer needed for GRH": 1,
+        "Adding comments to (… :) in the repo": 1
+      }
+    },
+    "Marcelo Lynch": {
+      "messages": 23,
+      "reactions_received": 36,
+      "topics": {
+        "New results by Alpöge and anonymous author": 14,
+        "New proof in 300k lines": 6,
+        "idea: upstreaming-extension for vscode": 3
       }
     },
     "David Loeffler": {
