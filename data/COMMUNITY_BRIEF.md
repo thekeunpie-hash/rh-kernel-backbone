@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-17T01:25:41Z)
+# Community Context Brief (Auto-generated 2026-12-17T02:26:40Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:57, labeled:28], merged PRs=170 (#19791, #19777, #19771, #19769, #19767, #19764, #19760, #19759), main commits=56
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:240, unlabeled:1], merged PRs=1 (#18888), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:57, labeled:28], merged PRs=168 (#19791, #19777, #19771, #19769, #19767, #19764, #19760, #19759), main commits=56
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:238, unlabeled:1], merged PRs=1 (#18888), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=7 (#19728, #19709, #19465, #19355, #19318, #18994, #18909), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=255 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=283
-- **alkor2000** (`CONTRIBUTOR`): merged=155 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=220
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=124 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=216
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=252 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=280
+- **alkor2000** (`CONTRIBUTOR`): merged=155 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=222
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=124 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=219
 - **jr721721** (`NONE`): merged=23 [#19751, #19750, #19749, #19747, #19436], batch_queue=0 [], opened=31
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=10 [#19646, #19618, #19462, #19207, #19193], batch_queue=0 [], opened=17
 - **gathre** (`CONTRIBUTOR`): merged=3 [#19116, #19115, #19112], batch_queue=0 [], opened=24
@@ -27,15 +27,15 @@
 - **Jack McCarthy**: 38 msgs, 50 reactions
 - **David Michael Roberts**: 21 msgs, 43 reactions
 - **Chris Birkbeck**: 43 msgs, 42 reactions
+- **Artie Khovanov**: 12 msgs, 35 reactions
 - **Marcelo Lynch**: 22 msgs, 34 reactions
 - **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
-- **Artie Khovanov**: 12 msgs, 34 reactions
 - **Chris Henson**: 2 msgs, 25 reactions
 - **Andrew Sutherland**: 4 msgs, 24 reactions
 - **Timothy Chow**: 9 msgs, 22 reactions
 - **Kevin Buzzard**: 10 msgs, 18 reactions
 - **Alex Meiburg**: 2 msgs, 18 reactions
-- **Mauricio Collares**: 6 msgs, 14 reactions
+- **Mauricio Collares**: 6 msgs, 15 reactions
 - **Snir Broshi**: 19 msgs, 13 reactions
 - **Weiyi Wang**: 7 msgs, 13 reactions
 - **Luke B**: 3 msgs, 13 reactions
@@ -64,8 +64,8 @@
 - [New results by Alpöge and anonymous author] **Jonathan Roy** (rx:12): Perhaps he's trying to close the 14M->300K gap before initial release this time.
 - [New proof in 300k lines] **David Loeffler** (rx:12): This is fantastic – the kind of cleanup I really was hoping for all along (cleaning up the mathematics, not just optimizing the build). It's making both Tau Ceti *and* RH better.
 - [New proof in 300k lines] **Kim Morrison** (rx:12): We're on v4.37.0-rc1 now
-- [New results by Alpöge and anonymous author] **Kevin Buzzard** (rx:11): People are working under the assumption that deliberate obfuscation is what happened and I have credible evidence that they are wrong, but I do not yet have a clear explanation of what actually happened.
 - [New results by Alpöge and anonymous author] **Weiyi Wang** (rx:11): Then I don't think there is anything that can and should be discussed here until better code is released
+- [New results by Alpöge and anonymous author] **Kevin Buzzard** (rx:11): People are working under the assumption that deliberate obfuscation is what happened and I have credible evidence that they are wrong, but I do not yet have a clear explanation of what actually happened.
 - [New proof in 300k lines] **Violeta Hernández** (rx:11): @_**Joseph Richey|494829** [dijo](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643740697): ```quote Lean 4.37 port is up: RH#5768 ``` Every time I see a PR number for 
 - [New proof in 300k lines] **Kim Morrison** (rx:10): @_**Luke B|1243347** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/643866599): ```quote as is how quickly Tau Ceti manages merges ```  It's only the last 48 hour
 - [New proof in 300k lines] **Riccardo Brasca** (rx:10): Anyway please don't start a fight mathlib vs Tau Ceti here.
