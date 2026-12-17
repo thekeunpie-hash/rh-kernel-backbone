@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-17T00:24:57Z)
+# Community Context Brief (Auto-generated 2026-12-17T01:25:41Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[merged:57, labeled:28], merged PRs=170 (#19791, #19777, #19771, #19769, #19767, #19764, #19760, #19759), main commits=56
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:242, unlabeled:1], merged PRs=1 (#18888), main commits=0
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:240, unlabeled:1], merged PRs=1 (#18888), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=7 (#19728, #19709, #19465, #19355, #19318, #18994, #18909), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=257 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=285
-- **alkor2000** (`CONTRIBUTOR`): merged=155 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=218
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=127 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=216
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=255 [#19768, #19766, #19765, #19762, #19752], batch_queue=0 [], opened=283
+- **alkor2000** (`CONTRIBUTOR`): merged=155 [#19757, #19756, #19753, #19736, #19735], batch_queue=0 [], opened=220
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=124 [#19719, #19716, #19704, #19689, #19677], batch_queue=0 [], opened=216
 - **jr721721** (`NONE`): merged=23 [#19751, #19750, #19749, #19747, #19436], batch_queue=0 [], opened=31
 - **TulaltinKerman** (`CONTRIBUTOR`): merged=10 [#19646, #19618, #19462, #19207, #19193], batch_queue=0 [], opened=17
 - **gathre** (`CONTRIBUTOR`): merged=3 [#19116, #19115, #19112], batch_queue=0 [], opened=24
@@ -31,8 +31,8 @@
 - **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
 - **Artie Khovanov**: 12 msgs, 34 reactions
 - **Chris Henson**: 2 msgs, 25 reactions
+- **Andrew Sutherland**: 4 msgs, 24 reactions
 - **Timothy Chow**: 9 msgs, 22 reactions
-- **Andrew Sutherland**: 4 msgs, 22 reactions
 - **Kevin Buzzard**: 10 msgs, 18 reactions
 - **Alex Meiburg**: 2 msgs, 18 reactions
 - **Mauricio Collares**: 6 msgs, 14 reactions
@@ -52,7 +52,7 @@
 - [New results by Alpöge and anonymous author] **Chris Henson** (rx:23): I had held out some hope this delay meant that Anthropic would course correct and release a properly hosted project instead of lobbing this maintenance responsibility at the open-source community. What a disappointment.
 - [New results by Alpöge and anonymous author] **Marcelo Lynch** (rx:22): ah, looks like it's even worse and the code is deliberately obfuscated  ```spoiler :robot: on obfuscation Yes, **extensively and systematically obfuscated**.  For example, the central arithmetic structure is literally named:  ```lean struct
 - [New results by Alpöge and anonymous author] **Alex Meiburg** (rx:18): @_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d
-- [New results by Alpöge and anonymous author] **Andrew Sutherland** (rx:14): For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss
+- [New results by Alpöge and anonymous author] **Andrew Sutherland** (rx:16): For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:13): The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
