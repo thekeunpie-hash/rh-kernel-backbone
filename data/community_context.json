@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-17T08:31:50Z",
+  "generated_at": "2026-12-17T09:33:08Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20101,
+          "title": "refactor(GaloisDefs): reuse Tau Ceti Frobenius laws",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20099,
+          "title": "refactor(Lib/ClassField/GreenbergWiles): reuse Tau Ceti for scaling by one",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20092,
+          "title": "refactor(ContinuousCocycles): reuse the short exact sequence cardinality formula",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20083,
+          "title": "refactor(WittTheorem): reuse Tau Ceti quasi-reflection unitarity",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20082,
           "title": "refactor(AutomorphicForms/Basic): reuse the L² inner product formula",
@@ -1006,54 +1030,6 @@
           "title": "refactor(PeriodAtOne): generalize the corank product identity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19097,
-          "title": "refactor(ShortColumns): bound the Weyl norm for any finite family",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19094,
-          "title": "refactor(ShortColumns): generalize the two Weyl identities for the p-adic estimate",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19092,
-          "title": "refactor(HeckeTransfer): generalize the local integrality calculation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19090,
-          "title": "refactor(HeckeTransfer): group subspaces by dimension over any number field",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19089,
-          "title": "refactor: drop the Fintype assumption from the coupling derivative and jet lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19088,
-          "title": "refactor(Cuspidality): generalize submultiplicativity of the product of norms",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19085,
-          "title": "refactor(Lib/CM/Sigma): reuse Tau Ceti isogeny existence",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19082,
-          "title": "refactor(RealConvolution): bound operator norms in any finite family",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1422,52 +1398,288 @@
           "title": "refactor(PeriodAtOne): generalize the corank product identity",
           "state": "closed",
           "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 35,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "Deicyde": {
+      "association": "COLLABORATOR",
+      "tier": "maintainer_or_collaborator",
+      "prs_opened": [
+        {
+          "number": 20100,
+          "title": "doc: write the TeX in place transcriptions in Unicode",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {
+        "labeled": 205,
+        "unlabeled": 1
+      }
+    },
+    "gathre": {
+      "association": "CONTRIBUTOR",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 20098,
+          "title": "doc(Lib/Weil/Fock): document complexLinearPart_eq_library",
+          "state": "open",
+          "batch_queue": false
         },
         {
-          "number": 19097,
-          "title": "refactor(ShortColumns): bound the Weyl norm for any finite family",
+          "number": 20097,
+          "title": "doc(New/Spanning/Frames): document exists_ne_zero_of_formMajorant_ne_zero",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20096,
+          "title": "doc(Lib/General/NumberTheory): document coeffRingOrderIso",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20095,
+          "title": "doc(New/Derivatives/Vacuum): document shifted_beta_norm",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20094,
+          "title": "doc(Lib/General/Groups): document finMean_comp_surjective_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20093,
+          "title": "doc(Lib/GaloisRep/Main): document mostFrobenii_eq",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20091,
+          "title": "doc(Lib/DiscreteSeries/Haar): document measurePreserving_matrixReindex",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20090,
+          "title": "doc(Lib/General/NumberTheory): document aeval_root_finAdele_eq_eval₂",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20089,
+          "title": "doc(Lib/Analytic): document mollifier_eq_gaussianMollifier",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20088,
+          "title": "doc(New/UpperBound/Objects): document finite_separated",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20087,
+          "title": "doc(New/Spanning/RemainingTerms): document genIndex_le_of_norm_le_frame_bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20086,
+          "title": "doc(Lib/DiscreteSeries/Rigidity): document filtration_eq_glBlockFiltration",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20085,
+          "title": "doc(Lib/PadicHodge/Kisin): document toTauCeti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20084,
+          "title": "doc(New/Determinant/Exchange): document RowColExchangeIdentity.descendCone",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19204,
+          "title": "doc(Lib/DiscreteSeries/Bessel): document isCompact_homogeneousBall",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19203,
+          "title": "doc(New/Determinant/Exchange): document contDiff_frameProjection",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 19094,
-          "title": "refactor(ShortColumns): generalize the two Weyl identities for the p-adic estimate",
+          "number": 19202,
+          "title": "doc(Lib/GaloisRep/Main): document symmetrise_sqrtChar_eq_zero_iff",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19201,
+          "title": "doc(Lib/Weil/Construction): document omega_val",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 19092,
-          "title": "refactor(HeckeTransfer): generalize the local integrality calculation",
+          "number": 19132,
+          "title": "doc(Lib/General/Algebra): document Selmer.nsmul_quot_eq_zero",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 19090,
-          "title": "refactor(HeckeTransfer): group subspaces by dimension over any number field",
+          "number": 19131,
+          "title": "doc(Lib/GaloisRep/Pseudocharacter): document isIdempotentElem_map_piMatrixUnit",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 19089,
-          "title": "refactor: drop the Fintype assumption from the coupling derivative and jet lemmas",
+          "number": 19130,
+          "title": "doc(Lib/GaloisRep/LocalGlobal): document isUnitary_localFormRep",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19129,
+          "title": "doc(Lib/DiscreteSeries/FlenstedJensen): document DiscreteSeries.conjTranspose_mem_blockDiagAlg",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 19088,
-          "title": "refactor(Cuspidality): generalize submultiplicativity of the product of norms",
+          "number": 19128,
+          "title": "doc(Lib/CM/Sigma): document translatedX_add_of_mem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19127,
+          "title": "doc(Lib/CM/Integrality): document smul_mem_multiSeriesRing",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 19082,
-          "title": "refactor(RealConvolution): bound operator norms in any finite family",
+          "number": 19126,
+          "title": "doc(Lib/LocalGL/Iwahori): document permGL_mul_transvectionGL",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19124,
+          "title": "doc(Lib/Weil/Construction): document mapsTo_finitePart_of_translates",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19123,
+          "title": "doc(Lib/LocalGL/Iwahori): document colVector_eq_zero_of_not_exists",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19122,
+          "title": "doc(Lib/DiscreteSeries/Theta): document oscRaise_eq",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19121,
+          "title": "doc(Lib/ClassField/Global): document ideleAt_locIdele_div_star_eq_one",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19120,
+          "title": "doc(Lib/CM/Integrality): document torsionValue_pow",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19119,
+          "title": "doc(Lib/CM): document mem_quadInt_of_eq_quadGen_or_conj",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19118,
+          "title": "doc(New/UpperBound/Objects): document scalar_commute_upOperator",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19117,
+          "title": "doc(New/Appendix/DiscreteSeries): document mul_frame_blocks_iff",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19116,
+          "title": "doc(Lib/Weil/Periods): document ratCoordMatrix_inr_inl_eq_zero",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19115,
+          "title": "doc(Lib/GaloisRep/Main): document QZChar.isOpenEmbedding_restrictScalarsHom_stepField",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19114,
+          "title": "doc(Lib/LocalGL/Iwahori): document hasFiniteCosets_partialCosets",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19113,
+          "title": "doc(Lib/Cohomology/Etale): document boundary_apply",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19112,
+          "title": "doc(New/UpperBound/Objects): document isSeparated_gridCentres_on",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 19116,
+          "title": "doc(Lib/Weil/Periods): document ratCoordMatrix_inr_inl_eq_zero",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19115,
+          "title": "doc(Lib/GaloisRep/Main): document QZChar.isOpenEmbedding_restrictScalarsHom_stepField",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19112,
+          "title": "doc(New/UpperBound/Objects): document isSeparated_gridCentres_on",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 35,
+      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -5468,36 +5680,6 @@
           "title": "chore: batch m811 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19098,
-          "title": "chore: batch m810 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19093,
-          "title": "chore: batch m809 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19091,
-          "title": "chore: batch m808 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19086,
-          "title": "chore: batch m807 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19081,
-          "title": "chore: batch m806 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6334,43 +6516,13 @@
           "title": "chore: batch m811 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19098,
-          "title": "chore: batch m810 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19093,
-          "title": "chore: batch m809 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19091,
-          "title": "chore: batch m808 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19086,
-          "title": "chore: batch m807 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19081,
-          "title": "chore: batch m806 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 57,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 50,
+        "merged": 49,
         "labeled": 24
       }
     },
@@ -7714,36 +7866,6 @@
           "title": "refactor(Lib/PadicHodge): share the cyclotomic twist identity with the cocharacter proof",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19096,
-          "title": "refactor(New/Congruences): use the standard orders lemma at Frobenius level zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19095,
-          "title": "refactor(New/Derivatives): use Tau Ceti’s coupling substitution at index zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19087,
-          "title": "refactor(Lib/GaloisRep): share conjugation invariance of the idempotent above a set",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19084,
-          "title": "refactor(Lib/CM): give the constant term in the theta pullback formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19083,
-          "title": "refactor(Lib/CM): reuse integrality of the rescaled parameter in the closure argument",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8880,36 +9002,6 @@
           "title": "refactor(Lib/PadicHodge): share the cyclotomic twist identity with the cocharacter proof",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19096,
-          "title": "refactor(New/Congruences): use the standard orders lemma at Frobenius level zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19095,
-          "title": "refactor(New/Derivatives): use Tau Ceti’s coupling substitution at index zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19087,
-          "title": "refactor(Lib/GaloisRep): share conjugation invariance of the idempotent above a set",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19084,
-          "title": "refactor(Lib/CM): give the constant term in the theta pullback formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19083,
-          "title": "refactor(Lib/CM): reuse integrality of the rescaled parameter in the closure argument",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -9345,12 +9437,6 @@
           "title": "refactor(New): share integrality of Gram correction rows",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19099,
-          "title": "refactor(Lib): share the Fock normalized measure comparison",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -9407,12 +9493,6 @@
           "title": "refactor(New): share integrality of Gram correction rows",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19099,
-          "title": "refactor(Lib): share the Fock normalized measure comparison",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -9441,180 +9521,6 @@
       ],
       "prs_batch_queue": [],
       "main_commits": 2,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "gathre": {
-      "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 19204,
-          "title": "doc(Lib/DiscreteSeries/Bessel): document isCompact_homogeneousBall",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19203,
-          "title": "doc(New/Determinant/Exchange): document contDiff_frameProjection",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19202,
-          "title": "doc(Lib/GaloisRep/Main): document symmetrise_sqrtChar_eq_zero_iff",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19201,
-          "title": "doc(Lib/Weil/Construction): document omega_val",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19132,
-          "title": "doc(Lib/General/Algebra): document Selmer.nsmul_quot_eq_zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19131,
-          "title": "doc(Lib/GaloisRep/Pseudocharacter): document isIdempotentElem_map_piMatrixUnit",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19130,
-          "title": "doc(Lib/GaloisRep/LocalGlobal): document isUnitary_localFormRep",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19129,
-          "title": "doc(Lib/DiscreteSeries/FlenstedJensen): document DiscreteSeries.conjTranspose_mem_blockDiagAlg",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19128,
-          "title": "doc(Lib/CM/Sigma): document translatedX_add_of_mem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19127,
-          "title": "doc(Lib/CM/Integrality): document smul_mem_multiSeriesRing",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19126,
-          "title": "doc(Lib/LocalGL/Iwahori): document permGL_mul_transvectionGL",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19124,
-          "title": "doc(Lib/Weil/Construction): document mapsTo_finitePart_of_translates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19123,
-          "title": "doc(Lib/LocalGL/Iwahori): document colVector_eq_zero_of_not_exists",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19122,
-          "title": "doc(Lib/DiscreteSeries/Theta): document oscRaise_eq",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19121,
-          "title": "doc(Lib/ClassField/Global): document ideleAt_locIdele_div_star_eq_one",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19120,
-          "title": "doc(Lib/CM/Integrality): document torsionValue_pow",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19119,
-          "title": "doc(Lib/CM): document mem_quadInt_of_eq_quadGen_or_conj",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19118,
-          "title": "doc(New/UpperBound/Objects): document scalar_commute_upOperator",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19117,
-          "title": "doc(New/Appendix/DiscreteSeries): document mul_frame_blocks_iff",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19116,
-          "title": "doc(Lib/Weil/Periods): document ratCoordMatrix_inr_inl_eq_zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19115,
-          "title": "doc(Lib/GaloisRep/Main): document QZChar.isOpenEmbedding_restrictScalarsHom_stepField",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19114,
-          "title": "doc(Lib/LocalGL/Iwahori): document hasFiniteCosets_partialCosets",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19113,
-          "title": "doc(Lib/Cohomology/Etale): document boundary_apply",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19112,
-          "title": "doc(New/UpperBound/Objects): document isSeparated_gridCentres_on",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 19116,
-          "title": "doc(Lib/Weil/Periods): document ratCoordMatrix_inr_inl_eq_zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19115,
-          "title": "doc(Lib/GaloisRep/Main): document QZChar.isOpenEmbedding_restrictScalarsHom_stepField",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19112,
-          "title": "doc(New/UpperBound/Objects): document isSeparated_gridCentres_on",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -9654,19 +9560,6 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "Deicyde": {
-      "association": "COLLABORATOR",
-      "tier": "maintainer_or_collaborator",
-      "prs_opened": [],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {
-        "labeled": 206,
-        "unlabeled": 1
-      }
-    },
     "homeowmorphism": {
       "association": "COLLABORATOR",
       "tier": "maintainer_or_collaborator",
@@ -9699,29 +9592,11 @@
     }
   },
   "zulip_stats": {
-    "Mirek Olšák": {
-      "messages": 6,
+    "Mario Carneiro": {
+      "messages": 1,
       "reactions_received": 4,
       "topics": {
-        "New results by Alpöge and anonymous author": 5,
-        "Understanding of the Mathematics": 1
-      }
-    },
-    "Benjamin": {
-      "messages": 4,
-      "reactions_received": 1,
-      "topics": {
-        "New results by Alpöge and anonymous author": 4
-      }
-    },
-    "David Michael Roberts": {
-      "messages": 21,
-      "reactions_received": 43,
-      "topics": {
-        "New results by Alpöge and anonymous author": 7,
-        "New proof in 300k lines": 12,
-        "Getting the standard material from Masullo into Tau Ceti": 1,
-        "Danger of reversing the human–tool relationship": 1
+        "New results by Alpöge and anonymous author": 1
       }
     },
     "Timothy Chow": {
@@ -9730,13 +9605,6 @@
       "topics": {
         "New results by Alpöge and anonymous author": 7,
         "TauCeti: analytic number theory roadmaps and GRH": 2
-      }
-    },
-    "Mario Carneiro": {
-      "messages": 1,
-      "reactions_received": 4,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1
       }
     },
     "Max Hawkins": {
@@ -9821,6 +9689,14 @@
         "Axiom conditional ERH announcement": 3
       }
     },
+    "Mirek Olšák": {
+      "messages": 6,
+      "reactions_received": 4,
+      "topics": {
+        "New results by Alpöge and anonymous author": 5,
+        "Understanding of the Mathematics": 1
+      }
+    },
     "Mauricio Collares": {
       "messages": 6,
       "reactions_received": 15,
@@ -9896,7 +9772,7 @@
     },
     "Jack McCarthy": {
       "messages": 39,
-      "reactions_received": 51,
+      "reactions_received": 52,
       "topics": {
         "New results by Alpöge and anonymous author": 3,
         "New proof in 300k lines": 25,
@@ -9980,6 +9856,23 @@
         "Axiom conditional ERH announcement": 3,
         "Short formulation of RH": 1,
         "Managing citations": 1
+      }
+    },
+    "Benjamin": {
+      "messages": 4,
+      "reactions_received": 1,
+      "topics": {
+        "New results by Alpöge and anonymous author": 4
+      }
+    },
+    "David Michael Roberts": {
+      "messages": 21,
+      "reactions_received": 43,
+      "topics": {
+        "New results by Alpöge and anonymous author": 7,
+        "New proof in 300k lines": 12,
+        "Getting the standard material from Masullo into Tau Ceti": 1,
+        "Danger of reversing the human–tool relationship": 1
       }
     },
     "Chris Birkbeck": {
@@ -10136,7 +10029,7 @@
     },
     "Daniel Ang": {
       "messages": 7,
-      "reactions_received": 6,
+      "reactions_received": 7,
       "topics": {
         "New proof in 300k lines": 7
       }
