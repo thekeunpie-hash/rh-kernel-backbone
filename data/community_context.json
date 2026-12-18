@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-18T15:08:12Z",
+  "generated_at": "2026-12-18T16:10:21Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20364,
+          "title": "refactor(New/OneLift): extract mean theta expansion in ThetaKernelEstimates.lean",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20363,
+          "title": "refactor(Lib/Weil): make simp calls terminal in VacuumProjections.lean",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20362,
+          "title": "chore(Lib/DiscreteSeries): remove unused simp argument in OpenOrbitIntegral.lean",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20361,
+          "title": "chore(Lib/Shimura): drop redundant import in EichlerShimura.lean",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20360,
+          "title": "doc(Lib/SiegelWeil/RallisInner/SharpData): add docstrings to `IsSharp.mass_ne_zero` and `norm_placeSign_le`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20359,
+          "title": "chore(New/Congruences/FirstOrder/AuxiliaryPrimeTie): replace deprecated `Finsupp.add_apply` with `add_apply`",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20358,
           "title": "refactor(Lib/Cohomology/PointClass/LinearIndependence): extract `exists_separating_graph_open` from `exists_map_separating_class`",
@@ -2020,12 +2056,6 @@
           "title": "refactor(Lib/SiegelWeil/SingularForms): extract block-mean helpers in CentreCoefficients",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19362,
-          "title": "refactor(Lib/Shimura/IntegralModel): extract PEL assembly helper in PELDataExistence",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2706,12 +2736,6 @@
           "title": "refactor(Lib/SiegelWeil/SingularForms): extract block-mean helpers in CentreCoefficients",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19362,
-          "title": "refactor(Lib/Shimura/IntegralModel): extract PEL assembly helper in PELDataExistence",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -3274,18 +3298,6 @@
           "title": "chore: batch m863 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19360,
-          "title": "chore: batch m862 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19358,
-          "title": "chore: batch m861 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3820,18 +3832,6 @@
         {
           "number": 19366,
           "title": "chore: batch m863 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19360,
-          "title": "chore: batch m862 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19358,
-          "title": "chore: batch m861 of 3 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -6991,7 +6991,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 139
+        "labeled": 138
       }
     },
     "gathre": {
@@ -7865,24 +7865,6 @@
           "title": "refactor(New/Determinant): share the block action on the extended edge of a turn",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19361,
-          "title": "refactor(Lib/Weil): cancel the left-invertible factors together in mul_coordMatrix_ne_zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19359,
-          "title": "refactor(Lib/GaloisRep): pull back membership in the equality locus in formEnd_ext",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19357,
-          "title": "refactor(New/OneLift): reuse rapid decay of the kernel product in the translation argument",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8599,24 +8581,6 @@
           "title": "refactor(New/Determinant): share the block action on the extended edge of a turn",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19361,
-          "title": "refactor(Lib/Weil): cancel the left-invertible factors together in mul_coordMatrix_ne_zero",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19359,
-          "title": "refactor(Lib/GaloisRep): pull back membership in the equality locus in formEnd_ext",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19357,
-          "title": "refactor(New/OneLift): reuse rapid decay of the kernel product in the translation argument",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -9028,25 +8992,6 @@
         "New results by Alpöge and anonymous author": 1
       }
     },
-    "Ian Shillito": {
-      "messages": 3,
-      "reactions_received": 11,
-      "topics": {
-        "New results by Alpöge and anonymous author": 3
-      }
-    },
-    "Chris Birkbeck": {
-      "messages": 43,
-      "reactions_received": 38,
-      "topics": {
-        "New results by Alpöge and anonymous author": 7,
-        "New proof in 300k lines": 14,
-        "Semantic alignment with literature": 5,
-        "Preserving formalisations no longer needed for GRH": 11,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 4,
-        "TauCeti: analytic number theory roadmaps and GRH": 2
-      }
-    },
     "Riccardo Brasca": {
       "messages": 36,
       "reactions_received": 56,
@@ -9056,6 +9001,13 @@
         "Axiom conditional ERH announcement": 2,
         "Semantic alignment with literature": 7,
         "Preserving formalisations no longer needed for GRH": 4
+      }
+    },
+    "Ian Shillito": {
+      "messages": 2,
+      "reactions_received": 4,
+      "topics": {
+        "New results by Alpöge and anonymous author": 2
       }
     },
     "shorya": {
@@ -9120,6 +9072,18 @@
         "New proof in 300k lines": 1,
         "Getting the standard material from Masullo into Tau Ceti": 2,
         "Short formulation of RH": 1
+      }
+    },
+    "Chris Birkbeck": {
+      "messages": 42,
+      "reactions_received": 36,
+      "topics": {
+        "New results by Alpöge and anonymous author": 6,
+        "New proof in 300k lines": 14,
+        "Semantic alignment with literature": 5,
+        "Preserving formalisations no longer needed for GRH": 11,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 4,
+        "TauCeti: analytic number theory roadmaps and GRH": 2
       }
     },
     "Floris van Doorn": {
@@ -9750,9 +9714,9 @@
     },
     {
       "topic": "New results by Alpöge and anonymous author",
-      "sender": "Ian Shillito",
+      "sender": "Mark MacDougal",
       "reactions": 7,
-      "snippet": "@**William Knapp-Cravens** maths is infinite, so it will last for a few more years still ;-)"
+      "snippet": "Levent shouldn't have tweeted anything until he was ready to release the entire Lean code."
     }
   ]
 }

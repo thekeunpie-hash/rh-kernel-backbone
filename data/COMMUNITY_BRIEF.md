@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-18T15:08:12Z)
+# Community Context Brief (Auto-generated 2026-12-18T16:10:21Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:32], merged PRs=91 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:139], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:32], merged PRs=89 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:138], merged PRs=0 (none), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=3 (#19728, #19709, #19465), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=122 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=128
-- **alkor2000** (`CONTRIBUTOR`): merged=114 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=337
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=119 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=125
+- **alkor2000** (`CONTRIBUTOR`): merged=113 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=342
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=57 [#19864, #19863, #19857, #19855, #19852], batch_queue=0 [], opened=167
 - **jr721721** (`NONE`): merged=21 [#19787, #19786, #19784, #19780, #19779], batch_queue=0 [], opened=34
 - **weiwensangsang** (`CONTRIBUTOR`): merged=6 [#19831, #19829, #19828, #19827, #19826], batch_queue=0 [], opened=195
@@ -26,8 +26,8 @@
 - **Jack McCarthy**: 39 msgs, 54 reactions
 - **David Michael Roberts**: 21 msgs, 43 reactions
 - **Ari Iustus**: 13 msgs, 42 reactions
-- **Chris Birkbeck**: 43 msgs, 38 reactions
 - **Marcelo Lynch**: 24 msgs, 38 reactions
+- **Chris Birkbeck**: 42 msgs, 36 reactions
 - **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
 - **Andrew Sutherland**: 3 msgs, 25 reactions
 - **Chris Henson**: 2 msgs, 25 reactions
@@ -41,9 +41,9 @@
 - **Thomas Murrills**: 22 msgs, 11 reactions
 - **Joseph Richey**: 9 msgs, 11 reactions
 - **Felix Pernegger**: 6 msgs, 11 reactions
-- **Ian Shillito**: 3 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Adam Topaz**: 9 msgs, 10 reactions
+- **Kim Morrison :bot:**: 7 msgs, 10 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New results by Alpöge and anonymous author] **David Loeffler** (rx:33): @_**Kang-Hao (Kenny) Lu|340318** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650074062): ```quote Could anyone bother to decode the shtukas pa
