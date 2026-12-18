@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-18T04:55:23Z",
+  "generated_at": "2026-12-18T05:56:33Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20272,
+          "title": "refactor(New/Spanning/RemainingTerms/LinkVectors): extract dotProduct_invLinkZPlus_positiveGram_mulVec",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20271,
+          "title": "chore(Lib/Cohomology/Hodge/Kunneth): remove unused classical tactic",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20270,
+          "title": "chore(Lib/Weil/Periods/ConstantTerm): replace deprecated toSquareBlockProp with toBlock",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20269,
+          "title": "doc(Lib/ClassField/Places/Ideles): document locIdele and ideleAt lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20268,
+          "title": "chore(Lib/GaloisRep/Main/AllRanks): drop unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20267,
+          "title": "chore(New/Derivatives/Vacuum/Scale): drop unused ComplexConjugate open",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20265,
           "title": "refactor(Lib/Weil/MixedModel/AdaptedSplitting): factor out private abbrev adelicFrame",
@@ -1756,30 +1792,6 @@
           "title": "refactor(New/Congruences): use TateTwist.pow_smul_eq_zero in SidePoints",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19268,
-          "title": "refactor(New/Congruences): use star_notMem_conjClosure in HeckeStrings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19267,
-          "title": "chore(Lib/Weil): drop unused Lib.Cohomology.Etale.Basic import in ThetaKernelDefs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19266,
-          "title": "refactor(New/Congruences): drop redundant wittPairing_constantAt_and_extensionForm wrapper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19265,
-          "title": "refactor(New/OneLift): use LevelPlaces.LevelForm.inner_eq_stdClassSum in TestedForms",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2592,30 +2604,6 @@
           "title": "refactor(New/Congruences): use TateTwist.pow_smul_eq_zero in SidePoints",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19268,
-          "title": "refactor(New/Congruences): use star_notMem_conjClosure in HeckeStrings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19267,
-          "title": "chore(Lib/Weil): drop unused Lib.Cohomology.Etale.Basic import in ThetaKernelDefs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19266,
-          "title": "refactor(New/Congruences): drop redundant wittPairing_constantAt_and_extensionForm wrapper",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19265,
-          "title": "refactor(New/OneLift): use LevelPlaces.LevelForm.inner_eq_stdClassSum in TestedForms",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -2627,6 +2615,12 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20266,
+          "title": "refactor(Lib/GaloisRep/Main/QuadraticStep): use Tau Ceti’s bound on primes above a rational prime",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20263,
           "title": "refactor(StepMatchingPairs): use Tau Ceti to choose places above conjugate pairs",
@@ -2647,7 +2641,7 @@
         },
         {
           "number": 20065,
-          "title": "refactor(BijectiveComparisons): reuse Tau Ceti fibre criterion for bijective comparisons",
+          "title": "refactor(BijectiveComparisons): reuse Tau Ceti for witnessed chains and comparison criteria",
           "state": "open",
           "batch_queue": false
         },
@@ -3403,7 +3397,7 @@
         },
         {
           "number": 19935,
-          "title": "refactor(Lib/LocalGL/Iwahori/HeckeDegrees): use Tau Ceti for partial coset duality",
+          "title": "refactor(Lib/LocalGL/Iwahori/HeckeDegrees): reuse Tau Ceti for partial Hecke operators",
           "state": "open",
           "batch_queue": false
         },
@@ -3445,7 +3439,7 @@
         },
         {
           "number": 19928,
-          "title": "refactor(Lib/General/Geometry/EtaleCharts): use Tau Ceti for étale coordinate lifting",
+          "title": "refactor(Lib/General/Geometry/EtaleCharts): reuse Tau Ceti for field tests and étale coordinates",
           "state": "open",
           "batch_queue": false
         },
@@ -3553,7 +3547,7 @@
         },
         {
           "number": 19909,
-          "title": "refactor(Lib/Cohomology/Hodge/GrothendieckSymbol): reuse Tau Ceti cofactor-minor and ideal-congruence lemmas",
+          "title": "refactor(Lib/Cohomology/Hodge/GrothendieckSymbol): reuse Tau Ceti for coordinate ideals and minors",
           "state": "open",
           "batch_queue": false
         },
@@ -4623,18 +4617,6 @@
           "title": "chore: batch m836 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19270,
-          "title": "chore: batch m835 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19264,
-          "title": "chore: batch m834 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5327,25 +5309,13 @@
           "title": "chore: batch m836 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19270,
-          "title": "chore: batch m835 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19264,
-          "title": "chore: batch m834 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 42,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 31,
+        "labeled": 32,
         "merged": 35
       }
     },
@@ -6829,7 +6799,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 156
+        "labeled": 154
       }
     },
     "gathre": {
@@ -7931,12 +7901,6 @@
           "title": "refactor(Lib/PadicHodge): share the formula for iterated Frobenius on letters",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19269,
-          "title": "refactor(New/Spanning/Frames): use the Gram size bound for basis vectors",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8873,12 +8837,6 @@
         {
           "number": 19271,
           "title": "refactor(Lib/PadicHodge): share the formula for iterated Frobenius on letters",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19269,
-          "title": "refactor(New/Spanning/Frames): use the Gram size bound for basis vectors",
           "state": "closed",
           "batch_queue": false
         }
