@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-18T10:01:55Z)
+# Community Context Brief (Auto-generated 2026-12-18T11:02:41Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:33], merged PRs=100 (#20228, #19853, #19791, #19777, #19771, #19769, #19767, #19764), main commits=42
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:143], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:33], merged PRs=98 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:142], merged PRs=0 (none), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=4 (#19728, #19709, #19465, #19355), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=135 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=142
-- **alkor2000** (`CONTRIBUTOR`): merged=122 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=315
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=131 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=138
+- **alkor2000** (`CONTRIBUTOR`): merged=121 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=321
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=57 [#19864, #19863, #19857, #19855, #19852], batch_queue=0 [], opened=167
 - **jr721721** (`NONE`): merged=21 [#19787, #19786, #19784, #19780, #19779], batch_queue=0 [], opened=34
 - **weiwensangsang** (`CONTRIBUTOR`): merged=6 [#19831, #19829, #19828, #19827, #19826], batch_queue=0 [], opened=195
@@ -24,9 +24,9 @@
 - **Jonathan Roy**: 290 msgs, 76 reactions
 - **Riccardo Brasca**: 38 msgs, 63 reactions
 - **Jack McCarthy**: 39 msgs, 54 reactions
-- **Chris Birkbeck**: 44 msgs, 43 reactions
 - **David Michael Roberts**: 21 msgs, 43 reactions
 - **Artie Khovanov**: 13 msgs, 42 reactions
+- **Chris Birkbeck**: 43 msgs, 38 reactions
 - **Marcelo Lynch**: 24 msgs, 38 reactions
 - **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
 - **Andrew Sutherland**: 3 msgs, 25 reactions
