@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-18T17:11:56Z)
+# Community Context Brief (Auto-generated 2026-12-18T18:13:03Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:32], merged PRs=88 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:137], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:42, merged:31], merged PRs=86 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:135], merged PRs=0 (none), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=3 (#19728, #19709, #19465), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=118 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=124
-- **alkor2000** (`CONTRIBUTOR`): merged=111 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=344
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=115 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=121
+- **alkor2000** (`CONTRIBUTOR`): merged=111 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=349
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=57 [#19864, #19863, #19857, #19855, #19852], batch_queue=0 [], opened=167
 - **jr721721** (`NONE`): merged=21 [#19787, #19786, #19784, #19780, #19779], batch_queue=0 [], opened=34
 - **weiwensangsang** (`CONTRIBUTOR`): merged=6 [#19831, #19829, #19828, #19827, #19826], batch_queue=0 [], opened=195
@@ -22,13 +22,12 @@
 - **David Loeffler**: 57 msgs, 146 reactions
 - **Kim Morrison**: 59 msgs, 98 reactions
 - **Jonathan Roy**: 289 msgs, 71 reactions
-- **Jack McCarthy**: 39 msgs, 54 reactions
+- **Jack McCarthy**: 38 msgs, 52 reactions
 - **Riccardo Brasca**: 33 msgs, 50 reactions
 - **Ari Iustus**: 13 msgs, 42 reactions
 - **Marcelo Lynch**: 24 msgs, 38 reactions
 - **David Michael Roberts**: 16 msgs, 37 reactions
 - **Chris Birkbeck**: 42 msgs, 36 reactions
-- **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
 - **Andrew Sutherland**: 3 msgs, 25 reactions
 - **Chris Henson**: 2 msgs, 25 reactions
 - **Timothy Chow**: 9 msgs, 23 reactions
@@ -44,10 +43,10 @@
 - **Violeta Hernández**: 1 msgs, 11 reactions
 - **Adam Topaz**: 9 msgs, 10 reactions
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
+- **Ashvin Swaminathan**: 1 msgs, 10 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
 - [New results by Alpöge and anonymous author] **David Loeffler** (rx:33): @_**Kang-Hao (Kenny) Lu|340318** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650074062): ```quote Could anyone bother to decode the shtukas pa
-- [New results by Alpöge and anonymous author] **Filippo A. E. Nuccio** (rx:27): @_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B
 - [New results by Alpöge and anonymous author] **Marcelo Lynch** (rx:23): ah, looks like it's even worse and the code is deliberately obfuscated  ```spoiler :robot: on obfuscation Yes, **extensively and systematically obfuscated**.  For example, the central arithmetic structure is literally named:  ```lean struct
 - [New results by Alpöge and anonymous author] **Chris Henson** (rx:23): I had held out some hope this delay meant that Anthropic would course correct and release a properly hosted project instead of lobbing this maintenance responsibility at the open-source community. What a disappointment.
 - [New results by Alpöge and anonymous author] **Alex Meiburg** (rx:19): @_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d
@@ -71,3 +70,4 @@
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:10): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
+- [New results by Alpöge and anonymous author] **Kim Morrison** (rx:9): @_**Weiyi Wang|873350** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650448164): ```quote Then I don't think there is anything that can and sho

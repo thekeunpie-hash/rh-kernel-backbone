@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-18T17:11:56Z",
+  "generated_at": "2026-12-18T18:13:03Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20376,
+          "title": "chore(Lib/DiscreteSeries): replace deprecated Perm.support in WeylCharacterFormula",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20375,
+          "title": "chore(Lib/Weil): drop unused public TauCeti imports in RealAndFinitePoints",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20374,
+          "title": "doc(Lib/PadicHodge): document mem_embeddingsAbove and mulZeta_toLinearMap",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20373,
+          "title": "chore(New/OneLift): replace non-terminal simp in HolomorphicIsolation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20372,
+          "title": "refactor(New/Determinant): extract localDatumLinear in EquivariantDifference",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20371,
+          "title": "refactor(Lib/SiegelWeil): split exists_mixedValue_eq_gaussian_mul",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20370,
           "title": "chore(Lib/Shimura): fix linter and deprecation warnings in BallModel.lean",
@@ -2062,12 +2098,6 @@
           "title": "refactor(Lib/Shimura/ComplexTheta): extract Poincaré series helpers in DimensionFormula",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19374,
-          "title": "refactor(Lib/Shimura/Uniformisation): extract jet-infinitesimal and chart-injectivity helpers in HolomorphicFamilies",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3280,18 +3310,6 @@
           "title": "chore: batch m866 of 3 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19373,
-          "title": "chore: batch m865 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19370,
-          "title": "chore: batch m864 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3810,26 +3828,14 @@
           "title": "chore: batch m866 of 3 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19373,
-          "title": "chore: batch m865 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19370,
-          "title": "chore: batch m864 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 46,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 32,
-        "labeled": 41
+        "labeled": 42,
+        "merged": 31
       }
     },
     "jr721721": {
@@ -6979,7 +6985,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 137
+        "labeled": 135
       }
     },
     "gathre": {
@@ -7829,24 +7835,6 @@
           "title": "refactor(New/Spanning/Bessel): use the fixed definite columns in the Gram calculation",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19372,
-          "title": "refactor(New/Spanning/Bessel): use the frame stabilizer in the free-column integral",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19371,
-          "title": "refactor(New/Spanning): use the sum of column spaces in the kernel extension",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19369,
-          "title": "refactor(New/Spanning): share the change of coordinates for lattice translations",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8539,24 +8527,6 @@
           "title": "refactor(New/Spanning/Bessel): use the fixed definite columns in the Gram calculation",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19372,
-          "title": "refactor(New/Spanning/Bessel): use the frame stabilizer in the free-column integral",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19371,
-          "title": "refactor(New/Spanning): use the sum of column spaces in the kernel extension",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19369,
-          "title": "refactor(New/Spanning): share the change of coordinates for lattice translations",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8679,25 +8649,6 @@
     }
   },
   "zulip_stats": {
-    "Eric Page": {
-      "messages": 2,
-      "reactions_received": 0,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2
-      }
-    },
-    "Filippo A. E. Nuccio": {
-      "messages": 15,
-      "reactions_received": 34,
-      "topics": {
-        "New results by Alpöge and anonymous author": 3,
-        "New proof in 300k lines": 6,
-        "Semantic alignment with literature": 2,
-        "Getting the standard material from Masullo into Tau Ceti": 1,
-        "Preserving formalisations no longer needed for GRH": 1,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 2
-      }
-    },
     "Timothy Chow": {
       "messages": 9,
       "reactions_received": 23,
@@ -8706,11 +8657,30 @@
         "TauCeti: analytic number theory roadmaps and GRH": 2
       }
     },
+    "Eric Page": {
+      "messages": 2,
+      "reactions_received": 0,
+      "topics": {
+        "New results by Alpöge and anonymous author": 2
+      }
+    },
     "Alex Meiburg": {
       "messages": 2,
       "reactions_received": 19,
       "topics": {
         "New results by Alpöge and anonymous author": 2
+      }
+    },
+    "Filippo A. E. Nuccio": {
+      "messages": 14,
+      "reactions_received": 7,
+      "topics": {
+        "New results by Alpöge and anonymous author": 2,
+        "New proof in 300k lines": 6,
+        "Semantic alignment with literature": 2,
+        "Getting the standard material from Masullo into Tau Ceti": 1,
+        "Preserving formalisations no longer needed for GRH": 1,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 2
       }
     },
     "Weiyi Wang": {
@@ -8828,10 +8798,10 @@
       }
     },
     "Jack McCarthy": {
-      "messages": 39,
-      "reactions_received": 54,
+      "messages": 38,
+      "reactions_received": 52,
       "topics": {
-        "New results by Alpöge and anonymous author": 3,
+        "New results by Alpöge and anonymous author": 2,
         "New proof in 300k lines": 25,
         "Can generalization go too far? How much is too much?": 5,
         "\"First of kind\" PRs needing human comment": 3,
@@ -8966,35 +8936,6 @@
       "reactions_received": 0,
       "topics": {
         "New results by Alpöge and anonymous author": 1
-      }
-    },
-    "Ian Shillito": {
-      "messages": 1,
-      "reactions_received": 1,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1
-      }
-    },
-    "shorya": {
-      "messages": 2,
-      "reactions_received": 0,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2
-      }
-    },
-    "Trey Cherry": {
-      "messages": 1,
-      "reactions_received": 1,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1
-      }
-    },
-    "Vilim Lendvaj": {
-      "messages": 2,
-      "reactions_received": 2,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1,
-        "New proof in 300k lines": 1
       }
     },
     "Barinder S Banwait": {
@@ -9208,6 +9149,13 @@
       "topics": {
         "New proof in 300k lines": 1,
         "Axiom conditional ERH announcement": 1
+      }
+    },
+    "Vilim Lendvaj": {
+      "messages": 1,
+      "reactions_received": 2,
+      "topics": {
+        "New proof in 300k lines": 1
       }
     },
     "Marc Huisinga": {
@@ -9462,12 +9410,6 @@
     },
     {
       "topic": "New results by Alpöge and anonymous author",
-      "sender": "Filippo A. E. Nuccio",
-      "reactions": 27,
-      "snippet": "@_**Kevin Buzzard|110038** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647955424): ```quote So in particular he's announcing a proof of ABC? B"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
       "sender": "Marcelo Lynch",
       "reactions": 23,
       "snippet": "ah, looks like it's even worse and the code is deliberately obfuscated  ```spoiler :robot: on obfuscation Yes, **extensively and systematically obfuscated**.  For example, the central arithmetic structure is literally named:  ```lean struct"
@@ -9693,6 +9635,12 @@
       "sender": "Mark MacDougal",
       "reactions": 7,
       "snippet": "Levent shouldn't have tweeted anything until he was ready to release the entire Lean code."
+    },
+    {
+      "topic": "New proof in 300k lines",
+      "sender": "Kim Morrison",
+      "reactions": 7,
+      "snippet": "(One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL"
     }
   ]
 }
