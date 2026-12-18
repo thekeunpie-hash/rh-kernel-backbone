@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:41:43Z",
+  "generated_at": "2026-12-18T10:51:57Z",
   "repo": "leanprover-community/riemann-hypothesis",
   "baseline_raw_lines": 17374215,
   "baseline_files": 175187,
@@ -510,8 +510,8 @@
     }
   ],
   "live_main": {
-    "sha": "406bf42fd",
-    "commit_date": "2026-12-18T00:10:19Z",
+    "sha": "7debf309b",
+    "commit_date": "2026-12-18T21:43:52+11:00",
     "toolchain": "leanprover/lean4:v4.37.0",
     "lean_files": 819,
     "total_lines": 489727,
@@ -522,8 +522,8 @@
     "heartbeat_options": 8,
     "files_delta_vs_v021": -174368,
     "lines_delta_vs_v021": -16884488,
-    "open_pr_count": 1107,
-    "measured_at": "2026-12-18T10:41:43Z"
+    "open_pr_count": 1109,
+    "measured_at": "2026-12-18T10:51:57Z"
   },
   "live_history": [
     {
@@ -11683,6 +11683,18 @@
       "import_lines": 7500,
       "backward_options": 1,
       "heartbeat_options": 8
+    },
+    {
+      "date": "2026-12-18T21:43:52+11:00",
+      "sha": "7debf309b",
+      "label": "main@7debf309b",
+      "toolchain": "leanprover/lean4:v4.37.0",
+      "lean_files": 819,
+      "total_lines": 489727,
+      "declarations": 25648,
+      "import_lines": 7500,
+      "backward_options": 1,
+      "heartbeat_options": 8
     }
   ],
   "stacked_pr_queue": [
@@ -12197,8 +12209,8 @@
     }
   ],
   "stewardship_standing": {
-    "measured_at": "2026-12-18T10:41:43Z",
-    "total_merged_prs": 15064,
+    "measured_at": "2026-12-18T10:51:57Z",
+    "total_merged_prs": 15065,
     "total_batch_queue_prs": 0,
     "entries": [
       {
@@ -12218,18 +12230,18 @@
           "ops_review": "Merges PRs and batch PRs on main"
         },
         "bio": "Research software engineer at the Lean FRO and Mathlib maintainer. On leanprover-community/riemann-hypothesis, Kim runs the sharded AWS and donor-runner CI builds (#101), merged the reviewed cleanup batches (#115, #150) and the Lean 4.37.0-rc1 upgrade (#185, 2026-11-23), and on 2026-11-25 moved the Alpöge-lineage cleanup to branch `alpoge` and based `main` on the readable edition of lsernau/grh-lean.",
-        "merged_direct": 602,
+        "merged_direct": 603,
         "merged_batch_extra": 0,
-        "merged_total": 602,
+        "merged_total": 603,
         "merged_prs": [
+          20328,
           20228,
           19853,
           19791,
           19777,
           19771,
           19769,
-          19767,
-          19764
+          19767
         ],
         "batch_landed_prs": [],
         "batch_queue_count": 0,
