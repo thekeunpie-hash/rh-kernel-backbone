@@ -1,87 +1,46 @@
 {
-  "generated_at": "2026-12-18T20:16:09Z",
+  "generated_at": "2026-12-18T21:17:33Z",
   "github": {
-    "joethegrapedev": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 20389,
-          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20300,
-          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20256,
-          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20205,
-          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20161,
-          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19823,
-          "title": "refactor(MatricesNearIdentity): reuse the inverse perturbation bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19770,
-          "title": "refactor(OneLift): reuse Tau Ceti’s range-compression determinant",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19721,
-          "title": "refactor(MatricesNearIdentity): reuse Mathlib’s Frobenius trace bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19674,
-          "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19500,
-          "title": "doc(GramDeterminant): describe basis completion",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19427,
-          "title": "refactor(MatrixPolynomials): reuse evaluation modulo a vanishing polynomial",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20395,
+          "title": "refactor(New/UpperBound/Objects/RowChain): extract blockTriangular_toBlocks₁₁",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20394,
+          "title": "chore(New/Spanning/Frames/RealBandLimits): replace deprecated pow_le_pow_left'",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20393,
+          "title": "refactor(Lib/Cohomology/Hodge/FixedPointFormula): split map_pointMap_map_scaledGraph_eq_smul_symbolClass",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20392,
+          "title": "doc(Lib/ClassField/Places/ValuationSubrings): document embedding prime and extension lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20391,
+          "title": "chore(Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure): make simp terminal in besselHaar₀_homogeneousBall",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20390,
+          "title": "chore(Lib/PadicHodge/Crystalline/HodgeTateForms): drop redundant Henselian import",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20388,
           "title": "refactor(New/Spanning/Frames/TopFloor): extract continuous step-extension and sphere a.e. helpers",
@@ -2874,6 +2833,83 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
+    "joethegrapedev": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 20389,
+          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20300,
+          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20256,
+          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20205,
+          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20161,
+          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19823,
+          "title": "refactor(MatricesNearIdentity): reuse the inverse perturbation bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19770,
+          "title": "refactor(OneLift): reuse Tau Ceti’s range-compression determinant",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19721,
+          "title": "refactor(MatricesNearIdentity): reuse Mathlib’s Frobenius trace bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19674,
+          "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19500,
+          "title": "doc(GramDeterminant): describe basis completion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19427,
+          "title": "refactor(MatrixPolynomials): reuse evaluation modulo a vanishing polynomial",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "kim-em": {
       "association": "COLLABORATOR",
       "tier": "maintainer_or_collaborator",
@@ -3393,12 +3429,6 @@
           "title": "chore: batch m869 of 8 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19389,
-          "title": "chore: batch m868 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3897,12 +3927,6 @@
         {
           "number": 19399,
           "title": "chore: batch m869 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19389,
-          "title": "chore: batch m868 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -6943,7 +6967,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 133
+        "labeled": 132
       }
     },
     "gathre": {
@@ -7745,36 +7769,6 @@
           "title": "refactor(New/Congruences/Lifting): use the letter-part inclusion in SafeMoves",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19393,
-          "title": "refactor(New/Congruences/Lifting): use the first filtration step for a single Galois element",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19392,
-          "title": "refactor(New/Appendix/DiscreteSeries): show continuity of the unitary sum in block coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19391,
-          "title": "refactor(New/Appendix/DiscreteSeries): share the recovery of the induced action",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19390,
-          "title": "refactor(New/Appendix/DiscreteSeries): reuse the adjoint identities for a unitary position",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19388,
-          "title": "refactor(New/Congruences): transport Ribet relations by the coefficient map",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8419,36 +8413,6 @@
           "title": "refactor(New/Congruences/Lifting): use the letter-part inclusion in SafeMoves",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19393,
-          "title": "refactor(New/Congruences/Lifting): use the first filtration step for a single Galois element",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19392,
-          "title": "refactor(New/Appendix/DiscreteSeries): show continuity of the unitary sum in block coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19391,
-          "title": "refactor(New/Appendix/DiscreteSeries): share the recovery of the induced action",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19390,
-          "title": "refactor(New/Appendix/DiscreteSeries): reuse the adjoint identities for a unitary position",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19388,
-          "title": "refactor(New/Congruences): transport Ribet relations by the coefficient map",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8571,35 +8535,6 @@
     }
   },
   "zulip_stats": {
-    "Timothy Chow": {
-      "messages": 9,
-      "reactions_received": 23,
-      "topics": {
-        "New results by Alpöge and anonymous author": 7,
-        "TauCeti: analytic number theory roadmaps and GRH": 2
-      }
-    },
-    "Filippo A. E. Nuccio": {
-      "messages": 14,
-      "reactions_received": 7,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2,
-        "New proof in 300k lines": 6,
-        "Semantic alignment with literature": 2,
-        "Getting the standard material from Masullo into Tau Ceti": 1,
-        "Preserving formalisations no longer needed for GRH": 1,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 2
-      }
-    },
-    "Weiyi Wang": {
-      "messages": 7,
-      "reactions_received": 13,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1,
-        "Short formulation of RH": 5,
-        "Nonconstructive axioms in Alpöge's proof": 1
-      }
-    },
     "Kim Morrison": {
       "messages": 59,
       "reactions_received": 98,
@@ -8626,10 +8561,10 @@
       }
     },
     "Mirek Olšák": {
-      "messages": 8,
+      "messages": 9,
       "reactions_received": 4,
       "topics": {
-        "New results by Alpöge and anonymous author": 7,
+        "New results by Alpöge and anonymous author": 8,
         "Understanding of the Mathematics": 1
       }
     },
@@ -8665,10 +8600,10 @@
       }
     },
     "Adam Topaz": {
-      "messages": 6,
-      "reactions_received": 10,
+      "messages": 3,
+      "reactions_received": 9,
       "topics": {
-        "New results by Alpöge and anonymous author": 6
+        "New results by Alpöge and anonymous author": 3
       }
     },
     "Jz Pan": {
@@ -8734,6 +8669,13 @@
         "New results by Alpöge and anonymous author": 1
       }
     },
+    "Luke Sernau": {
+      "messages": 1,
+      "reactions_received": 2,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1
+      }
+    },
     "Felix Pernegger": {
       "messages": 5,
       "reactions_received": 11,
@@ -8778,6 +8720,14 @@
         "Danger of reversing the human–tool relationship": 1
       }
     },
+    "Timothy Chow": {
+      "messages": 9,
+      "reactions_received": 23,
+      "topics": {
+        "New results by Alpöge and anonymous author": 7,
+        "TauCeti: analytic number theory roadmaps and GRH": 2
+      }
+    },
     "Mario Carneiro": {
       "messages": 1,
       "reactions_received": 4,
@@ -8814,11 +8764,32 @@
         "New results by Alpöge and anonymous author": 2
       }
     },
+    "Filippo A. E. Nuccio": {
+      "messages": 14,
+      "reactions_received": 7,
+      "topics": {
+        "New results by Alpöge and anonymous author": 2,
+        "New proof in 300k lines": 6,
+        "Semantic alignment with literature": 2,
+        "Getting the standard material from Masullo into Tau Ceti": 1,
+        "Preserving formalisations no longer needed for GRH": 1,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 2
+      }
+    },
     "Alex Meiburg": {
       "messages": 2,
       "reactions_received": 19,
       "topics": {
         "New results by Alpöge and anonymous author": 2
+      }
+    },
+    "Weiyi Wang": {
+      "messages": 7,
+      "reactions_received": 13,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1,
+        "Short formulation of RH": 5,
+        "Nonconstructive axioms in Alpöge's proof": 1
       }
     },
     "David Loeffler": {
@@ -8861,41 +8832,15 @@
       }
     },
     "Chris Birkbeck": {
-      "messages": 40,
-      "reactions_received": 36,
+      "messages": 37,
+      "reactions_received": 34,
       "topics": {
-        "New results by Alpöge and anonymous author": 4,
+        "New results by Alpöge and anonymous author": 1,
         "New proof in 300k lines": 14,
         "Semantic alignment with literature": 5,
         "Preserving formalisations no longer needed for GRH": 11,
         "Library design discrepancies between RH/Mathlib/TauCeti": 4,
         "TauCeti: analytic number theory roadmaps and GRH": 2
-      }
-    },
-    "Riccardo Brasca": {
-      "messages": 32,
-      "reactions_received": 50,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2,
-        "New proof in 300k lines": 17,
-        "Axiom conditional ERH announcement": 2,
-        "Semantic alignment with literature": 7,
-        "Preserving formalisations no longer needed for GRH": 4
-      }
-    },
-    "Ryan Smith": {
-      "messages": 1,
-      "reactions_received": 0,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1
-      }
-    },
-    "Mark MacDougal": {
-      "messages": 4,
-      "reactions_received": 7,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1,
-        "Nonconstructive axioms in Alpöge's proof": 3
       }
     },
     "Michel Hua": {
@@ -8925,6 +8870,16 @@
       "reactions_received": 7,
       "topics": {
         "New proof in 300k lines": 7
+      }
+    },
+    "Riccardo Brasca": {
+      "messages": 30,
+      "reactions_received": 49,
+      "topics": {
+        "New proof in 300k lines": 17,
+        "Axiom conditional ERH announcement": 2,
+        "Semantic alignment with literature": 7,
+        "Preserving formalisations no longer needed for GRH": 4
       }
     },
     "Michael Righi": {
@@ -9203,6 +9158,13 @@
         "Formalising Masullo's proof of GRH": 1
       }
     },
+    "Mark MacDougal": {
+      "messages": 3,
+      "reactions_received": 0,
+      "topics": {
+        "Nonconstructive axioms in Alpöge's proof": 3
+      }
+    },
     "Ahmad Hassanat": {
       "messages": 1,
       "reactions_received": 0,
@@ -9403,15 +9365,15 @@
     },
     {
       "topic": "New results by Alpöge and anonymous author",
-      "sender": "Weiyi Wang",
-      "reactions": 11,
-      "snippet": "Then I don't think there is anything that can and should be discussed here until better code is released"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
       "sender": "Kevin Buzzard",
       "reactions": 11,
       "snippet": "People are working under the assumption that deliberate obfuscation is what happened and I have credible evidence that they are wrong, but I do not yet have a clear explanation of what actually happened."
+    },
+    {
+      "topic": "New results by Alpöge and anonymous author",
+      "sender": "Weiyi Wang",
+      "reactions": 11,
+      "snippet": "Then I don't think there is anything that can and should be discussed here until better code is released"
     },
     {
       "topic": "New proof in 300k lines",
@@ -9534,16 +9496,16 @@
       "snippet": "https://math.mit.edu/~drew/alpoge-anon-claude/"
     },
     {
-      "topic": "New results by Alpöge and anonymous author",
-      "sender": "Mark MacDougal",
-      "reactions": 7,
-      "snippet": "Levent shouldn't have tweeted anything until he was ready to release the entire Lean code."
-    },
-    {
       "topic": "New proof in 300k lines",
       "sender": "Kim Morrison",
       "reactions": 7,
       "snippet": "(One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL"
+    },
+    {
+      "topic": "New proof in 300k lines",
+      "sender": "David Loeffler",
+      "reactions": 7,
+      "snippet": "We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig"
     }
   ]
 }
