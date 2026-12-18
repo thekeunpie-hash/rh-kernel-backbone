@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-18T03:54:01Z",
+  "generated_at": "2026-12-18T04:55:23Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20265,
+          "title": "refactor(Lib/Weil/MixedModel/AdaptedSplitting): factor out private abbrev adelicFrame",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20264,
+          "title": "chore(New/Congruences/GaloisRepresentations/RowsFromEigensystems): remove unused classical",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20262,
+          "title": "chore(New/UpperBound/Divisibility/HeckeEdges): replace deprecated mul_le_one'",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20261,
+          "title": "doc(New/OneLift/ComparisonOperator/ExchangeData): document isDominantWithGap lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20260,
+          "title": "chore(Lib/Shimura/IntegralModel/PELDataExistence): drop unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20259,
+          "title": "chore(New/Determinant/Norms/VectorKernel): drop unused Space open",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20255,
           "title": "refactor(Lib/CM/Integrality/TorsionValues): extract translateHeight_nonneg",
@@ -1744,12 +1780,6 @@
           "title": "refactor(New/OneLift): use LevelPlaces.LevelForm.inner_eq_stdClassSum in TestedForms",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19263,
-          "title": "refactor(Lib/Weil): extract shared New.finMultiplier_div_norm_sq helper",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2586,16 +2616,1233 @@
           "title": "refactor(New/OneLift): use LevelPlaces.LevelForm.inner_eq_stdClassSum in TestedForms",
           "state": "closed",
           "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 65,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "weiwensangsang": {
+      "association": "CONTRIBUTOR",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 20263,
+          "title": "refactor(StepMatchingPairs): use Tau Ceti to choose places above conjugate pairs",
+          "state": "open",
+          "batch_queue": false
         },
         {
-          "number": 19263,
-          "title": "refactor(Lib/Weil): extract shared New.finMultiplier_div_norm_sq helper",
+          "number": 20258,
+          "title": "refactor(CrystallineRings): simplify approximation and the kernel of θ",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20257,
+          "title": "refactor(Lib/GLn): reuse Tau Ceti for Weyl pairing bounds and matrix identities",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20065,
+          "title": "refactor(BijectiveComparisons): reuse Tau Ceti fibre criterion for bijective comparisons",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20064,
+          "title": "refactor(FloorMeasures): use Tau Ceti for Plancherel inequalities",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20062,
+          "title": "refactor(Lib/CM/Integrality/IntegralSections): reuse Tau Ceti theta normal form and coefficient integrality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20059,
+          "title": "refactor(New/Derivatives/Vacuum/JetIntegrality): use TauCeti.jetPairing_map_prod_pow_mul_subst_mem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20058,
+          "title": "refactor(New/Spanning/RemainingTerms): use Tau Ceti for vanishing forms in LatticesOfCorank",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20057,
+          "title": "refactor(Lib/DiscreteSeries/FlenstedJensen): reuse Tau Ceti for right derivatives and bump convolution",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20056,
+          "title": "refactor(Lib/GaloisRep/Pseudocharacter): use Tau Ceti for spanning scalar criteria and trace limits",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20055,
+          "title": "refactor(Lib/GaloisRep/BaseChange/CommutingHeckeFamilies): use Tau Ceti for retraction Hecke operators",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20054,
+          "title": "refactor(Lib/General/Groups): use Tau Ceti for profinite character duality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20053,
+          "title": "refactor(Lib/Shimura/GoodReduction/TorsionSizes): reuse Tau Ceti shift-bound transfer",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20052,
+          "title": "refactor(New/Congruences/Selmer/StickelbergerLine): use Tau Ceti cleared Euler product",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20051,
+          "title": "refactor(Lib/ClassField/GaloisCohomology/TateIndexFormula): use Tau Ceti for equivariant map count",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20050,
+          "title": "refactor(Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction): use Tau Ceti for K-dominance and simplify triangular scaling",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20049,
+          "title": "refactor(New/Spanning/Unfolding/ReducedPoints): use Tau Ceti for upper-unitriangular reduction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20048,
+          "title": "refactor(OneLift): reuse Tau Ceti Fock matrix-coefficient decay",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20047,
+          "title": "refactor(New/Derivatives/Sharpness): use Tau Ceti for derivative norm lower bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20046,
+          "title": "refactor(DiscreteSeries/Theta): use Tau Ceti block-rule Casimir identities",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20045,
+          "title": "refactor(Lib/PadicComparison/Duality/GoodPairs): use Tau Ceti for multihomogeneous ideals, away localizations, and étale roots",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20044,
+          "title": "refactor(Lib/Weil/Construction/FiniteMultiplier): use Tau Ceti for order-four sign and lattice vacuum",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20043,
+          "title": "refactor(ClassField/Places): reuse Tau Ceti for p-adic decomposition group embeddings",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20042,
+          "title": "refactor(Lib/Cohomology/ProperBaseChange/PlaceSpace): use Tau Ceti for fraction graphs and local-ring points",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20041,
+          "title": "refactor(PadicComparison/Completion): use Tau Ceti for derived-complete cohomology and completion extensions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20040,
+          "title": "refactor(New/Congruences/Selmer): reuse Tau Ceti tie-defect bounds in Untied",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20039,
+          "title": "refactor(New/Appendix/DiscreteSeries): delegate position group structure to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20038,
+          "title": "refactor(Lib/PadicComparison/CrystallineFrobenius): use Tau Ceti for ideal divisibility, Frobenius congruences, and tensor twists",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20037,
+          "title": "refactor(Lib/PadicHodge/BlochKato): use Tau Ceti for Hodge basis and cocycle lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20036,
+          "title": "refactor(TopCorrelation): use Tau Ceti for invariant step extensions and integral nonnegativity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20035,
+          "title": "refactor(Lib/PadicHodge/Kisin/KummerChartDeRham): use Tau Ceti for different bounds and value-field descent",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20034,
+          "title": "refactor(Lib/PadicComparison/Primitive/ComparisonTheorem): use Tau Ceti for valuative lifts and Galois continuity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20033,
+          "title": "refactor(Lib/Shimura/TraceFormula/DefiniteTrace): use Tau Ceti for the weighted trace formula",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20032,
+          "title": "refactor(Lib/PadicHodge/Kisin): reuse Tau Ceti results in KummerChartExistence",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20031,
+          "title": "refactor(Lib/PadicComparison/Primitive/PeriodCoefficients): use Tau Ceti for Witt ideal, completion, and near-zero proofs",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20030,
+          "title": "refactor(Lib/GaloisRep/Main/SeedRepresentation): use Tau Ceti for equivariant extension, prime complements, and safe places",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20029,
+          "title": "refactor(Lib/PadicHodge/ArtinSchreierSequence): reuse Tau Ceti Artin–Schreier–Witt results",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20028,
+          "title": "refactor(Lib/Adelic/TraceFormula/CoprimeFactors): reuse Tau Ceti idempotent radical and topology lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20027,
+          "title": "refactor(Lib/Adelic/TraceFormula/ChangingSigns): use Tau Ceti for elliptic similitude sign changes",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20026,
+          "title": "refactor(Lib/Weil/DualPair): reuse Tau Ceti for the compact pair action on Fock polynomials",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20025,
+          "title": "refactor(Lib/General/NumberTheory/PadicLimitsValuation): use Tau Ceti for norm-pair closure limits",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20024,
+          "title": "refactor(New/Appendix/DiscreteSeries/Periods): use Tau Ceti for Laplace volume bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20023,
+          "title": "refactor(New/Spanning/Bessel): use Tau Ceti orbital majorants in CutTailBound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20022,
+          "title": "refactor(Lib/PadicHodge/Kisin/Bicommutant): use Tau Ceti for bicommutant and extensions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20021,
+          "title": "refactor(Lib/General/Measure/IntegralOperators): use Tau Ceti for product L² contractions",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20020,
+          "title": "refactor(Lib/DiscreteSeries/Holomorphic): use Tau Ceti for the transvection decay bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20019,
+          "title": "refactor(Lib/CM/FormalGroup): use Tau Ceti for Lubin-Tate parameter scaling",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20018,
+          "title": "refactor(Lib/Cohomology/Hodge/CupProduct): reuse Tau Ceti for total Ext and external products",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20017,
+          "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): use Tau Ceti for Witt lifting, cyclotomic divisibility, and derived-complete independence",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20016,
+          "title": "refactor(New/Determinant/Chain/NormOfChain): reuse Tau Ceti for chain determinant ratio",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20015,
+          "title": "refactor(Lib/Cohomology/Hodge/Site): use Tau Ceti for Hodge pairs and universal points",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20014,
+          "title": "refactor(Lib/GLn/SchurModule/SchurNorm): use Tau Ceti compound and Kronecker norm bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20013,
+          "title": "refactor(New/Spanning): use Tau Ceti for Bessel frame volume ratio and determinant bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20012,
+          "title": "refactor(New/Appendix/DiscreteSeries): reuse Tau Ceti matrix bounds in Localization",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20011,
+          "title": "refactor(Lib/DiscreteSeries/Haar): use Tau Ceti for Cayley chart change of variables",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20010,
+          "title": "refactor(Lib/Shimura/GoodReduction): use Tau Ceti for Poincaré kernel and Gauss sums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20009,
+          "title": "refactor(PadicComparison/Descent/TestCovers): use Tau Ceti for p-adic test covers and cells",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20008,
+          "title": "refactor(Lib/Shimura/Uniformisation/AppellHumbert): use Tau Ceti for dilation and doubling equations",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20007,
+          "title": "refactor(Lib/Cohomology/Etale/RelativeChains): delegate locally zero vanishing, transfer, and Mayer-Vietoris gluing to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20006,
+          "title": "refactor(Lib/Shimura/AbelianScheme/TangentCoordinates): use Tau Ceti for étale and Lie charts",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20005,
+          "title": "refactor(FixedRatios): reuse Tau Ceti for filtration descent, Newton lifting, and ratio descent",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20004,
+          "title": "refactor(New/Spanning/MainTerm): reuse Tau Ceti for the orbital Kloosterman sum integral",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20003,
+          "title": "refactor(LocalGL/Shintani/LiftingGreenCharacters): use Tau Ceti for torus means, Frobenius orbits, and Hall maps",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20002,
+          "title": "refactor(New/Spanning): use Tau Ceti for full-fixer and minor bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20001,
+          "title": "refactor(New/UpperBound/ElementaryDivisors/FrobeniusFactors): reuse Tau Ceti conjugation and filtration lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20000,
+          "title": "refactor(Weil/Fock/OscillatorPair): reuse Tau Ceti harmonic matrix-coefficient theorems",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19999,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat): reuse Tau Ceti for floor-group and Bessel congruence proofs",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19998,
+          "title": "refactor(Lib/PadicHodge/Limit/CrystallineLimit): delegate period descent, matrix quotients, trace bounds, and span limits to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19997,
+          "title": "refactor(Lib/GaloisRep/Hilbert90/UnitaryGroups): use Tau Ceti for twisted root descent",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19996,
+          "title": "refactor(Lib/GaloisRep/BaseChange): use Tau Ceti for congruence-level matching and tame adelic descent",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19995,
+          "title": "refactor(PackingAndSobolev): reuse Tau Ceti cube Sobolev trace bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19994,
+          "title": "refactor(New/Spanning/Unfolding/FillingAdmissible): reuse Tau Ceti filling degree and moment bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19993,
+          "title": "refactor(Lib/GLn/SchurModule/Polarisation): use Tau Ceti for unitary determinant polarisation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19992,
+          "title": "refactor(Lib/Cohomology/TorsionTheories): use Tau Ceti for tensor classes, quotient sieves, slices, and closed loci",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19991,
+          "title": "refactor(Lib/PadicHodge/Kisin/FrameTheorem): delegate frame, saturation, descent, and congruence proofs to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19990,
+          "title": "refactor(Lib/ClassField/Global): use Tau Ceti for power indices and existence",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19989,
+          "title": "refactor(New/Reduction/Data): reuse Tau Ceti for admissible ranks, scales, and prime windows",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19987,
+          "title": "refactor(Adelic/Reduction): delegate adelic Minkowski second theorem to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19986,
+          "title": "refactor(Lib/Adelic/Unitary/WeakApproximation): use Tau Ceti for unitary weak approximation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19985,
+          "title": "refactor(New/UpperBound/ElementaryDivisors): use Tau Ceti for flag index, defect detection, and slab bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19984,
+          "title": "refactor(New/Congruences/FirstOrder/RibetLemma): use Tau Ceti for gluing, determinants, and cocycle torsion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19983,
+          "title": "refactor(FourierTransforms): use Tau Ceti for compact quotient Fourier analysis",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19982,
+          "title": "refactor(GaloisRep/Hilbert90): use Tau Ceti for tame Hilbert 90",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19981,
+          "title": "refactor(Lib/CM/Sigma): reuse Tau Ceti for CM theta sections and isogeny pullbacks",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19980,
+          "title": "refactor(New/Derivatives/Divisibility/Count): use Tau Ceti for charged direction substitutions and jet bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19979,
+          "title": "refactor(Lib/Cohomology/PointClass): reuse Tau Ceti for Galois closure, integral lifting, and cone affine charts",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19978,
+          "title": "refactor(DiscreteSeries): reuse Tau Ceti open flag orbit and Jacobian",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19977,
+          "title": "refactor(Lib/DiscreteSeries/Bessel): use TauCeti for level dilations, free entries, Eichler form, and Bessel tubes",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19976,
+          "title": "refactor(Lib/Cyclotomic/Voronoi): delegate Stickelberger bound to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19975,
+          "title": "refactor(Lib/LocalGL/Iwahori/SphericalExponents): use Tau Ceti parahoric swap and descent",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19974,
+          "title": "refactor(Lib/PadicComparison/Descent/AlmostDescent): reuse Tau Ceti for valuation covers, saturation, and quotient invariance",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19973,
+          "title": "refactor(Lib/PadicComparison): use Tau Ceti for divided-power lifts and Koszul exactness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19972,
+          "title": "refactor(Lib/DiscreteSeries/Bessel): delegate Schur's bound to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19971,
+          "title": "refactor(Lib/GaloisRep/BaseChange): use Tau Ceti for pro-p Iwahori Hilbert 90 and double-coset matching",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19970,
+          "title": "refactor(Lib/CM/Sigma): reuse Tau Ceti reduced sigma and theta-space dimension",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19969,
+          "title": "refactor(Lib/ClassField/HeckeL/IdelicThetaSum): use Tau Ceti for idelic theta-sum estimate",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19968,
+          "title": "refactor(Lib/Shimura/GoodReduction/MultiplicativeNorm): use Tau Ceti for averaged pull-backs and kernel shift bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19967,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat/BigCell): delegate big cell decomposition to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19966,
+          "title": "refactor(Lib/Adelic/Reduction/FirstMinimumShortBases): reuse Tau Ceti framed hermitian space results",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19965,
+          "title": "refactor(Lib/CM): reuse Tau Ceti for Galois conjugation of CM curves",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19964,
+          "title": "refactor(Lib/Shimura/Uniformisation/LieExponential): delegate chart exponential to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19963,
+          "title": "refactor(New/Congruences/FirstOrder/RibetMatrices): use Tau Ceti for trace ideal, block rows, and character rows",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19962,
+          "title": "refactor(Lib/Shimura/ThetaModuli/FlatClosure): reuse Tau Ceti cut-out flatness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19961,
+          "title": "refactor(New/Congruences/FirstOrder): use Tau Ceti for norm deformations, logarithms and line transfer",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19960,
+          "title": "refactor(Lib/GLn/SchurModule): reuse Tau Ceti multi-place dual Weyl basis in MinorBasis",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19959,
+          "title": "refactor(New/Derivatives): use Tau Ceti for Frobenius congruences",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19958,
+          "title": "refactor(PadicHodge/PeriodRings/Ainf): reuse Tau Ceti for residue Frobenius and divisibility",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19957,
+          "title": "refactor(Lib/Cohomology/Etale): use Tau Ceti for spectrum colimits and test-ring envelopes",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19956,
+          "title": "refactor(Lib/General/Analysis/HolomorphicIntegrals): use Tau Ceti for dilation linearity and Osgood's lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19955,
+          "title": "refactor(Lib/Cohomology/ProjectiveLine): use Tau Ceti for Tate module flatness and cyclotomic roots",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19954,
+          "title": "refactor(Lib/GaloisRep/BaseChange/TwistedTraceIdentity): use Tau Ceti for double counting and cyclic Kronecker traces",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19953,
+          "title": "refactor(Lib/General/Algebra): prove HasBaseChange.devissage via TauCeti ExtWithAction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19952,
+          "title": "refactor(Lib/Cohomology/Etale): reuse Tau Ceti dense subfunctor and cohomology lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19951,
+          "title": "refactor(Lib/General/LinearAlgebra/Eigenvalues): use Tau Ceti for sorting, joint eigenvectors, and Sylvester's law",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19950,
+          "title": "refactor(Lib/DiscreteSeries/Haar/TotalMass): deduce U(n) total mass from Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19949,
+          "title": "refactor(PadicComparison/Primitive/Periods): use Tau Ceti for Witt-vector base change modulo p",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19948,
+          "title": "refactor(Lib/GaloisRep/LocalGlobal): use Tau Ceti for tame characters, prime quotients, and semiconjugate scalars",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19947,
+          "title": "refactor(New/Derivatives/Vacuum): use Tau Ceti for Fock line derivatives and power-series line tests",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19946,
+          "title": "refactor(Lib/ClassField/GreenbergWiles): use Tau Ceti for trivialised cocycles and corestriction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19945,
+          "title": "refactor(New/Appendix/DiscreteSeries/GaussianShape): reuse Tau Ceti weight-sum and decay bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19944,
+          "title": "refactor(PadicComparison): delegate periodicSeq hom lemmas to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19943,
+          "title": "refactor(Lib/GaloisRep/WeightCongruence): use Tau Ceti for rank, free weights, and uniform closure",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19942,
+          "title": "refactor(Lib/PadicHodge): reuse TauCeti power-series congruence span in RadiusLemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19941,
+          "title": "refactor(New/Derivatives/Sharpness/LeastValuation): use Tau Ceti linear-span coefficient witness",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19940,
+          "title": "refactor(Lib/Cohomology/Etale/ProperFunctors): use Tau Ceti chain induction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19939,
+          "title": "refactor(Cohomology/Hodge): use Tau Ceti for tangent Jacobian ratios",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19938,
+          "title": "refactor(New/Congruences/FitTwistsExist): use Tau Ceti for prime-weighted budget bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19937,
+          "title": "refactor(Lib/GaloisRep/BaseChange): reuse Tau Ceti cocycle gluing and nonzero-trace transfer",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19936,
+          "title": "refactor(New/UpperBound/Kernels): use Tau Ceti for Gaussian jet bounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19935,
+          "title": "refactor(Lib/LocalGL/Iwahori/HeckeDegrees): use Tau Ceti for partial coset duality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19934,
+          "title": "refactor(Lib/CM): use Tau Ceti covolume Chowla–Selberg mean and genus bijection",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19933,
+          "title": "refactor(Lib/CM/Integrality/LogTheta): reuse Tau Ceti substitution subrings",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19932,
+          "title": "refactor(Lib/Shimura/HeckeTower): delegate signed-frame automorphism rigidity to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19931,
+          "title": "refactor(Lib/General/Algebra/LongExactSequences): use Tau Ceti for diagram chases and Ext equivalences",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19930,
+          "title": "refactor(Lib/General/LinearAlgebra/MinorProducts): use Tau Ceti for minor analyticity and Fischer's inequality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19929,
+          "title": "refactor(Lib/General/Groups/CharacterTheory): reuse Tau Ceti pi-tensor and idempotent-coefficient lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19928,
+          "title": "refactor(Lib/General/Geometry/EtaleCharts): use Tau Ceti for étale coordinate lifting",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19927,
+          "title": "refactor(Lib/General/NumberTheory/LatticeCovolumes): use Tau Ceti for orthogonal-complement Jacobi identities",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19926,
+          "title": "refactor(Lib/Shimura/Uniformisation): use Tau Ceti for signature, lattice index and torsion count",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19925,
+          "title": "refactor(Lib/Adelic/Witt/IwasawaDecomposition): use Tau Ceti for compact Witt and Iwasawa factorization",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19924,
+          "title": "refactor(Lib/PadicHodge/TateSen): reuse Tau Ceti for B_dR invariants and support minimality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19923,
+          "title": "refactor(New/OneLift/FalseLifts/BlocksAndCosets): use Tau Ceti block ratios for annihilating rows",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19922,
+          "title": "refactor(Lib/GaloisRep/BaseChange): delegate Shintani inflation and twisted-norm powers to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19921,
+          "title": "refactor(Lib/GaloisRep/Pseudocharacter): use Tau Ceti for matrix-algebra intertwiners, retracts, and trace nondegeneracy",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19920,
+          "title": "refactor(New/Derivatives/Sharpness/NearPairs): delegate factorial loss bounds to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19918,
+          "title": "refactor(Lib/LocalGL): use Tau Ceti for root-chain orthogonality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19917,
+          "title": "refactor(Lib/Cohomology/SmoothBaseChange): use Tau Ceti for smooth-chart closed-class descent",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19916,
+          "title": "refactor(New/Congruences/FirstOrder/TrianglePrimes): use Tau Ceti for prime-power surjectivity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19915,
+          "title": "refactor(Lib/ClassField/HeckeCharacter/AlgebraicValues): use Tau Ceti for algebraic Hecke character norms and powers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19914,
+          "title": "refactor(Lib/SiegelWeil/OneVector): delegate content-index zeta bound to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19913,
+          "title": "refactor(Lib/PadicComparison/Primitive/TiltProducts): use Tau Ceti for tilt products and partition stability",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19912,
+          "title": "refactor(New/Determinant): use Tau Ceti period detection bounds in DeepLevelVanishing",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19911,
+          "title": "refactor(New/Spanning/Unfolding/Packing): reuse Tau Ceti frame rigidity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19910,
+          "title": "refactor(General/Algebra): reuse Tau Ceti length bounds and Fitting ideal lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19909,
+          "title": "refactor(Lib/Cohomology/Hodge/GrothendieckSymbol): reuse Tau Ceti cofactor-minor and ideal-congruence lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19908,
+          "title": "refactor(Lib/DiscreteSeries/Bruhat/QuadricBlocks): use Tau Ceti fiber-convolution symmetry",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19907,
+          "title": "refactor(New/Appendix/DiscreteSeries): delegate flag-lowering and trace identities to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19906,
+          "title": "refactor(Lib/GaloisRep/Main): use Tau Ceti for cuspidal congruence matrix lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19905,
+          "title": "refactor(Lib/GaloisRep/Main/SplitCase): use Tau Ceti for characteristic polynomial approximation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19904,
+          "title": "refactor(Lib/General/Algebra): reuse Tau Ceti substitution bound in SeriesBounds",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19903,
+          "title": "refactor(Lib/General/LinearAlgebra): reuse Tau Ceti in HermiteForm",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19902,
+          "title": "refactor(Lib/Weil/CompactLift/DefiniteThetaLift): use Tau Ceti definite block rule",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19901,
+          "title": "refactor(Lib/GLn/SchurModule): use Tau Ceti tight frame theorem in GramMatrix",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19899,
+          "title": "refactor(New/Determinant/Exchange/RealVectors): use Tau Ceti for smooth local Witt theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19898,
+          "title": "refactor(New/Congruences/Lifting): reuse Tau Ceti valuation-sum bound in SidePoints",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19897,
+          "title": "refactor(Lib/General/Algebra/LevelModulus): use Tau Ceti for positive-degree polynomial descent",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19896,
+          "title": "refactor(New/Congruences/FirstOrder): use Tau Ceti for common unit rows and triangular products",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19895,
+          "title": "refactor(Lib/LocalGL/Green): use Tau Ceti for existence of faithful characters",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19894,
+          "title": "refactor(Lib/Shimura/CongruenceRelation/KernelReduction): use Tau Ceti for Cartier's theorem on cosets",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19893,
+          "title": "refactor(Lib/SiegelWeil/Tower/RealConeIntegral): use Tau Ceti for product-norm power bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19892,
+          "title": "refactor(Lib/Weil/Periods/BesselIntegral): reuse Tau Ceti's unitriangular reduction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19831,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixFrame): delegate matrix and factorization lemmas to Tau Ceti",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19830,
+          "title": "refactor(Lib/PadicHodge/Characters): delegate unramified character periods and twists to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19829,
+          "title": "refactor(Lib/PadicHodge/Crystalline): delegate HodgeTateJumps proofs to Tau Ceti",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19828,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): use Tau Ceti for period-matrix basis and frame lemmas",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19827,
+          "title": "refactor(Lib/PadicHodge/Limit/TraceLimit): use Tau Ceti for Hodge–Tate trace bounds and limits",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19826,
+          "title": "refactor(Lib/PadicHodge): unify Amax with Tau Ceti and delegate period-ring proofs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19824,
+          "title": "refactor(Cohomology/PointClass): use Tau Ceti for projective line product, prime lifting, and Ext transfer",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19822,
+          "title": "refactor(Lib/PadicHodge/Crystalline/Regularity): use Tau Ceti for regularity, retractions, and polynomial transfer",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19821,
+          "title": "refactor(Lib/PadicHodge/Kisin/Charts): reuse Tau Ceti chart, Frobenius, and fixed-subalgebra results",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19820,
+          "title": "refactor(Lib/LocalGL/Iwahori/SortedExponents): use Tau Ceti for sorted pro-p Iwahori exponents",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19818,
+          "title": "refactor(Lib/LocalGL/Green): use Tau Ceti for label characters, idempotents, and twists",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19816,
+          "title": "refactor(Lib/LocalGL/Shintani/CosetDescent): use Tau Ceti for Shintani character lifts",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19813,
+          "title": "refactor(Lib/LocalGL/Green/TauFunctions): delegate Green character proofs to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19683,
+          "title": "refactor(Cohomology/Etale): reuse Tau Ceti TestRing and projective_free",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 19831,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixFrame): delegate matrix and factorization lemmas to Tau Ceti",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19829,
+          "title": "refactor(Lib/PadicHodge/Crystalline): delegate HodgeTateJumps proofs to Tau Ceti",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19828,
+          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): use Tau Ceti for period-matrix basis and frame lemmas",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19827,
+          "title": "refactor(Lib/PadicHodge/Limit/TraceLimit): use Tau Ceti for Hodge–Tate trace bounds and limits",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19826,
+          "title": "refactor(Lib/PadicHodge): unify Amax with Tau Ceti and delegate period-ring proofs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19822,
+          "title": "refactor(Lib/PadicHodge/Crystalline/Regularity): use Tau Ceti for regularity, retractions, and polynomial transfer",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 65,
+      "main_commits": 12,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "joethegrapedev": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 20256,
+          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20205,
+          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20161,
+          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19823,
+          "title": "refactor(MatricesNearIdentity): reuse the inverse perturbation bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19770,
+          "title": "refactor(OneLift): reuse Tau Ceti’s range-compression determinant",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19721,
+          "title": "refactor(MatricesNearIdentity): reuse Mathlib’s Frobenius trace bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19674,
+          "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19500,
+          "title": "doc(GramDeterminant): describe basis completion",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19427,
+          "title": "refactor(MatrixPolynomials): reuse evaluation modulo a vanishing polynomial",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -3388,18 +4635,6 @@
           "title": "chore: batch m834 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19260,
-          "title": "chore: batch m833 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19256,
-          "title": "chore: batch m832 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4104,26 +5339,14 @@
           "title": "chore: batch m834 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19260,
-          "title": "chore: batch m833 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19256,
-          "title": "chore: batch m832 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 42,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 36,
-        "labeled": 28
+        "labeled": 31,
+        "merged": 35
       }
     },
     "sqrt-of-2": {
@@ -5488,65 +6711,6 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "joethegrapedev": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 20205,
-          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20161,
-          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19823,
-          "title": "refactor(MatricesNearIdentity): reuse the inverse perturbation bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19770,
-          "title": "refactor(OneLift): reuse Tau Ceti’s range-compression determinant",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19721,
-          "title": "refactor(MatricesNearIdentity): reuse Mathlib’s Frobenius trace bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19674,
-          "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19500,
-          "title": "doc(GramDeterminant): describe basis completion",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19427,
-          "title": "refactor(MatrixPolynomials): reuse evaluation modulo a vanishing polynomial",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "maaz7409": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
@@ -5665,7 +6829,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 157
+        "labeled": 156
       }
     },
     "gathre": {
@@ -5783,1146 +6947,6 @@
       "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "weiwensangsang": {
-      "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 20065,
-          "title": "refactor(BijectiveComparisons): reuse Tau Ceti fibre criterion for bijective comparisons",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20064,
-          "title": "refactor(FloorMeasures): use Tau Ceti for Plancherel inequalities",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20062,
-          "title": "refactor(Lib/CM/Integrality/IntegralSections): reuse Tau Ceti theta normal form and coefficient integrality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20059,
-          "title": "refactor(New/Derivatives/Vacuum/JetIntegrality): use TauCeti.jetPairing_map_prod_pow_mul_subst_mem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20058,
-          "title": "refactor(New/Spanning/RemainingTerms): use Tau Ceti for vanishing forms in LatticesOfCorank",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20057,
-          "title": "refactor(Lib/DiscreteSeries/FlenstedJensen): reuse Tau Ceti for right derivatives and bump convolution",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20056,
-          "title": "refactor(Lib/GaloisRep/Pseudocharacter): use Tau Ceti for spanning scalar criteria and trace limits",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20055,
-          "title": "refactor(Lib/GaloisRep/BaseChange/CommutingHeckeFamilies): use Tau Ceti for retraction Hecke operators",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20054,
-          "title": "refactor(Lib/General/Groups): use Tau Ceti for profinite character duality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20053,
-          "title": "refactor(Lib/Shimura/GoodReduction/TorsionSizes): reuse Tau Ceti shift-bound transfer",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20052,
-          "title": "refactor(New/Congruences/Selmer/StickelbergerLine): use Tau Ceti cleared Euler product",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20051,
-          "title": "refactor(Lib/ClassField/GaloisCohomology/TateIndexFormula): use Tau Ceti for equivariant map count",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20050,
-          "title": "refactor(Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction): use Tau Ceti for K-dominance and simplify triangular scaling",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20049,
-          "title": "refactor(New/Spanning/Unfolding/ReducedPoints): use Tau Ceti for upper-unitriangular reduction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20048,
-          "title": "refactor(OneLift): reuse Tau Ceti Fock matrix-coefficient decay",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20047,
-          "title": "refactor(New/Derivatives/Sharpness): use Tau Ceti for derivative norm lower bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20046,
-          "title": "refactor(DiscreteSeries/Theta): use Tau Ceti block-rule Casimir identities",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20045,
-          "title": "refactor(Lib/PadicComparison/Duality/GoodPairs): use Tau Ceti for multihomogeneous ideals, away localizations, and étale roots",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20044,
-          "title": "refactor(Lib/Weil/Construction/FiniteMultiplier): use Tau Ceti for order-four sign and lattice vacuum",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20043,
-          "title": "refactor(ClassField/Places): reuse Tau Ceti for p-adic decomposition group embeddings",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20042,
-          "title": "refactor(Lib/Cohomology/ProperBaseChange/PlaceSpace): use Tau Ceti for fraction graphs and local-ring points",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20041,
-          "title": "refactor(PadicComparison/Completion): use Tau Ceti for derived-complete cohomology and completion extensions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20040,
-          "title": "refactor(New/Congruences/Selmer): reuse Tau Ceti tie-defect bounds in Untied",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20039,
-          "title": "refactor(New/Appendix/DiscreteSeries): delegate position group structure to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20038,
-          "title": "refactor(Lib/PadicComparison/CrystallineFrobenius): use Tau Ceti for ideal divisibility, Frobenius congruences, and tensor twists",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20037,
-          "title": "refactor(Lib/PadicHodge/BlochKato): use Tau Ceti for Hodge basis and cocycle lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20036,
-          "title": "refactor(TopCorrelation): use Tau Ceti for invariant step extensions and integral nonnegativity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20035,
-          "title": "refactor(Lib/PadicHodge/Kisin/KummerChartDeRham): use Tau Ceti for different bounds and value-field descent",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20034,
-          "title": "refactor(Lib/PadicComparison/Primitive/ComparisonTheorem): use Tau Ceti for valuative lifts and Galois continuity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20033,
-          "title": "refactor(Lib/Shimura/TraceFormula/DefiniteTrace): use Tau Ceti for the weighted trace formula",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20032,
-          "title": "refactor(Lib/PadicHodge/Kisin): reuse Tau Ceti results in KummerChartExistence",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20031,
-          "title": "refactor(Lib/PadicComparison/Primitive/PeriodCoefficients): use Tau Ceti for Witt ideal, completion, and near-zero proofs",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20030,
-          "title": "refactor(Lib/GaloisRep/Main/SeedRepresentation): use Tau Ceti for equivariant extension, prime complements, and safe places",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20029,
-          "title": "refactor(Lib/PadicHodge/ArtinSchreierSequence): reuse Tau Ceti Artin–Schreier–Witt results",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20028,
-          "title": "refactor(Lib/Adelic/TraceFormula/CoprimeFactors): reuse Tau Ceti idempotent radical and topology lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20027,
-          "title": "refactor(Lib/Adelic/TraceFormula/ChangingSigns): use Tau Ceti for elliptic similitude sign changes",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20026,
-          "title": "refactor(Lib/Weil/DualPair): reuse Tau Ceti for the compact pair action on Fock polynomials",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20025,
-          "title": "refactor(Lib/General/NumberTheory/PadicLimitsValuation): use Tau Ceti for norm-pair closure limits",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20024,
-          "title": "refactor(New/Appendix/DiscreteSeries/Periods): use Tau Ceti for Laplace volume bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20023,
-          "title": "refactor(New/Spanning/Bessel): use Tau Ceti orbital majorants in CutTailBound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20022,
-          "title": "refactor(Lib/PadicHodge/Kisin/Bicommutant): use Tau Ceti for bicommutant and extensions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20021,
-          "title": "refactor(Lib/General/Measure/IntegralOperators): use Tau Ceti for product L² contractions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20020,
-          "title": "refactor(Lib/DiscreteSeries/Holomorphic): use Tau Ceti for the transvection decay bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20019,
-          "title": "refactor(Lib/CM/FormalGroup): use Tau Ceti for Lubin-Tate parameter scaling",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20018,
-          "title": "refactor(Lib/Cohomology/Hodge/CupProduct): reuse Tau Ceti for total Ext and external products",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20017,
-          "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): use Tau Ceti for Witt lifting, cyclotomic divisibility, and derived-complete independence",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20016,
-          "title": "refactor(New/Determinant/Chain/NormOfChain): reuse Tau Ceti for chain determinant ratio",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20015,
-          "title": "refactor(Lib/Cohomology/Hodge/Site): use Tau Ceti for Hodge pairs and universal points",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20014,
-          "title": "refactor(Lib/GLn/SchurModule/SchurNorm): use Tau Ceti compound and Kronecker norm bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20013,
-          "title": "refactor(New/Spanning): use Tau Ceti for Bessel frame volume ratio and determinant bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20012,
-          "title": "refactor(New/Appendix/DiscreteSeries): reuse Tau Ceti matrix bounds in Localization",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20011,
-          "title": "refactor(Lib/DiscreteSeries/Haar): use Tau Ceti for Cayley chart change of variables",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20010,
-          "title": "refactor(Lib/Shimura/GoodReduction): use Tau Ceti for Poincaré kernel and Gauss sums",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20009,
-          "title": "refactor(PadicComparison/Descent/TestCovers): use Tau Ceti for p-adic test covers and cells",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20008,
-          "title": "refactor(Lib/Shimura/Uniformisation/AppellHumbert): use Tau Ceti for dilation and doubling equations",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20007,
-          "title": "refactor(Lib/Cohomology/Etale/RelativeChains): delegate locally zero vanishing, transfer, and Mayer-Vietoris gluing to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20006,
-          "title": "refactor(Lib/Shimura/AbelianScheme/TangentCoordinates): use Tau Ceti for étale and Lie charts",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20005,
-          "title": "refactor(FixedRatios): reuse Tau Ceti for filtration descent, Newton lifting, and ratio descent",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20004,
-          "title": "refactor(New/Spanning/MainTerm): reuse Tau Ceti for the orbital Kloosterman sum integral",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20003,
-          "title": "refactor(LocalGL/Shintani/LiftingGreenCharacters): use Tau Ceti for torus means, Frobenius orbits, and Hall maps",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20002,
-          "title": "refactor(New/Spanning): use Tau Ceti for full-fixer and minor bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20001,
-          "title": "refactor(New/UpperBound/ElementaryDivisors/FrobeniusFactors): reuse Tau Ceti conjugation and filtration lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20000,
-          "title": "refactor(Weil/Fock/OscillatorPair): reuse Tau Ceti harmonic matrix-coefficient theorems",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19999,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat): reuse Tau Ceti for floor-group and Bessel congruence proofs",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19998,
-          "title": "refactor(Lib/PadicHodge/Limit/CrystallineLimit): delegate period descent, matrix quotients, trace bounds, and span limits to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19997,
-          "title": "refactor(Lib/GaloisRep/Hilbert90/UnitaryGroups): use Tau Ceti for twisted root descent",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19996,
-          "title": "refactor(Lib/GaloisRep/BaseChange): use Tau Ceti for congruence-level matching and tame adelic descent",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19995,
-          "title": "refactor(PackingAndSobolev): reuse Tau Ceti cube Sobolev trace bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19994,
-          "title": "refactor(New/Spanning/Unfolding/FillingAdmissible): reuse Tau Ceti filling degree and moment bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19993,
-          "title": "refactor(Lib/GLn/SchurModule/Polarisation): use Tau Ceti for unitary determinant polarisation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19992,
-          "title": "refactor(Lib/Cohomology/TorsionTheories): use Tau Ceti for tensor classes, quotient sieves, slices, and closed loci",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19991,
-          "title": "refactor(Lib/PadicHodge/Kisin/FrameTheorem): delegate frame, saturation, descent, and congruence proofs to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19990,
-          "title": "refactor(Lib/ClassField/Global): use Tau Ceti for power indices and existence",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19989,
-          "title": "refactor(New/Reduction/Data): reuse Tau Ceti for admissible ranks, scales, and prime windows",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19987,
-          "title": "refactor(Adelic/Reduction): delegate adelic Minkowski second theorem to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19986,
-          "title": "refactor(Lib/Adelic/Unitary/WeakApproximation): use Tau Ceti for unitary weak approximation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19985,
-          "title": "refactor(New/UpperBound/ElementaryDivisors): use Tau Ceti for flag index, defect detection, and slab bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19984,
-          "title": "refactor(New/Congruences/FirstOrder/RibetLemma): use Tau Ceti for gluing, determinants, and cocycle torsion",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19983,
-          "title": "refactor(Lib/General/Analysis/FourierTransforms): use Tau Ceti for compact quotient Fourier analysis and parametric decay",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19982,
-          "title": "refactor(GaloisRep/Hilbert90): use Tau Ceti for tame Hilbert 90",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19981,
-          "title": "refactor(Lib/CM/Sigma): reuse Tau Ceti for CM theta sections and isogeny pullbacks",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19980,
-          "title": "refactor(New/Derivatives/Divisibility/Count): use Tau Ceti for charged direction substitutions and jet bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19979,
-          "title": "refactor(Lib/Cohomology/PointClass): reuse Tau Ceti for Galois closure, integral lifting, and cone affine charts",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19978,
-          "title": "refactor(DiscreteSeries): reuse Tau Ceti open flag orbit and Jacobian",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19977,
-          "title": "refactor(Lib/DiscreteSeries/Bessel): use TauCeti for level dilations, free entries, Eichler form, and Bessel tubes",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19976,
-          "title": "refactor(Lib/Cyclotomic/Voronoi): delegate Stickelberger bound to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19975,
-          "title": "refactor(Lib/LocalGL/Iwahori/SphericalExponents): use Tau Ceti parahoric swap and descent",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19974,
-          "title": "refactor(Lib/PadicComparison/Descent/AlmostDescent): reuse Tau Ceti for valuation covers, saturation, and quotient invariance",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19973,
-          "title": "refactor(Lib/PadicComparison): use Tau Ceti for divided-power lifts and Koszul exactness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19972,
-          "title": "refactor(Lib/DiscreteSeries/Bessel): delegate Schur's bound to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19971,
-          "title": "refactor(Lib/GaloisRep/BaseChange): use Tau Ceti for pro-p Iwahori Hilbert 90 and double-coset matching",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19970,
-          "title": "refactor(Lib/CM/Sigma): reuse Tau Ceti reduced sigma and theta-space dimension",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19969,
-          "title": "refactor(Lib/ClassField/HeckeL/IdelicThetaSum): use Tau Ceti for idelic theta-sum estimate",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19968,
-          "title": "refactor(Lib/Shimura/GoodReduction/MultiplicativeNorm): use Tau Ceti for averaged pull-backs and kernel shift bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19967,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat/BigCell): delegate big cell decomposition to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19966,
-          "title": "refactor(Lib/Adelic/Reduction/FirstMinimumShortBases): reuse Tau Ceti framed hermitian space results",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19965,
-          "title": "refactor(Lib/CM): reuse Tau Ceti for Galois conjugation of CM curves",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19964,
-          "title": "refactor(Lib/Shimura/Uniformisation/LieExponential): delegate chart exponential to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19963,
-          "title": "refactor(New/Congruences/FirstOrder/RibetMatrices): use Tau Ceti for trace ideal, block rows, and character rows",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19962,
-          "title": "refactor(Lib/Shimura/ThetaModuli/FlatClosure): reuse Tau Ceti cut-out flatness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19961,
-          "title": "refactor(New/Congruences/FirstOrder): use Tau Ceti for norm deformations, logarithms and line transfer",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19960,
-          "title": "refactor(Lib/GLn/SchurModule): reuse Tau Ceti multi-place dual Weyl basis in MinorBasis",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19959,
-          "title": "refactor(New/Derivatives): use Tau Ceti for Frobenius congruences",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19958,
-          "title": "refactor(PadicHodge/PeriodRings/Ainf): reuse Tau Ceti for residue Frobenius and divisibility",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19957,
-          "title": "refactor(Lib/Cohomology/Etale): use Tau Ceti for spectrum colimits and test-ring envelopes",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19956,
-          "title": "refactor(Lib/General/Analysis/HolomorphicIntegrals): use Tau Ceti for dilation linearity and Osgood's lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19955,
-          "title": "refactor(Lib/Cohomology/ProjectiveLine): use Tau Ceti for Tate module flatness and cyclotomic roots",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19954,
-          "title": "refactor(Lib/GaloisRep/BaseChange/TwistedTraceIdentity): use Tau Ceti for double counting and cyclic Kronecker traces",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19953,
-          "title": "refactor(Lib/General/Algebra): prove HasBaseChange.devissage via TauCeti ExtWithAction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19952,
-          "title": "refactor(Lib/Cohomology/Etale): reuse Tau Ceti dense subfunctor and cohomology lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19951,
-          "title": "refactor(Lib/General/LinearAlgebra/Eigenvalues): use Tau Ceti for sorting, joint eigenvectors, and Sylvester's law",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19950,
-          "title": "refactor(Lib/DiscreteSeries/Haar/TotalMass): deduce U(n) total mass from Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19949,
-          "title": "refactor(PadicComparison/Primitive/Periods): use Tau Ceti for Witt-vector base change modulo p",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19948,
-          "title": "refactor(Lib/GaloisRep/LocalGlobal): use Tau Ceti for tame characters, prime quotients, and semiconjugate scalars",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19947,
-          "title": "refactor(New/Derivatives/Vacuum): use Tau Ceti for Fock line derivatives and power-series line tests",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19946,
-          "title": "refactor(Lib/ClassField/GreenbergWiles): use Tau Ceti for trivialised cocycles and corestriction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19945,
-          "title": "refactor(New/Appendix/DiscreteSeries/GaussianShape): reuse Tau Ceti weight-sum and decay bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19944,
-          "title": "refactor(PadicComparison): delegate periodicSeq hom lemmas to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19943,
-          "title": "refactor(Lib/GaloisRep/WeightCongruence): use Tau Ceti for rank, free weights, and uniform closure",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19942,
-          "title": "refactor(Lib/PadicHodge): reuse TauCeti power-series congruence span in RadiusLemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19941,
-          "title": "refactor(New/Derivatives/Sharpness/LeastValuation): use Tau Ceti linear-span coefficient witness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19940,
-          "title": "refactor(Lib/Cohomology/Etale/ProperFunctors): use Tau Ceti chain induction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19939,
-          "title": "refactor(Cohomology/Hodge): use Tau Ceti for tangent Jacobian ratios",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19938,
-          "title": "refactor(New/Congruences/FitTwistsExist): use Tau Ceti for prime-weighted budget bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19937,
-          "title": "refactor(Lib/GaloisRep/BaseChange): reuse Tau Ceti cocycle gluing and nonzero-trace transfer",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19936,
-          "title": "refactor(New/UpperBound/Kernels): use Tau Ceti for Gaussian jet bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19935,
-          "title": "refactor(Lib/LocalGL/Iwahori/HeckeDegrees): use Tau Ceti for partial coset duality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19934,
-          "title": "refactor(Lib/CM): use Tau Ceti covolume Chowla–Selberg mean and genus bijection",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19933,
-          "title": "refactor(Lib/CM/Integrality/LogTheta): reuse Tau Ceti substitution subrings",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19932,
-          "title": "refactor(Lib/Shimura/HeckeTower): delegate signed-frame automorphism rigidity to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19931,
-          "title": "refactor(Lib/General/Algebra/LongExactSequences): use Tau Ceti for diagram chases and Ext equivalences",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19930,
-          "title": "refactor(Lib/General/LinearAlgebra/MinorProducts): use Tau Ceti for minor analyticity and Fischer's inequality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19929,
-          "title": "refactor(Lib/General/Groups/CharacterTheory): reuse Tau Ceti pi-tensor and idempotent-coefficient lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19928,
-          "title": "refactor(Lib/General/Geometry/EtaleCharts): use Tau Ceti for étale coordinate lifting",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19927,
-          "title": "refactor(Lib/General/NumberTheory/LatticeCovolumes): use Tau Ceti for orthogonal-complement Jacobi identities",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19926,
-          "title": "refactor(Lib/Shimura/Uniformisation): use Tau Ceti for signature, lattice index and torsion count",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19925,
-          "title": "refactor(Lib/Adelic/Witt/IwasawaDecomposition): use Tau Ceti for compact Witt and Iwasawa factorization",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19924,
-          "title": "refactor(Lib/PadicHodge/TateSen): reuse Tau Ceti for B_dR invariants and support minimality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19923,
-          "title": "refactor(New/OneLift/FalseLifts/BlocksAndCosets): use Tau Ceti block ratios for annihilating rows",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19922,
-          "title": "refactor(Lib/GaloisRep/BaseChange): delegate Shintani inflation and twisted-norm powers to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19921,
-          "title": "refactor(Lib/GaloisRep/Pseudocharacter): use Tau Ceti for matrix-algebra intertwiners, retracts, and trace nondegeneracy",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19920,
-          "title": "refactor(New/Derivatives/Sharpness/NearPairs): delegate factorial loss bounds to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19918,
-          "title": "refactor(Lib/LocalGL): use Tau Ceti for root-chain orthogonality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19917,
-          "title": "refactor(Lib/Cohomology/SmoothBaseChange): use Tau Ceti for smooth-chart closed-class descent",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19916,
-          "title": "refactor(New/Congruences/FirstOrder/TrianglePrimes): use Tau Ceti for prime-power surjectivity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19915,
-          "title": "refactor(Lib/ClassField/HeckeCharacter/AlgebraicValues): use Tau Ceti for algebraic Hecke character norms and powers",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19914,
-          "title": "refactor(Lib/SiegelWeil/OneVector): delegate content-index zeta bound to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19913,
-          "title": "refactor(Lib/PadicComparison/Primitive/TiltProducts): use Tau Ceti for tilt products and partition stability",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19912,
-          "title": "refactor(New/Determinant): use Tau Ceti period detection bounds in DeepLevelVanishing",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19911,
-          "title": "refactor(New/Spanning/Unfolding/Packing): reuse Tau Ceti frame rigidity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19910,
-          "title": "refactor(General/Algebra): reuse Tau Ceti length bounds and Fitting ideal lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19909,
-          "title": "refactor(Lib/Cohomology/Hodge/GrothendieckSymbol): reuse Tau Ceti cofactor-minor and ideal-congruence lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19908,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat/QuadricBlocks): use Tau Ceti fiber-convolution symmetry",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19907,
-          "title": "refactor(New/Appendix/DiscreteSeries): delegate flag-lowering and trace identities to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19906,
-          "title": "refactor(Lib/GaloisRep/Main): use Tau Ceti for cuspidal congruence matrix lemmas",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19905,
-          "title": "refactor(Lib/GaloisRep/Main/SplitCase): use Tau Ceti for characteristic polynomial approximation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19904,
-          "title": "refactor(Lib/General/Algebra): reuse Tau Ceti substitution bound in SeriesBounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19903,
-          "title": "refactor(Lib/General/LinearAlgebra): reuse Tau Ceti in HermiteForm",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19902,
-          "title": "refactor(Lib/Weil/CompactLift/DefiniteThetaLift): use Tau Ceti definite block rule",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19901,
-          "title": "refactor(Lib/GLn/SchurModule): use Tau Ceti tight frame theorem in GramMatrix",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19899,
-          "title": "refactor(New/Determinant/Exchange/RealVectors): use Tau Ceti for smooth local Witt theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19898,
-          "title": "refactor(New/Congruences/Lifting): reuse Tau Ceti valuation-sum bound in SidePoints",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19897,
-          "title": "refactor(Lib/General/Algebra/LevelModulus): use Tau Ceti for positive-degree polynomial descent",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19896,
-          "title": "refactor(New/Congruences/FirstOrder): use Tau Ceti for common unit rows and triangular products",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19895,
-          "title": "refactor(Lib/LocalGL/Green): use Tau Ceti for existence of faithful characters",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19894,
-          "title": "refactor(Lib/Shimura/CongruenceRelation/KernelReduction): use Tau Ceti for Cartier's theorem on cosets",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19893,
-          "title": "refactor(Lib/SiegelWeil/Tower/RealConeIntegral): use Tau Ceti for product-norm power bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19892,
-          "title": "refactor(Lib/Weil/Periods/BesselIntegral): reuse Tau Ceti's unitriangular reduction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19831,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixFrame): delegate matrix and factorization lemmas to Tau Ceti",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19830,
-          "title": "refactor(Lib/PadicHodge/Characters): delegate unramified character periods and twists to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19829,
-          "title": "refactor(Lib/PadicHodge/Crystalline): delegate HodgeTateJumps proofs to Tau Ceti",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19828,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): use Tau Ceti for period-matrix basis and frame lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19827,
-          "title": "refactor(Lib/PadicHodge/Limit/TraceLimit): use Tau Ceti for Hodge–Tate trace bounds and limits",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19826,
-          "title": "refactor(Lib/PadicHodge): unify Amax with Tau Ceti and delegate period-ring proofs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19824,
-          "title": "refactor(Cohomology/PointClass): use Tau Ceti for projective line product, prime lifting, and Ext transfer",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19822,
-          "title": "refactor(Lib/PadicHodge/Crystalline/Regularity): use Tau Ceti for regularity, retractions, and polynomial transfer",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19821,
-          "title": "refactor(Lib/PadicHodge/Kisin/Charts): reuse Tau Ceti chart, Frobenius, and fixed-subalgebra results",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19820,
-          "title": "refactor(Lib/LocalGL/Iwahori/SortedExponents): use Tau Ceti for sorted pro-p Iwahori exponents",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19818,
-          "title": "refactor(Lib/LocalGL/Green): use Tau Ceti for label characters, idempotents, and twists",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19816,
-          "title": "refactor(Lib/LocalGL/Shintani/CosetDescent): use Tau Ceti for Shintani character lifts",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19813,
-          "title": "refactor(Lib/LocalGL/Green/TauFunctions): delegate Green character proofs to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19683,
-          "title": "refactor(Cohomology/Etale): reuse Tau Ceti TestRing and projective_free",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 19831,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixFrame): delegate matrix and factorization lemmas to Tau Ceti",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19829,
-          "title": "refactor(Lib/PadicHodge/Crystalline): delegate HodgeTateJumps proofs to Tau Ceti",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19828,
-          "title": "refactor(Lib/PadicHodge/Kisin/PeriodMatrixBasis): use Tau Ceti for period-matrix basis and frame lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19827,
-          "title": "refactor(Lib/PadicHodge/Limit/TraceLimit): use Tau Ceti for Hodge–Tate trace bounds and limits",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19826,
-          "title": "refactor(Lib/PadicHodge): unify Amax with Tau Ceti and delegate period-ring proofs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19822,
-          "title": "refactor(Lib/PadicHodge/Crystalline/Regularity): use Tau Ceti for regularity, retractions, and polynomial transfer",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 12,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -7913,48 +7937,6 @@
           "title": "refactor(New/Spanning/Frames): use the Gram size bound for basis vectors",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19262,
-          "title": "refactor(Lib/Cohomology): test vanishing through the Yoneda equivalence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19261,
-          "title": "refactor(Lib/ClassField): restrict the residue character to each factor",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19259,
-          "title": "refactor(Lib/SiegelWeil): split the idele directly in the Tate integrand",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19258,
-          "title": "refactor(New/Spanning): share right translation through the real frame",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19257,
-          "title": "refactor(New/Congruences): use the order of the root of unity in the depth step",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19255,
-          "title": "refactor(New/UpperBound): compare the prime loss formulas without splitting cases",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19254,
-          "title": "refactor(Lib/General/Algebra): use Tau Ceti derivatives under change of coefficients",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8899,48 +8881,6 @@
           "title": "refactor(New/Spanning/Frames): use the Gram size bound for basis vectors",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19262,
-          "title": "refactor(Lib/Cohomology): test vanishing through the Yoneda equivalence",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19261,
-          "title": "refactor(Lib/ClassField): restrict the residue character to each factor",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19259,
-          "title": "refactor(Lib/SiegelWeil): split the idele directly in the Tate integrand",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19258,
-          "title": "refactor(New/Spanning): share right translation through the real frame",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19257,
-          "title": "refactor(New/Congruences): use the order of the root of unity in the depth step",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19255,
-          "title": "refactor(New/UpperBound): compare the prime loss formulas without splitting cases",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19254,
-          "title": "refactor(Lib/General/Algebra): use Tau Ceti derivatives under change of coefficients",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -9333,14 +9273,6 @@
     }
   },
   "zulip_stats": {
-    "Timothy Chow": {
-      "messages": 9,
-      "reactions_received": 23,
-      "topics": {
-        "New results by Alpöge and anonymous author": 7,
-        "TauCeti: analytic number theory roadmaps and GRH": 2
-      }
-    },
     "Max Hawkins": {
       "messages": 1,
       "reactions_received": 0,
@@ -9380,6 +9312,14 @@
         "Getting the standard material from Masullo into Tau Ceti": 1,
         "Library design discrepancies between RH/Mathlib/TauCeti": 2,
         "Preserving formalisations no longer needed for GRH": 1
+      }
+    },
+    "Timothy Chow": {
+      "messages": 9,
+      "reactions_received": 23,
+      "topics": {
+        "New results by Alpöge and anonymous author": 7,
+        "TauCeti: analytic number theory roadmaps and GRH": 2
       }
     },
     "Alex Meiburg": {
