@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-18T14:06:22Z)
+# Community Context Brief (Auto-generated 2026-12-18T15:08:12Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:32], merged PRs=92 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:32], merged PRs=91 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:139], merged PRs=0 (none), main commits=0
-- **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=4 (#19728, #19709, #19465, #19355), main commits=7
+- **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=3 (#19728, #19709, #19465), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=123 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=129
-- **alkor2000** (`CONTRIBUTOR`): merged=116 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=334
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=122 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=128
+- **alkor2000** (`CONTRIBUTOR`): merged=114 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=337
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=57 [#19864, #19863, #19857, #19855, #19852], batch_queue=0 [], opened=167
 - **jr721721** (`NONE`): merged=21 [#19787, #19786, #19784, #19780, #19779], batch_queue=0 [], opened=34
 - **weiwensangsang** (`CONTRIBUTOR`): merged=6 [#19831, #19829, #19828, #19827, #19826], batch_queue=0 [], opened=195
@@ -25,7 +25,7 @@
 - **Riccardo Brasca**: 36 msgs, 56 reactions
 - **Jack McCarthy**: 39 msgs, 54 reactions
 - **David Michael Roberts**: 21 msgs, 43 reactions
-- **Artie Khovanov**: 13 msgs, 42 reactions
+- **Ari Iustus**: 13 msgs, 42 reactions
 - **Chris Birkbeck**: 43 msgs, 38 reactions
 - **Marcelo Lynch**: 24 msgs, 38 reactions
 - **Filippo A. E. Nuccio**: 15 msgs, 34 reactions
@@ -53,7 +53,7 @@
 - [New results by Alpöge and anonymous author] **Alex Meiburg** (rx:19): @_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d
 - [New results by Alpöge and anonymous author] **Andrew Sutherland** (rx:18): For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
-- [New results by Alpöge and anonymous author] **Artie Khovanov** (rx:13): @_**Kim Morrison|110087** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650623447): ```quote Telling someone not to do so is inappropriate, irre
+- [New results by Alpöge and anonymous author] **Ari Iustus** (rx:13): @_**Kim Morrison|110087** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650623447): ```quote Telling someone not to do so is inappropriate, irre
 - [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:13): The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
