@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-18T13:05:03Z",
+  "generated_at": "2026-12-18T14:06:22Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20352,
+          "title": "refactor(Lib/Shimura/Eigenspace): extract `isGoodAt_of_isEigenQuotient` from `exists_galois_rep`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20351,
+          "title": "refactor(New/Spanning/MainTerm/OneSidedPoisson): make `simp` terminal in `mem_ratIntegralOff_of_transform_ne_zero`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20350,
+          "title": "chore(New/UpperBound/Seesaw/NeighbourVacuum): remove redundant private import of `EdgePairEvaluation`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20349,
+          "title": "chore(Lib/Cohomology/ProperBaseChange/Theorem): replace deprecated `Subtype.mono_coe` with `Subtype.val_monotone`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20348,
+          "title": "chore(New/Determinant/Exchange/TheoremForPartners): drop unused `circleChar_inv_apply` simp argument",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20347,
+          "title": "chore(New/Congruences/FirstOrder/KummerMaps): drop non-simp exclusion `-MonoidHom.mem_range`",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20346,
           "title": "refactor(New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels): extract IsCommonRootPower.scalar_inertia",
@@ -1972,18 +2008,6 @@
           "title": "refactor(Lib/General): unify torsionBy length lemmas across Selmer and Ribet modules",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19350,
-          "title": "refactor(Lib/Shimura): factor base-change pullbacks of Pic.pairing and ParallelogramLaw",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19346,
-          "title": "refactor(Lib/General): move isUnit_integer_iff_norm_eq_one to AdicCompletion",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2682,18 +2706,6 @@
           "title": "refactor(Lib/General): unify torsionBy length lemmas across Selmer and Ribet modules",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19350,
-          "title": "refactor(Lib/Shimura): factor base-change pullbacks of Pic.pairing and ParallelogramLaw",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19346,
-          "title": "refactor(Lib/General): move isUnit_integer_iff_norm_eq_one to AdicCompletion",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -3274,12 +3286,6 @@
           "title": "chore: batch m860 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19347,
-          "title": "chore: batch m859 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3832,12 +3838,6 @@
         {
           "number": 19356,
           "title": "chore: batch m860 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19347,
-          "title": "chore: batch m859 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -7009,7 +7009,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 142
+        "labeled": 139
       }
     },
     "gathre": {
@@ -7907,24 +7907,6 @@
           "title": "refactor(Lib/General/LinearAlgebra): pull back joint eigenspace membership by injectivity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19349,
-          "title": "refactor(Lib/DiscreteSeries): share the nonvanishing proof for the denominator of holMinors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19348,
-          "title": "refactor(Lib/GLn): share the kernel formula for the Gram norm of a Weyl evaluation vector",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19345,
-          "title": "refactor(Lib/GaloisRep): use one coefficient ring per closed set in the Baire argument",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8665,24 +8647,6 @@
           "title": "refactor(Lib/General/LinearAlgebra): pull back joint eigenspace membership by injectivity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19349,
-          "title": "refactor(Lib/DiscreteSeries): share the nonvanishing proof for the denominator of holMinors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19348,
-          "title": "refactor(Lib/GLn): share the kernel formula for the Gram norm of a Weyl evaluation vector",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19345,
-          "title": "refactor(Lib/GaloisRep): use one coefficient ring per closed set in the Baire argument",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8977,7 +8941,7 @@
     },
     "Daniel Ruoso": {
       "messages": 1,
-      "reactions_received": 0,
+      "reactions_received": 1,
       "topics": {
         "New results by Alpöge and anonymous author": 1
       }
