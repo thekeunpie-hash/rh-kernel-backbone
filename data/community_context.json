@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-18T12:03:58Z",
+  "generated_at": "2026-12-18T13:05:03Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20346,
+          "title": "refactor(New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels): extract IsCommonRootPower.scalar_inertia",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20345,
+          "title": "chore(Lib/Shimura/Deformation/TangentCount): drop redundant private import",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20344,
+          "title": "chore(Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration): drop unused simp arguments",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20343,
+          "title": "chore(Lib/Adelic/AutomorphicForms/Cuspidality): replace deprecated IsConcreteLE.le_iff and Matrix.toLin'_apply",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20342,
+          "title": "chore(New/Spanning/MainTerm/FillingLevel): avoid non-terminal simp in exists_integralPlace",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20341,
+          "title": "chore(New/Determinant/AuxiliaryForms/GridFirstColumns): drop -RingHom.mem_range from simpa",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20339,
           "title": "refactor(Lib/Cohomology/PointClass/ProjectiveNonvanishing): extract thickeningOver contraction identity",
@@ -2670,6 +2706,12 @@
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
         {
+          "number": 20340,
+          "title": "fix: check the main theorems by kernel replay in CI",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
           "number": 20333,
           "title": "fix: tighten the lake-manifest checks in challenge-files",
           "state": "open",
@@ -3238,24 +3280,6 @@
           "title": "chore: batch m859 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19343,
-          "title": "chore: batch m858 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19341,
-          "title": "chore: batch m857 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19339,
-          "title": "chore: batch m856 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3816,31 +3840,13 @@
           "title": "chore: batch m859 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19343,
-          "title": "chore: batch m858 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19341,
-          "title": "chore: batch m857 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19339,
-          "title": "chore: batch m856 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 46,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 33,
+        "merged": 32,
         "labeled": 41
       }
     },
@@ -7919,30 +7925,6 @@
           "title": "refactor(Lib/GaloisRep): use one coefficient ring per closed set in the Baire argument",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19344,
-          "title": "refactor(New/OneLift): reuse the untwisted residue ring bound in both size estimates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19342,
-          "title": "refactor(New/UpperBound): share the divisibility argument for residue ring orders",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19340,
-          "title": "refactor(New/Determinant): use complementary minors for the negative block of a rotation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19338,
-          "title": "refactor(New/Derivatives): evaluate row substitution in the expansion of minor products",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8701,30 +8683,6 @@
           "title": "refactor(Lib/GaloisRep): use one coefficient ring per closed set in the Baire argument",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19344,
-          "title": "refactor(New/OneLift): reuse the untwisted residue ring bound in both size estimates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19342,
-          "title": "refactor(New/UpperBound): share the divisibility argument for residue ring orders",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19340,
-          "title": "refactor(New/Determinant): use complementary minors for the negative block of a rotation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19338,
-          "title": "refactor(New/Derivatives): evaluate row substitution in the expansion of minor products",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -9017,6 +8975,13 @@
         "idea: upstreaming-extension for vscode": 3
       }
     },
+    "Daniel Ruoso": {
+      "messages": 1,
+      "reactions_received": 0,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1
+      }
+    },
     "David Loeffler": {
       "messages": 57,
       "reactions_received": 146,
@@ -9073,10 +9038,10 @@
       }
     },
     "Kevin Buzzard": {
-      "messages": 10,
+      "messages": 9,
       "reactions_received": 18,
       "topics": {
-        "New results by Alpöge and anonymous author": 4,
+        "New results by Alpöge and anonymous author": 3,
         "New proof in 300k lines": 1,
         "Axiom conditional ERH announcement": 3,
         "Short formulation of RH": 1,
@@ -9129,24 +9094,6 @@
         "New results by Alpöge and anonymous author": 1
       }
     },
-    "Riccardo Brasca": {
-      "messages": 38,
-      "reactions_received": 63,
-      "topics": {
-        "New results by Alpöge and anonymous author": 8,
-        "New proof in 300k lines": 17,
-        "Axiom conditional ERH announcement": 2,
-        "Semantic alignment with literature": 7,
-        "Preserving formalisations no longer needed for GRH": 4
-      }
-    },
-    "William Knapp-Cravens": {
-      "messages": 1,
-      "reactions_received": 12,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1
-      }
-    },
     "Ian Shillito": {
       "messages": 3,
       "reactions_received": 11,
@@ -9164,6 +9111,17 @@
         "Preserving formalisations no longer needed for GRH": 11,
         "Library design discrepancies between RH/Mathlib/TauCeti": 4,
         "TauCeti: analytic number theory roadmaps and GRH": 2
+      }
+    },
+    "Riccardo Brasca": {
+      "messages": 36,
+      "reactions_received": 56,
+      "topics": {
+        "New results by Alpöge and anonymous author": 6,
+        "New proof in 300k lines": 17,
+        "Axiom conditional ERH announcement": 2,
+        "Semantic alignment with literature": 7,
+        "Preserving formalisations no longer needed for GRH": 4
       }
     },
     "shorya": {
@@ -9702,12 +9660,6 @@
     },
     {
       "topic": "New results by Alpöge and anonymous author",
-      "sender": "William Knapp-Cravens",
-      "reactions": 12,
-      "snippet": "Well folks, math was fun while it lasted"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
       "sender": "Chris Birkbeck",
       "reactions": 12,
       "snippet": "Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂"
@@ -9861,6 +9813,12 @@
       "sender": "Andrew Sutherland",
       "reactions": 7,
       "snippet": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+    },
+    {
+      "topic": "New results by Alpöge and anonymous author",
+      "sender": "Ian Shillito",
+      "reactions": 7,
+      "snippet": "@**William Knapp-Cravens** maths is infinite, so it will last for a few more years still ;-)"
     }
   ]
 }
