@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-18T23:20:07Z",
+  "generated_at": "2026-12-19T00:21:39Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20413,
+          "title": "refactor(Lib/DiscreteSeries/Rigidity/KernelFixes): extract integral_mul_dsKernel_eq_iff",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20412,
+          "title": "refactor(Lib/SiegelWeil/Formula/WeilRange): extract line-splitting and invariance steps from siegel_weil",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20411,
+          "title": "doc(Lib/Adelic/Unitary/Defs): document adeleMatrix_one, adeleMatrix_mul and continuous_adeleMatrix",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20410,
+          "title": "chore(Lib/Weil/DualPair/FiniteAction): remove two redundant private imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20409,
+          "title": "chore(New/Spanning/Unfolding/AmplitudeSums): eliminate two non-terminal simps",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20408,
+          "title": "chore(Lib/Shimura/HeckeTower/Model): replace deprecated pow_le_one' and mul_le_one'",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20407,
           "title": "refactor(New/Determinant/Exchange/NegativeIndices): share stabiliser closedness and compactness",
@@ -2212,24 +2248,6 @@
           "title": "chore(Lib/PadicComparison/HodgeTate/GaloisWeight): fix non-terminal simp",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19410,
-          "title": "refactor(New/UpperBound/Seesaw/NeighbourLattice): extract neighbourScale idempotent lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19408,
-          "title": "refactor(Lib/SiegelWeil/Tower): factor out IsEquivariantLift.exists_linear_shear",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19407,
-          "title": "refactor(New/Congruences/Lifting/CupProductBound): define scaledWittPairing and correctedCochain",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2838,24 +2856,6 @@
           "title": "chore(Lib/PadicComparison/HodgeTate/GaloisWeight): fix non-terminal simp",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19410,
-          "title": "refactor(New/UpperBound/Seesaw/NeighbourLattice): extract neighbourScale idempotent lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19408,
-          "title": "refactor(Lib/SiegelWeil/Tower): factor out IsEquivariantLift.exists_linear_shear",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19407,
-          "title": "refactor(New/Congruences/Lifting/CupProductBound): define scaledWittPairing and correctedCochain",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -3441,12 +3441,6 @@
           "title": "chore: batch m872 of 3 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19409,
-          "title": "chore: batch m871 of 8 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3927,12 +3921,6 @@
         {
           "number": 19414,
           "title": "chore: batch m872 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19409,
-          "title": "chore: batch m871 of 8 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -6961,7 +6949,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 131
+        "labeled": 130
       }
     },
     "gathre": {
@@ -7727,18 +7715,6 @@
           "title": "refactor(New/Appendix/DiscreteSeries): read the phase from the trace decomposition",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19411,
-          "title": "refactor(New/Determinant/Norms): lift the invertible residue blocks directly",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19406,
-          "title": "refactor(New/Congruences/Selmer): read the inertia action from the lattice matrix",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8347,18 +8323,6 @@
           "title": "refactor(Lib/Weil/Periods): identify the lattice image using the frame equivalence",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19411,
-          "title": "refactor(New/Determinant/Norms): lift the invertible residue blocks directly",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19406,
-          "title": "refactor(New/Congruences/Selmer): read the inertia action from the lattice matrix",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8588,7 +8552,7 @@
     },
     "Jack McCarthy": {
       "messages": 39,
-      "reactions_received": 52,
+      "reactions_received": 55,
       "topics": {
         "New results by Alpöge and anonymous author": 3,
         "New proof in 300k lines": 25,
@@ -8617,7 +8581,7 @@
     },
     "Luke Sernau": {
       "messages": 1,
-      "reactions_received": 6,
+      "reactions_received": 7,
       "topics": {
         "New results by Alpöge and anonymous author": 1
       }
@@ -9444,6 +9408,12 @@
     },
     {
       "topic": "New results by Alpöge and anonymous author",
+      "sender": "Luke Sernau",
+      "reactions": 7,
+      "snippet": "Hi all, apologies for taking a few days to get this out, but I've just published a simplified (and deobfuscated) version of the proofs. From 15.6 million lines down to about 560K total for all results. It's split by known results not previo"
+    },
+    {
+      "topic": "New results by Alpöge and anonymous author",
       "sender": "Andrew Sutherland",
       "reactions": 7,
       "snippet": "https://math.mit.edu/~drew/alpoge-anon-claude/"
@@ -9453,12 +9423,6 @@
       "sender": "Kim Morrison",
       "reactions": 7,
       "snippet": "(One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL"
-    },
-    {
-      "topic": "New proof in 300k lines",
-      "sender": "David Loeffler",
-      "reactions": 7,
-      "snippet": "We definitely would have lost significant new mathematics. E.g. Frank Calegari's latest blog entry https://galoisrepresentations.org/2026/11/25/bounds-on-k-groups-and-reducible-modularity-lifting/ is about an intermediate result in the orig"
     }
   ]
 }
