@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-19T07:43:19Z",
+  "generated_at": "2026-12-19T08:44:37Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20467,
+          "title": "refactor(Lib/General/Geometry/GaloisCovers): extract smoothOfRelativeDimension_zero_of_isPullback",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20466,
+          "title": "chore(Lib/SiegelWeil/Tower/LineTerms): separate card_eq from non-terminal simp in planeSplitting",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20465,
+          "title": "refactor(Lib/Shimura/Uniformisation/AdelicFrames): generalize smul_eq_re_smul_add_im_smul to arbitrary modules",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20464,
+          "title": "refactor(Lib/Cohomology/Hodge/DiagonalClass): extract comp_sub helper for coordinate differences",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20463,
+          "title": "chore(New/Derivatives/Sharpness/OneCurve): remove two unused private imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20461,
+          "title": "chore(Lib/Adelic/AutomorphicForms/HeckeEigenforms): replace non-terminal simp in offPartComap",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20460,
           "title": "refactor(Lib/Weil/Construction/CanonicalTheta): factor signed-space restriction into comp_mem_signedSpace_ratVectors",
@@ -2452,18 +2488,6 @@
           "title": "refactor(New/Spanning/RemainingTerms/LinkVectors): name zPlus and invLinkZPlus",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19460,
-          "title": "chore(New/Spanning/Frames/Levels): fix non-terminal simp in inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19459,
-          "title": "refactor(New/OneLift/FalseLifts/TranslatedBlockDatum): introduce rightMul alongside leftMul",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -2994,22 +3018,76 @@
           "title": "refactor(New/Spanning/RemainingTerms/LinkVectors): name zPlus and invLinkZPlus",
           "state": "closed",
           "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 65,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "maaz7409": {
+      "association": "CONTRIBUTOR",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 20462,
+          "title": "refactor(Lib/Shimura/ThetaNormality/NormalGeneration): use the public toAppellHumbertData_dualSubmodule",
+          "state": "open",
+          "batch_queue": false
         },
         {
-          "number": 19460,
-          "title": "chore(New/Spanning/Frames/Levels): fix non-terminal simp in inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec",
+          "number": 20148,
+          "title": "chore: omit unused [Fintype b] from schwartzBruhat.mem_of_support_isPrimitiveMatrix",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19832,
+          "title": "refactor: use Tau Ceti's range_mulVecLin_fromCols in place of New.colSpan_fromCols",
           "state": "closed",
           "batch_queue": false
         },
         {
-          "number": 19459,
-          "title": "refactor(New/OneLift/FalseLifts/TranslatedBlockDatum): introduce rightMul alongside leftMul",
+          "number": 19819,
+          "title": "refactor: drop the unused finiteness hypothesis of heckeFun_comp_inv_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 19811,
+          "title": "chore: drop unused instance arguments from four lemmas",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19720,
+          "title": "chore: drop unused [IsLocalRing B] from exists_isSectionLift_thetaLaw",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 19832,
+          "title": "refactor: use Tau Ceti's range_mulVecLin_fromCols in place of New.colSpan_fromCols",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19811,
+          "title": "chore: drop unused instance arguments from four lemmas",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19720,
+          "title": "chore: drop unused [IsLocalRing B] from exists_isSectionLift_thetaLaw",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 65,
+      "main_commits": 3,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -3537,12 +3615,6 @@
           "title": "chore: batch m880 of 3 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19461,
-          "title": "chore: batch m879 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3975,12 +4047,6 @@
         {
           "number": 19466,
           "title": "chore: batch m880 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19461,
-          "title": "chore: batch m879 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -5448,12 +5514,6 @@
           "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): extract isBijective_crysComparison_periodAlg",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19465,
-          "title": "refactor(Lib/Shimura/ThetaModuli/FamilyFromPoints): extract exists_isSectionLift_thetaLaw",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5466,12 +5526,6 @@
         {
           "number": 19709,
           "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): extract isBijective_crysComparison_periodAlg",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19465,
-          "title": "refactor(Lib/Shimura/ThetaModuli/FamilyFromPoints): extract exists_isSectionLift_thetaLaw",
           "state": "closed",
           "batch_queue": false
         }
@@ -6438,12 +6492,6 @@
           "title": "refactor(IdempotentKernel): reuse the Tau Ceti predicate",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19464,
-          "title": "refactor(TraceFormula): reuse Tau Ceti’s slice predicate",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6789,66 +6837,6 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "maaz7409": {
-      "association": "CONTRIBUTOR",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 20148,
-          "title": "chore: omit unused [Fintype b] from schwartzBruhat.mem_of_support_isPrimitiveMatrix",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19832,
-          "title": "refactor: use Tau Ceti's range_mulVecLin_fromCols in place of New.colSpan_fromCols",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19819,
-          "title": "refactor: drop the unused finiteness hypothesis of heckeFun_comp_inv_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19811,
-          "title": "chore: drop unused instance arguments from four lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19720,
-          "title": "chore: drop unused [IsLocalRing B] from exists_isSectionLift_thetaLaw",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 19832,
-          "title": "refactor: use Tau Ceti's range_mulVecLin_fromCols in place of New.colSpan_fromCols",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19811,
-          "title": "chore: drop unused instance arguments from four lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19720,
-          "title": "chore: drop unused [IsLocalRing B] from exists_isSectionLift_thetaLaw",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 3,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "YalinMertDurmaz": {
       "association": "CONTRIBUTOR",
       "tier": "contributor",
@@ -6895,7 +6883,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 124
+        "labeled": 122
       }
     },
     "gathre": {
@@ -7559,12 +7547,6 @@
           "title": "refactor(New/Congruences/GaloisRepresentations): apply prod_eq_single to the whole tame product",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19463,
-          "title": "refactor(New/UpperBound/Seesaw): use the support of the neighbour coefficients",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8089,12 +8071,6 @@
           "title": "refactor(New/Congruences/GaloisRepresentations): apply prod_eq_single to the whole tame product",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19463,
-          "title": "refactor(New/UpperBound/Seesaw): use the support of the neighbour coefficients",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8152,12 +8128,6 @@
           "title": "refactor(Lib): reuse integral lifts for determinants and adjugates",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19462,
-          "title": "refactor(Lib): share the two-sided inverse of a square column block",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8170,12 +8140,6 @@
         {
           "number": 19618,
           "title": "refactor(Lib): use the inclusion Gram identity for free columns",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19462,
-          "title": "refactor(Lib): share the two-sided inverse of a square column block",
           "state": "closed",
           "batch_queue": false
         }
@@ -8336,7 +8300,7 @@
     },
     "Luke Sernau": {
       "messages": 2,
-      "reactions_received": 14,
+      "reactions_received": 16,
       "topics": {
         "New results by Alpöge and anonymous author": 2
       }
@@ -8528,18 +8492,6 @@
         "New results by Alpöge and anonymous author": 1
       }
     },
-    "Chris Birkbeck": {
-      "messages": 36,
-      "reactions_received": 31,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1,
-        "New proof in 300k lines": 13,
-        "Semantic alignment with literature": 5,
-        "Preserving formalisations no longer needed for GRH": 11,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 4,
-        "TauCeti: analytic number theory roadmaps and GRH": 2
-      }
-    },
     "Michel Hua": {
       "messages": 1,
       "reactions_received": 0,
@@ -8584,6 +8536,17 @@
       "reactions_received": 5,
       "topics": {
         "New proof in 300k lines": 5
+      }
+    },
+    "Chris Birkbeck": {
+      "messages": 35,
+      "reactions_received": 19,
+      "topics": {
+        "New proof in 300k lines": 13,
+        "Semantic alignment with literature": 5,
+        "Preserving formalisations no longer needed for GRH": 11,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 4,
+        "TauCeti: analytic number theory roadmaps and GRH": 2
       }
     },
     "Andrii Kurdiumov": {
@@ -8988,6 +8951,12 @@
       "snippet": "For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss"
     },
     {
+      "topic": "New results by Alpöge and anonymous author",
+      "sender": "Luke Sernau",
+      "reactions": 14,
+      "snippet": "Hi all, apologies for taking a few days to get this out, but I've just published a simplified (and deobfuscated) version of the proofs. From 15.6 million lines down to about 560K total for all results. It's split by known results not previo"
+    },
+    {
       "topic": "New proof in 300k lines",
       "sender": "David Loeffler",
       "reactions": 14,
@@ -9028,18 +8997,6 @@
       "sender": "Riccardo Brasca",
       "reactions": 13,
       "snippet": "It is worth to mention that there are interesting things in the first version that are not in the second one. So having both is *better* than only the second one."
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
-      "sender": "Luke Sernau",
-      "reactions": 12,
-      "snippet": "Hi all, apologies for taking a few days to get this out, but I've just published a simplified (and deobfuscated) version of the proofs. From 15.6 million lines down to about 560K total for all results. It's split by known results not previo"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
-      "sender": "Chris Birkbeck",
-      "reactions": 12,
-      "snippet": "Yeah I worried it may be off-topic, but we had lean statements so I thought it might be fine. Maybe they are busy writing some beautiful roadmaps for tauceti with all the proofs 😂"
     },
     {
       "topic": "New results by Alpöge and anonymous author",
@@ -9196,6 +9153,12 @@
       "sender": "Andrew Sutherland",
       "reactions": 7,
       "snippet": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+    },
+    {
+      "topic": "New proof in 300k lines",
+      "sender": "Kim Morrison",
+      "reactions": 7,
+      "snippet": "(One thing well worth saying to number theorists who are expert in this material but are just catching up on AI use --- don't be afraid to ask your AIs to read the whole proof and be able to answer questions about it. The proof is only 76kL"
     }
   ]
 }
