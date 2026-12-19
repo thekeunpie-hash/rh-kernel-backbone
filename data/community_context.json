@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-12-19T11:49:25Z",
+  "generated_at": "2026-12-19T12:50:32Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20505,
+          "title": "refactor(Lib/Shimura/Transfer/WeightOccurs): split prod_rootCoeffEval_lieRoots_eq from sum_basis_comp_mul_prod_rootCoeffEval_eq",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20504,
+          "title": "refactor(Lib/General/Algebra/PerfectAlgebras): generalize exists_injective_algHom_perfect to reduced rings",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20503,
+          "title": "chore(Lib/Adelic/TraceFormula/LineCount): remove unused private imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20502,
+          "title": "chore(Lib/ClassField/HeckeL/ContinuationAtOne): replace deprecated mul_le_one'",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20500,
+          "title": "chore(Lib/SiegelWeil/Tower/LineGaussSums): eliminate non-terminal simps in mul_stdColDatum_triangularForm",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20497,
           "title": "refactor(Lib/SiegelWeil/OneVector/StandardQuadrics): extract planeSumGram_mul_self helper",
@@ -3054,6 +3084,24 @@
       "tier": "active_contributor",
       "prs_opened": [
         {
+          "number": 20501,
+          "title": "refactor(Slices): reuse Tau Ceti for the standard datum in an integral frame",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20499,
+          "title": "refactor(HighestVectorExtension): reuse Tau Ceti for the lower Lie part",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20498,
+          "title": "refactor(Grading): reuse Tau Ceti to invert the graded Gram matrix",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
           "number": 20494,
           "title": "refactor(FlenstedJensen): reuse the unitary matrix exponential",
           "state": "open",
@@ -4030,12 +4078,6 @@
           "title": "refactor(FlatClosure): use Mathlib triangular determinant criterion",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19499,
-          "title": "refactor(DimensionFormula): reuse Tau Ceti theta dimension positivity",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4515,12 +4557,6 @@
           "title": "refactor(HermitianMatrices): reuse the diagonal minor lemma",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19500,
-          "title": "doc(GramDeterminant): describe basis completion",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [],
@@ -4934,18 +4970,6 @@
           "title": "chore: batch m888 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19502,
-          "title": "chore: batch m887 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19497,
-          "title": "chore: batch m886 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5332,26 +5356,14 @@
           "title": "chore: batch m888 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19502,
-          "title": "chore: batch m887 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19497,
-          "title": "chore: batch m886 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 46,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 51,
-        "merged": 27
+        "labeled": 54,
+        "merged": 26
       }
     },
     "jr721721": {
@@ -6876,7 +6888,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 118
+        "labeled": 116
       }
     },
     "gathre": {
@@ -7456,30 +7468,6 @@
           "title": "refactor(Lib/Weil/Periods): use `fixesLeft_map_stabilizer` for theta term invariance",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19503,
-          "title": "refactor(New/Spanning/RemainingTerms): sum over disjoint blocks of pairs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19501,
-          "title": "refactor(New/Spanning/RemainingTerms): take the absolute norm of the Gram determinant identity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19498,
-          "title": "refactor(Lib/GLn/SchurModule): use determinant invariance under conjugation in the Schur norm bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19496,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat): use the coordinate bijection to identify the fibre",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7918,30 +7906,6 @@
         {
           "number": 19508,
           "title": "refactor(Lib/Weil/Periods): use `fixesLeft_map_stabilizer` for theta term invariance",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19503,
-          "title": "refactor(New/Spanning/RemainingTerms): sum over disjoint blocks of pairs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19501,
-          "title": "refactor(New/Spanning/RemainingTerms): take the absolute norm of the Gram determinant identity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19498,
-          "title": "refactor(Lib/GLn/SchurModule): use determinant invariance under conjugation in the Schur norm bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19496,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat): use the coordinate bijection to identify the fibre",
           "state": "closed",
           "batch_queue": false
         }
