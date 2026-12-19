@@ -1,10 +1,52 @@
 {
-  "generated_at": "2026-12-19T12:50:32Z",
+  "generated_at": "2026-12-19T13:52:09Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20515,
+          "title": "refactor(Lib/ClassField/GaloisCohomology/ClassCounts): generalize map_inf_vanishingAt_eq_map_of_linear to AddCommMonoid",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20514,
+          "title": "chore(Lib/GLn/Branching/IntegralMap): remove unused private imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20513,
+          "title": "refactor(Lib/DiscreteSeries/FlenstedJensen/FlagDensities): split block helpers from integral_haarK_mul_left_of_density",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20511,
+          "title": "chore(Lib/Adelic/TraceFormula/OrbitalUnfolding): eliminate non-terminal simp in tripleKernel_tripleRotate",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20510,
+          "title": "refactor(New/Congruences/FirstOrder/HeckeStrings): use Tau Ceti for exists_integral_multiple_eval_one",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20509,
+          "title": "chore(New/UpperBound/Seesaw/NeighbourLattice): replace deprecated mul_le_one'",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20506,
+          "title": "refactor(Lib/CM/KroneckerLimit): use Tau Ceti for logPeriod_eq_of_eq_mul_tau",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20505,
           "title": "refactor(Lib/Shimura/Transfer/WeightOccurs): split prod_rootCoeffEval_lieRoots_eq from sum_basis_comp_mul_prod_rootCoeffEval_eq",
@@ -2566,24 +2608,6 @@
           "title": "refactor(New/Congruences/Lifting): add Galois action lemmas for kerWithOrders",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19513,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat): generalize leadingMinor_weylElem_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19511,
-          "title": "refactor(Lib/Shimura): generalize IsSectionLift.exists_comp_eq_smul_comp",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19507,
-          "title": "refactor(Lib/General/Geometry/PointsOfProperSchemes): extract PointsIn.toBaseChange",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3054,24 +3078,6 @@
           "title": "refactor(New/Congruences/Lifting): add Galois action lemmas for kerWithOrders",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19513,
-          "title": "refactor(Lib/DiscreteSeries/Bruhat): generalize leadingMinor_weylElem_mul",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19511,
-          "title": "refactor(Lib/Shimura): generalize IsSectionLift.exists_comp_eq_smul_comp",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19507,
-          "title": "refactor(Lib/General/Geometry/PointsOfProperSchemes): extract PointsIn.toBaseChange",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -3083,6 +3089,24 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20512,
+          "title": "refactor(New/Derivatives/Field): reuse cyclotomic derivative divisibility",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20508,
+          "title": "refactor(TauFunctions): reuse the root-of-unity formula",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20507,
+          "title": "refactor(Mirror): use add_apply for sums of characters",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20501,
           "title": "refactor(Slices): reuse Tau Ceti for the standard datum in an integral frame",
@@ -4060,24 +4084,6 @@
           "title": "refactor(CongruenceSubgroups): reuse the integral matrix criterion",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19510,
-          "title": "refactor(NumberTheory): reuse Tau Ceti primitive roots in coefficient rings",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19506,
-          "title": "refactor(FiniteTateIntegral): reuse Tau Ceti product measure transport",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19504,
-          "title": "refactor(FlatClosure): use Mathlib triangular determinant criterion",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4402,12 +4408,6 @@
         {
           "number": 19515,
           "title": "refactor(CongruenceSubgroups): reuse the integral matrix criterion",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19504,
-          "title": "refactor(FlatClosure): use Mathlib triangular determinant criterion",
           "state": "closed",
           "batch_queue": false
         }
@@ -4958,18 +4958,6 @@
           "title": "chore: batch m890 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19509,
-          "title": "chore: batch m889 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19505,
-          "title": "chore: batch m888 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5344,25 +5332,13 @@
           "title": "chore: batch m890 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19509,
-          "title": "chore: batch m889 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19505,
-          "title": "chore: batch m888 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 46,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 54,
+        "labeled": 55,
         "merged": 26
       }
     },
@@ -6888,7 +6864,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 116
+        "labeled": 115
       }
     },
     "gathre": {
@@ -7456,18 +7432,6 @@
           "title": "refactor(New/UpperBound/Seesaw): use integral change of basis for graded lattice coordinates",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19512,
-          "title": "refactor(New/Spanning/RemainingTerms): generalize the Schur packing bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19508,
-          "title": "refactor(Lib/Weil/Periods): use `fixesLeft_map_stabilizer` for theta term invariance",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7896,18 +7860,6 @@
           "title": "refactor(New/UpperBound/Seesaw): use integral change of basis for graded lattice coordinates",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19512,
-          "title": "refactor(New/Spanning/RemainingTerms): generalize the Schur packing bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19508,
-          "title": "refactor(Lib/Weil/Periods): use `fixesLeft_map_stabilizer` for theta term invariance",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8012,14 +7964,6 @@
     }
   },
   "zulip_stats": {
-    "Junyan Xu": {
-      "messages": 4,
-      "reactions_received": 3,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1,
-        "Axiom conditional ERH announcement": 3
-      }
-    },
     "Mirek Olšák": {
       "messages": 10,
       "reactions_received": 4,
@@ -8053,10 +7997,10 @@
       }
     },
     "Jiaxi Mo": {
-      "messages": 1,
+      "messages": 2,
       "reactions_received": 0,
       "topics": {
-        "New results by Alpöge and anonymous author": 1
+        "New results by Alpöge and anonymous author": 2
       }
     },
     "Adam Topaz": {
@@ -8161,7 +8105,7 @@
     },
     "David Michael Roberts": {
       "messages": 17,
-      "reactions_received": 37,
+      "reactions_received": 38,
       "topics": {
         "New results by Alpöge and anonymous author": 3,
         "New proof in 300k lines": 12,
@@ -8282,6 +8226,14 @@
         "Structural metrics: 17.37M vs. grh (300k) & grh-compact": 2,
         "idea: upstreaming-extension for vscode": 1,
         "Danger of reversing the human–tool relationship": 1
+      }
+    },
+    "Junyan Xu": {
+      "messages": 4,
+      "reactions_received": 3,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1,
+        "Axiom conditional ERH announcement": 3
       }
     },
     "David Loeffler": {
