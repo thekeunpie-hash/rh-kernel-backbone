@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-20T04:10:28Z",
+  "generated_at": "2026-12-20T05:11:27Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20631,
+          "title": "refactor(SemisimpleRepresentations): reuse lattice characteristic polynomials",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20630,
+          "title": "refactor(LatticeCovolumes): reuse Tau Ceti’s integral lattice covolume bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20623,
+          "title": "refactor(OneRealPlace): reuse Tau Ceti for orthonormal-column norms",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20622,
+          "title": "refactor(DefiniteKernelSize): reuse Tau Ceti polydisc scaling",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20621,
           "title": "refactor(KillingPolynomials): reuse Tau Ceti for distinct free weights",
@@ -976,24 +1000,6 @@
           "title": "refactor(TraceFormula): reuse diagonal multiplication of matrix units",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19630,
-          "title": "refactor(GramPolar): reuse the determinant of left multiplication",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19623,
-          "title": "refactor(Lib/Weil/MixedModel): use Mathlib matrix continuity for radical elements",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19622,
-          "title": "refactor(TraceFormula): use Mathlib’s quotient-to-range equivalence",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1224,24 +1230,6 @@
           "title": "refactor(TraceFormula): reuse diagonal multiplication of matrix units",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19630,
-          "title": "refactor(GramPolar): reuse the determinant of left multiplication",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19623,
-          "title": "refactor(Lib/Weil/MixedModel): use Mathlib matrix continuity for radical elements",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19622,
-          "title": "refactor(TraceFormula): use Mathlib’s quotient-to-range equivalence",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1253,6 +1241,42 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20629,
+          "title": "refactor(New/OneLift/FalseLifts/BlocksAndCosets): generalize asAlgebraHom_hyperplaneSum to AddCommMonoid",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20628,
+          "title": "chore(Lib/Shimura/AbelianScheme/Pairings): remove unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20627,
+          "title": "refactor(Lib/Cyclotomic/Kolyvagin/DerivativeCocycles): extract jacobiFamily_local_properties",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20626,
+          "title": "chore(New/Spanning/MainTerm/FiniteSieveSystem): replace deprecated pow_le_pow_right_of_le_one' and drop unused div_eq_top",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20625,
+          "title": "doc(Lib/PadicHodge/PeriodRings/CrystallineRings): document BPlus.isUnit_p, p_mul_X and BPlus.mu_ne_zero",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20624,
+          "title": "chore(Lib/GLn/SchurModule/Basic): make simp terminal in fockPairing_monomial",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20619,
           "title": "refactor(New/Determinant/Chain/SquareLaw): generalize pointDatum to Semiring and nextDatum to Ring",
@@ -4156,30 +4180,6 @@
           "title": "refactor(PadicHodge): move galMonoid_smul lemmas to KummerChartDeRham",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19628,
-          "title": "refactor(New/Congruences/Selmer/TiedClasses): drop redundant `B1_le_tiedCocyclesZ1`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19627,
-          "title": "refactor(Lib/Cohomology/ProperBaseChange/PlaceSpace): add denominator and numerator lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19625,
-          "title": "refactor(New/Spanning/Unfolding): move basic commonIsotropic lemmas to Link",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19624,
-          "title": "refactor(PadicHodge): add `mulZeta_toLinearMap` simp lemma and stop unfolding `mulZeta`",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4456,30 +4456,6 @@
         {
           "number": 19634,
           "title": "refactor(PadicHodge): move galMonoid_smul lemmas to KummerChartDeRham",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19628,
-          "title": "refactor(New/Congruences/Selmer/TiedClasses): drop redundant `B1_le_tiedCocyclesZ1`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19627,
-          "title": "refactor(Lib/Cohomology/ProperBaseChange/PlaceSpace): add denominator and numerator lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19625,
-          "title": "refactor(New/Spanning/Unfolding): move basic commonIsotropic lemmas to Link",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19624,
-          "title": "refactor(PadicHodge): add `mulZeta_toLinearMap` simp lemma and stop unfolding `mulZeta`",
           "state": "closed",
           "batch_queue": false
         }
@@ -4909,12 +4885,6 @@
           "title": "chore: batch m915 of 5 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19626,
-          "title": "chore: batch m914 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5139,20 +5109,14 @@
           "title": "chore: batch m915 of 5 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19626,
-          "title": "chore: batch m914 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 46,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 62,
-        "merged": 18
+        "labeled": 65,
+        "merged": 17
       }
     },
     "jr721721": {
@@ -7046,18 +7010,6 @@
           "title": "refactor(Lib/ClassField/Places): use power divisibility for the order of Frobenius",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19629,
-          "title": "refactor(New/Derivatives/Vacuum): share the vanishing sum argument for both frame embeddings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19621,
-          "title": "refactor(New/UpperBound/Objects): use heckePolyOp_apply on forms",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7304,18 +7256,6 @@
         {
           "number": 19632,
           "title": "refactor(Lib/ClassField/Places): use power divisibility for the order of Frobenius",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19629,
-          "title": "refactor(New/Derivatives/Vacuum): share the vanishing sum argument for both frame embeddings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19621,
-          "title": "refactor(New/UpperBound/Objects): use heckePolyOp_apply on forms",
           "state": "closed",
           "batch_queue": false
         }
