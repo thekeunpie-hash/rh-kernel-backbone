@@ -1,17 +1,17 @@
-# Community Context Brief (Auto-generated 2026-12-20T19:44:22Z)
+# Community Context Brief (Auto-generated 2026-12-20T20:45:53Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:65, merged:12], merged PRs=15 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:90], merged PRs=0 (none), main commits=0
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:62, merged:8], merged PRs=14 (#20736, #20328, #20228, #19853, #19791, #19777, #19771, #19769), main commits=46
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:164, unlabeled:7], merged PRs=0 (none), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=0 (none), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=26 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=564
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=25 [#19864, #19863, #19857, #19855, #19852], batch_queue=0 [], opened=151
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=15 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=15
+- **alkor2000** (`CONTRIBUTOR`): merged=25 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=568
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=25 [#19864, #19863, #19857, #19855, #19852], batch_queue=0 [], opened=149
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=14 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=14
 - **jr721721** (`NONE`): merged=11 [#19787, #19786, #19784, #19780, #19779], batch_queue=0 [], opened=23
 - **weiwensangsang** (`CONTRIBUTOR`): merged=6 [#19831, #19829, #19828, #19827, #19826], batch_queue=0 [], opened=194
 - **maaz7409** (`CONTRIBUTOR`): merged=2 [#19832, #19811], batch_queue=0 [], opened=5

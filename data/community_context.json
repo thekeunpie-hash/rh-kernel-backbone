@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-12-20T19:44:22Z",
+  "generated_at": "2026-12-20T20:45:53Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20741,
+          "title": "refactor(New/Spanning/Frames/Levels): extract helpers from inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20740,
+          "title": "chore(Lib/GaloisRep/Main/CuspidalTypes): generalize universe of diagonal_mem_span_range_blockDiagonal",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20739,
+          "title": "chore(Lib/SiegelWeil/RallisInner/VacuumSummability): remove unused private imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20738,
+          "title": "doc(Lib/Weil/Unramified/HeckeTransfer): document FinPlace.coe_q_eq_sq_sqrt",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20737,
+          "title": "chore(Lib/DiscreteSeries/Theta/CasimirComparison): make simp terminal in centeredCasimir_apply",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20735,
           "title": "chore(Lib/Weil/MixedModel/FockSections): remove deprecated toSquareBlockProp from simp",
@@ -3382,12 +3412,6 @@
           "title": "refactor(Geometry): move formSpan from NormalGeneration to ProjectiveSpace",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19736,
-          "title": "doc(ProperBaseChange): add docstrings for denominator and numerator lemmas in PlaceSpace",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -3540,18 +3564,213 @@
           "title": "refactor(Geometry): move formSpan from NormalGeneration to ProjectiveSpace",
           "state": "closed",
           "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 63,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "kim-em": {
+      "association": "COLLABORATOR",
+      "tier": "maintainer_or_collaborator",
+      "prs_opened": [
+        {
+          "number": 20736,
+          "title": "chore: batch m951 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
         },
         {
-          "number": 19736,
-          "title": "doc(ProperBaseChange): add docstrings for denominator and numerator lemmas in PlaceSpace",
+          "number": 20340,
+          "title": "fix: check the main theorems by kernel replay in CI",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20333,
+          "title": "fix: tighten the lake-manifest checks in challenge-files",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20328,
+          "title": "fix: back off when the artifact cache rejects requests",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20228,
+          "title": "chore: batch m950 of 70 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19853,
+          "title": "chore: bump to Lean v4.37.0, Mathlib v4.37.0 and Tau Ceti v4.37.0",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19793,
+          "title": "chore: batch m948 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19791,
+          "title": "chore: batch m947 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19777,
+          "title": "chore: batch m946 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19771,
+          "title": "chore: batch m945 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19769,
+          "title": "chore: batch m944 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19767,
+          "title": "chore: batch m943 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19764,
+          "title": "chore: batch m942 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19760,
+          "title": "chore: batch m941 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19759,
+          "title": "chore: batch m940 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19745,
+          "title": "chore: batch m939 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19743,
+          "title": "chore: batch m938 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 20736,
+          "title": "chore: batch m951 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20328,
+          "title": "fix: back off when the artifact cache rejects requests",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20228,
+          "title": "chore: batch m950 of 70 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19853,
+          "title": "chore: bump to Lean v4.37.0, Mathlib v4.37.0 and Tau Ceti v4.37.0",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19791,
+          "title": "chore: batch m947 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19777,
+          "title": "chore: batch m946 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19771,
+          "title": "chore: batch m945 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19769,
+          "title": "chore: batch m944 of 2 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19767,
+          "title": "chore: batch m943 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19764,
+          "title": "chore: batch m942 of 4 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19760,
+          "title": "chore: batch m941 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19759,
+          "title": "chore: batch m940 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19745,
+          "title": "chore: batch m939 of 1 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 19743,
+          "title": "chore: batch m938 of 9 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 65,
+      "main_commits": 46,
       "merge_commits_authored": 0,
-      "privileged_events": {}
+      "privileged_events": {
+        "merged": 8,
+        "labeled": 62
+      }
     },
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
@@ -4450,18 +4669,6 @@
           "title": "refactor(MultivariatePolynomials): reuse Tau Ceti homogenization",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19740,
-          "title": "refactor(PointsOfProperSchemes): reuse Tau Ceti's affine cover theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19737,
-          "title": "refactor(GaloisLaw): reuse Tau Ceti's unitary factorization",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4773,219 +4980,6 @@
       "main_commits": 3,
       "merge_commits_authored": 0,
       "privileged_events": {}
-    },
-    "kim-em": {
-      "association": "COLLABORATOR",
-      "tier": "maintainer_or_collaborator",
-      "prs_opened": [
-        {
-          "number": 20340,
-          "title": "fix: check the main theorems by kernel replay in CI",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20333,
-          "title": "fix: tighten the lake-manifest checks in challenge-files",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20328,
-          "title": "fix: back off when the artifact cache rejects requests",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20228,
-          "title": "chore: batch m950 of 70 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19853,
-          "title": "chore: bump to Lean v4.37.0, Mathlib v4.37.0 and Tau Ceti v4.37.0",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19793,
-          "title": "chore: batch m948 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19791,
-          "title": "chore: batch m947 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19777,
-          "title": "chore: batch m946 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19771,
-          "title": "chore: batch m945 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19769,
-          "title": "chore: batch m944 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19767,
-          "title": "chore: batch m943 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19764,
-          "title": "chore: batch m942 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19760,
-          "title": "chore: batch m941 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19759,
-          "title": "chore: batch m940 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19745,
-          "title": "chore: batch m939 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19743,
-          "title": "chore: batch m938 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19741,
-          "title": "chore: batch m937 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19738,
-          "title": "chore: batch m936 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 20328,
-          "title": "fix: back off when the artifact cache rejects requests",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20228,
-          "title": "chore: batch m950 of 70 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19853,
-          "title": "chore: bump to Lean v4.37.0, Mathlib v4.37.0 and Tau Ceti v4.37.0",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19791,
-          "title": "chore: batch m947 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19777,
-          "title": "chore: batch m946 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19771,
-          "title": "chore: batch m945 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19769,
-          "title": "chore: batch m944 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19767,
-          "title": "chore: batch m943 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19764,
-          "title": "chore: batch m942 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19760,
-          "title": "chore: batch m941 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19759,
-          "title": "chore: batch m940 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19745,
-          "title": "chore: batch m939 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19743,
-          "title": "chore: batch m938 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19741,
-          "title": "chore: batch m937 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19738,
-          "title": "chore: batch m936 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 46,
-      "merge_commits_authored": 0,
-      "privileged_events": {
-        "labeled": 65,
-        "merged": 12
-      }
     },
     "jr721721": {
       "association": "NONE",
@@ -6465,7 +6459,8 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 90
+        "labeled": 164,
+        "unlabeled": 7
       }
     },
     "gathre": {
@@ -6673,12 +6668,6 @@
           "title": "refactor(Lib/General/LinearAlgebra, New/Spanning/Frames): bound matrix products column by column",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19739,
-          "title": "refactor(New/Spanning): compute the standard frame pairing by blocks",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6765,16 +6754,10 @@
           "title": "refactor(Lib/General/LinearAlgebra, New/Spanning/Frames): bound matrix products column by column",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19739,
-          "title": "refactor(New/Spanning): compute the standard frame pairing by blocks",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 63,
+      "main_commits": 62,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -6911,13 +6894,6 @@
         "New results by Alpöge and anonymous author": 2
       }
     },
-    "Benjamin": {
-      "messages": 4,
-      "reactions_received": 1,
-      "topics": {
-        "New results by Alpöge and anonymous author": 4
-      }
-    },
     "Chris Henson": {
       "messages": 2,
       "reactions_received": 25,
@@ -6937,6 +6913,13 @@
       "reactions_received": 9,
       "topics": {
         "New results by Alpöge and anonymous author": 3
+      }
+    },
+    "Benjamin": {
+      "messages": 4,
+      "reactions_received": 1,
+      "topics": {
+        "New results by Alpöge and anonymous author": 4
       }
     },
     "Mario Carneiro": {
