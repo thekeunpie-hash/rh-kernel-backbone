@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-20T03:08:48Z",
+  "generated_at": "2026-12-20T04:10:28Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20621,
+          "title": "refactor(KillingPolynomials): reuse Tau Ceti for distinct free weights",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20620,
+          "title": "refactor(AdelicFrames): reuse Tau Ceti reflection conjugation",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20613,
+          "title": "refactor(UpperBound/ElementaryDivisors): reuse submodule saturation for origin functions",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20611,
           "title": "refactor(Geometry): reuse Tau Ceti’s homogeneous evaluation lemma",
@@ -976,18 +994,6 @@
           "title": "refactor(TraceFormula): use Mathlib’s quotient-to-range equivalence",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19616,
-          "title": "refactor(Seesaw): reuse Tau Ceti cover multiplicity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19614,
-          "title": "refactor(TwistingData): reuse the parahoric letter-matrix bound",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1236,12 +1242,6 @@
           "title": "refactor(TraceFormula): use Mathlib’s quotient-to-range equivalence",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19614,
-          "title": "refactor(TwistingData): reuse the parahoric letter-matrix bound",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1253,6 +1253,42 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20619,
+          "title": "refactor(New/Determinant/Chain/SquareLaw): generalize pointDatum to Semiring and nextDatum to Ring",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20618,
+          "title": "chore(Lib/GLn/SchurModule/SchurMatrix): remove unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20617,
+          "title": "refactor(Lib/ClassField/GreenbergWiles/SelmerLevels): extract exists_trivial_openSubgroup_and_generating_places",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20616,
+          "title": "chore(New/Spanning/Frames/FiniteShells): replace deprecated pow_le_one', pow_le_pow_left' and pow_le_pow_right_of_le_one'",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20615,
+          "title": "doc(Lib/General/LinearAlgebra/MinorProducts): document weightMinors_one",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20614,
+          "title": "chore(Lib/GaloisRep/WeightCongruence): make simp terminal in h_weight",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20610,
           "title": "refactor(New/UpperBound/Seesaw/AdmissibleCombinations): generalize gluedGram and its map/mulVec lemmas to Ring",
@@ -4144,18 +4180,6 @@
           "title": "refactor(PadicHodge): add `mulZeta_toLinearMap` simp lemma and stop unfolding `mulZeta`",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19613,
-          "title": "refactor(Lib/Shimura/IntegralModel/PELDataExistence): extract algebraic helpers from exists_star_eq_neg_and_im_pos",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19611,
-          "title": "refactor(Lib.PadicHodge.Kisin.KummerChartDeRham): reuse sum_phiInvToBdR_coord₀_mul_sub_mem_of_mem_valueField",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4458,22 +4482,27 @@
           "title": "refactor(PadicHodge): add `mulZeta_toLinearMap` simp lemma and stop unfolding `mulZeta`",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19613,
-          "title": "refactor(Lib/Shimura/IntegralModel/PELDataExistence): extract algebraic helpers from exists_star_eq_neg_and_im_pos",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19611,
-          "title": "refactor(Lib.PadicHodge.Kisin.KummerChartDeRham): reuse sum_phiInvToBdR_coord₀_mul_sub_mem_of_mem_valueField",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 65,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "hugstr33s-art": {
+      "association": "NONE",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 20612,
+          "title": "Factor out private helper lemmas in 8 large proofs under src/New/",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -4886,24 +4915,6 @@
           "title": "chore: batch m914 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19620,
-          "title": "chore: batch m913 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19615,
-          "title": "chore: batch m912 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19612,
-          "title": "chore: batch m911 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5134,32 +5145,14 @@
           "title": "chore: batch m914 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19620,
-          "title": "chore: batch m913 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19615,
-          "title": "chore: batch m912 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19612,
-          "title": "chore: batch m911 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 46,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 60,
-        "merged": 20
+        "labeled": 62,
+        "merged": 18
       }
     },
     "jr721721": {
@@ -6671,7 +6664,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 102
+        "labeled": 101
       }
     },
     "gathre": {
@@ -7065,18 +7058,6 @@
           "title": "refactor(New/UpperBound/Objects): use heckePolyOp_apply on forms",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19619,
-          "title": "refactor(Lib/DiscreteSeries/Bessel): use the frame image formula for the real Gram matrix",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19617,
-          "title": "refactor(New/Derivatives/Field): transport conjugation of betaK from the quadratic field",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7337,18 +7318,6 @@
           "title": "refactor(New/UpperBound/Objects): use heckePolyOp_apply on forms",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19619,
-          "title": "refactor(Lib/DiscreteSeries/Bessel): use the frame image formula for the real Gram matrix",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19617,
-          "title": "refactor(New/Derivatives/Field): transport conjugation of betaK from the quadratic field",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -7388,24 +7357,12 @@
           "title": "refactor(Lib): share the normalized character pairing sum",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19618,
-          "title": "refactor(Lib): use the inclusion Gram identity for free columns",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
         {
           "number": 19646,
           "title": "refactor(Lib): share the normalized character pairing sum",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19618,
-          "title": "refactor(Lib): use the inclusion Gram identity for free columns",
           "state": "closed",
           "batch_queue": false
         }
@@ -7447,27 +7404,6 @@
     }
   },
   "zulip_stats": {
-    "Andrew Sutherland": {
-      "messages": 3,
-      "reactions_received": 25,
-      "topics": {
-        "New results by Alpöge and anonymous author": 3
-      }
-    },
-    "Jiaxi Mo": {
-      "messages": 2,
-      "reactions_received": 2,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2
-      }
-    },
-    "Adam Topaz": {
-      "messages": 3,
-      "reactions_received": 9,
-      "topics": {
-        "New results by Alpöge and anonymous author": 3
-      }
-    },
     "Jz Pan": {
       "messages": 2,
       "reactions_received": 1,
@@ -7522,6 +7458,13 @@
         "New results by Alpöge and anonymous author": 15,
         "New proof in 300k lines": 6,
         "idea: upstreaming-extension for vscode": 3
+      }
+    },
+    "Andrew Sutherland": {
+      "messages": 4,
+      "reactions_received": 25,
+      "topics": {
+        "New results by Alpöge and anonymous author": 4
       }
     },
     "Mirek Olšák": {
@@ -7579,6 +7522,13 @@
         "Danger of reversing the human–tool relationship": 1
       }
     },
+    "Jiaxi Mo": {
+      "messages": 2,
+      "reactions_received": 2,
+      "topics": {
+        "New results by Alpöge and anonymous author": 2
+      }
+    },
     "Mauricio Collares": {
       "messages": 6,
       "reactions_received": 16,
@@ -7618,6 +7568,13 @@
       "reactions_received": 25,
       "topics": {
         "New results by Alpöge and anonymous author": 2
+      }
+    },
+    "Adam Topaz": {
+      "messages": 3,
+      "reactions_received": 9,
+      "topics": {
+        "New results by Alpöge and anonymous author": 3
       }
     },
     "Mario Carneiro": {
