@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-20T05:11:27Z",
+  "generated_at": "2026-12-20T06:12:37Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20640,
+          "title": "refactor(QuadricBlocks): reuse Tau Ceti’s complement equivalence",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20639,
+          "title": "refactor(Cohomology/Etale): reuse free abelian group extensionality",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20632,
+          "title": "refactor(Edges): reuse Tau Ceti diagonal commutation",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20631,
           "title": "refactor(SemisimpleRepresentations): reuse lattice characteristic polynomials",
@@ -988,18 +1006,6 @@
           "title": "refactor(CutTailBound): reuse Tau Ceti’s ramp for the Bessel cutoff",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19635,
-          "title": "refactor(KummerChartExistence): reuse adic separatedness under powers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19633,
-          "title": "refactor(TraceFormula): reuse diagonal multiplication of matrix units",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1218,18 +1224,6 @@
           "title": "refactor(CutTailBound): reuse Tau Ceti’s ramp for the Bessel cutoff",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19635,
-          "title": "refactor(KummerChartExistence): reuse adic separatedness under powers",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19633,
-          "title": "refactor(TraceFormula): reuse diagonal multiplication of matrix units",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1241,6 +1235,42 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20638,
+          "title": "refactor(Lib/GaloisRep/Main/AllRanks): generalize endPreserving to AddCommMonoid",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20637,
+          "title": "chore(New/OneLift/ComparisonOperator/ExchangeData): remove unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20636,
+          "title": "refactor(New/Congruences/Lifting/CupOrthogonalityBounds): extract KummerChart.letterJumps_and_tateDualSide_le",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20635,
+          "title": "chore(New/UpperBound/ElementaryDivisors/InvariantAverage): replace deprecated toLin' lemmas with mulVecLin",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20634,
+          "title": "doc(Lib/PadicComparison/HodgeTate/ExtCocycles): document Gm.ext",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20633,
+          "title": "chore(Lib/General/Groups/BesselGroups): replace non-terminal simp in besselIndexEquiv",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20629,
           "title": "refactor(New/OneLift/FalseLifts/BlocksAndCosets): generalize asAlgebraHom_hyperplaneSum to AddCommMonoid",
@@ -4162,24 +4192,6 @@
           "title": "chore(Lib/General/LinearAlgebra/HermitianMatrices): close skew coordinate linearity proofs with terminal simp",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19638,
-          "title": "refactor(Lib/Weil/Periods/StringPowers): add `stringPower_apply_inl` and `stringPower_apply_inr`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19637,
-          "title": "refactor(GLn/SchurModule): generalize and move `diagramWeight_eq_zero_of_le_succ` to Basic",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19634,
-          "title": "refactor(PadicHodge): move galMonoid_smul lemmas to KummerChartDeRham",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4438,24 +4450,6 @@
         {
           "number": 19653,
           "title": "refactor(New): generalize and move heightLe_of_eq_zpow_mul to FitTwists",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19638,
-          "title": "refactor(Lib/Weil/Periods/StringPowers): add `stringPower_apply_inl` and `stringPower_apply_inr`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19637,
-          "title": "refactor(GLn/SchurModule): generalize and move `diagramWeight_eq_zero_of_le_succ` to Basic",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19634,
-          "title": "refactor(PadicHodge): move galMonoid_smul lemmas to KummerChartDeRham",
           "state": "closed",
           "batch_queue": false
         }
@@ -4873,18 +4867,6 @@
           "title": "chore: bump to Lean v4.37.0-rc2, Mathlib a7bad5ae and Tau Ceti v4.37.0-rc2",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19636,
-          "title": "chore: batch m916 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19631,
-          "title": "chore: batch m915 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5095,18 +5077,6 @@
         {
           "number": 19640,
           "title": "chore: bump to Lean v4.37.0-rc2, Mathlib a7bad5ae and Tau Ceti v4.37.0-rc2",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19636,
-          "title": "chore: batch m916 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19631,
-          "title": "chore: batch m915 of 5 approved small PRs",
           "state": "closed",
           "batch_queue": false
         }
@@ -6628,7 +6598,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 101
+        "labeled": 98
       }
     },
     "gathre": {
@@ -6998,18 +6968,6 @@
           "title": "refactor(New/Congruences/FirstOrder): prove the block decomposition of polyAction by linearity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19639,
-          "title": "refactor(New/UpperBound/ElementaryDivisors): share the letter matrix comparison",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19632,
-          "title": "refactor(Lib/ClassField/Places): use power divisibility for the order of Frobenius",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7246,18 +7204,6 @@
           "title": "refactor(New/Congruences/FirstOrder): prove the block decomposition of polyAction by linearity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19639,
-          "title": "refactor(New/UpperBound/ElementaryDivisors): share the letter matrix comparison",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19632,
-          "title": "refactor(Lib/ClassField/Places): use power divisibility for the order of Frobenius",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -7344,14 +7290,6 @@
     }
   },
   "zulip_stats": {
-    "Jz Pan": {
-      "messages": 2,
-      "reactions_received": 1,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 1
-      }
-    },
     "Jonathan Roy": {
       "messages": 287,
       "reactions_received": 59,
@@ -7614,6 +7552,14 @@
         "New proof in 300k lines": 16,
         "Conserving the original proof": 1,
         "idea: upstreaming-extension for vscode": 4
+      }
+    },
+    "Jz Pan": {
+      "messages": 2,
+      "reactions_received": 1,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 1
       }
     },
     "David Loeffler": {
