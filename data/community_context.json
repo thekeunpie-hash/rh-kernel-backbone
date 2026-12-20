@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-20T00:04:50Z",
+  "generated_at": "2026-12-20T01:06:21Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20594,
+          "title": "refactor(GaussValuation): reuse Tau Ceti for geometric sums",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20587,
+          "title": "refactor(KillingPolynomials): reuse Tau Ceti for the squarefree coefficient",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20586,
           "title": "refactor(RealBandLimits): reuse Minkowski’s inequality",
@@ -970,18 +982,6 @@
           "title": "refactor(Adelic/Adeles): reuse conjugation along field embeddings",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19591,
-          "title": "refactor(New/Congruences/FirstOrder): reuse Tau Ceti unit labels for residues",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19588,
-          "title": "refactor(New/Spanning/SecondMoment/FewTranslates): reuse the unitary adjoint theorem",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1248,18 +1248,6 @@
           "title": "refactor(Adelic/Adeles): reuse conjugation along field embeddings",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19591,
-          "title": "refactor(New/Congruences/FirstOrder): reuse Tau Ceti unit labels for residues",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19588,
-          "title": "refactor(New/Spanning/SecondMoment/FewTranslates): reuse the unitary adjoint theorem",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1271,6 +1259,42 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20593,
+          "title": "refactor(Lib/Weil): generalize apply_reduction_eq_of_algebraMap from CommRing to Ring",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20592,
+          "title": "refactor(New/Congruences): extract jump dichotomy helper in CrystallineDefect",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20591,
+          "title": "chore(New/Spanning): replace deprecated pow_le_pow_left' with pow_le_pow_left in SobolevBound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20590,
+          "title": "doc(Lib/DiscreteSeries): add docstring to continuous_dsKernel",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20589,
+          "title": "chore(Lib/General): drop unused private Mathlib imports in GaloisCovers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20588,
+          "title": "chore(Lib/Shimura): replace non-terminal simp in exists_sum_baseChange_eq_zero_of_jump_eq_zero",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20585,
           "title": "refactor(Lib/PadicHodge): generalize map_eq_zero_of_roots from Ring to Semiring",
@@ -4096,18 +4120,6 @@
           "title": "refactor(Geometry): add `IsLinearSystem.landsIn_iff_isUnit_transition`",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19592,
-          "title": "refactor(Spanning): add `linkIsometry_of_mem_isotropicPerp`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19586,
-          "title": "refactor(Weil): add `heckePolyOp_apply` and reuse across callers",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4450,18 +4462,6 @@
         {
           "number": 19595,
           "title": "refactor(Geometry): add `IsLinearSystem.landsIn_iff_isUnit_transition`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19592,
-          "title": "refactor(Spanning): add `linkIsometry_of_mem_isotropicPerp`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19586,
-          "title": "refactor(Weil): add `heckePolyOp_apply` and reuse across callers",
           "state": "closed",
           "batch_queue": false
         }
@@ -4922,12 +4922,6 @@
           "title": "chore: batch m907 of 3 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19587,
-          "title": "chore: batch m906 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5200,20 +5194,14 @@
           "title": "chore: batch m907 of 3 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19587,
-          "title": "chore: batch m906 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 46,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 56,
-        "merged": 22
+        "labeled": 58,
+        "merged": 21
       }
     },
     "jr721721": {
@@ -6725,7 +6713,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 106
+        "labeled": 105
       }
     },
     "gathre": {
@@ -7155,24 +7143,6 @@
           "title": "refactor(Lib/Cohomology): use the pullback square in the Toda cancellation argument",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19593,
-          "title": "refactor(New/OneLift): deduce nonvanishing of the lift from the algebraic part formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19590,
-          "title": "refactor(Lib/Weil/Periods): use block triangularity for the rational shift",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19589,
-          "title": "refactor(Lib/Weil): separate the character from substitution for rational pairs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7469,24 +7439,6 @@
           "title": "refactor(Lib/Cohomology): use the pullback square in the Toda cancellation argument",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19593,
-          "title": "refactor(New/OneLift): deduce nonvanishing of the lift from the algebraic part formula",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19590,
-          "title": "refactor(Lib/Weil/Periods): use block triangularity for the rational shift",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19589,
-          "title": "refactor(Lib/Weil): separate the character from substitution for rational pairs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -7679,7 +7631,7 @@
     },
     "Luke Sernau": {
       "messages": 2,
-      "reactions_received": 20,
+      "reactions_received": 21,
       "topics": {
         "New results by Alpöge and anonymous author": 2
       }
@@ -8337,6 +8289,12 @@
     },
     {
       "topic": "New results by Alpöge and anonymous author",
+      "sender": "Luke Sernau",
+      "reactions": 19,
+      "snippet": "Hi all, apologies for taking a few days to get this out, but I've just published a simplified (and deobfuscated) version of the proofs. From 15.6 million lines down to about 560K total for all results. It's split by known results not previo"
+    },
+    {
+      "topic": "New results by Alpöge and anonymous author",
       "sender": "Alex Meiburg",
       "reactions": 19,
       "snippet": "@_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d"
@@ -8346,12 +8304,6 @@
       "sender": "Andrew Sutherland",
       "reactions": 18,
       "snippet": "For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss"
-    },
-    {
-      "topic": "New results by Alpöge and anonymous author",
-      "sender": "Luke Sernau",
-      "reactions": 18,
-      "snippet": "Hi all, apologies for taking a few days to get this out, but I've just published a simplified (and deobfuscated) version of the proofs. From 15.6 million lines down to about 560K total for all results. It's split by known results not previo"
     },
     {
       "topic": "New results by Alpöge and anonymous author",
