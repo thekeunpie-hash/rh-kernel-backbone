@@ -1,7 +1,7 @@
-# Community Context Brief (Auto-generated 2026-12-20T17:42:17Z)
+# Community Context Brief (Auto-generated 2026-12-20T18:43:17Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:66, merged:13], merged PRs=17 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:65, merged:12], merged PRs=16 (#20328, #20228, #19853, #19791, #19777, #19771, #19769, #19767), main commits=46
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:90], merged PRs=0 (none), main commits=0
 - **314857493** (`CONTRIBUTOR`): privileged=[none], merged PRs=1 (#19728), main commits=7
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
@@ -9,9 +9,9 @@
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=30 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=556
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=25 [#19864, #19863, #19857, #19855, #19852], batch_queue=0 [], opened=153
-- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=17 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=18
+- **alkor2000** (`CONTRIBUTOR`): merged=29 [#19851, #19850, #19849, #19848, #19847], batch_queue=0 [], opened=560
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=25 [#19864, #19863, #19857, #19855, #19852], batch_queue=0 [], opened=152
+- **CollinYuanjieRen** (`CONTRIBUTOR`): merged=16 [#19797, #19795, #19792, #19790, #19788], batch_queue=0 [], opened=16
 - **jr721721** (`NONE`): merged=11 [#19787, #19786, #19784, #19780, #19779], batch_queue=0 [], opened=23
 - **weiwensangsang** (`CONTRIBUTOR`): merged=6 [#19831, #19829, #19828, #19827, #19826], batch_queue=0 [], opened=194
 - **maaz7409** (`CONTRIBUTOR`): merged=2 [#19832, #19811], batch_queue=0 [], opened=5
