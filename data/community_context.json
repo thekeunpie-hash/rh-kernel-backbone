@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-20T06:12:37Z",
+  "generated_at": "2026-12-20T07:13:43Z",
   "github": {
     "sqrt-of-2": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20649,
+          "title": "refactor(LocalFactors): reuse Tau Ceti for pointwise integrals",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20645,
+          "title": "refactor(ComplexPlace): reuse Tau Ceti for unitary polar coordinates",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20641,
+          "title": "refactor(HighestVectorExtension): use Tau Ceti for differentiation along rays",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20640,
           "title": "refactor(QuadricBlocks): reuse Tau Ceti’s complement equivalence",
@@ -1000,12 +1018,6 @@
           "title": "refactor(Lib/DiscreteSeries/Character): reuse torus evaluation injectivity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19643,
-          "title": "refactor(CutTailBound): reuse Tau Ceti’s ramp for the Bessel cutoff",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1218,12 +1230,6 @@
           "title": "refactor(Lib/DiscreteSeries/Character): reuse torus evaluation injectivity",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19643,
-          "title": "refactor(CutTailBound): reuse Tau Ceti’s ramp for the Bessel cutoff",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1235,6 +1241,42 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20648,
+          "title": "chore(New/Congruences/Selmer/RootsOfUnity): replace deprecated WithTop.map_le_iff",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20647,
+          "title": "refactor(Lib/General/Algebra/SeriesCongruences): generalize primePowerSeries and map_primePowerSeries to Semiring",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20646,
+          "title": "refactor(New/Appendix/DiscreteSeries/PositionGroup): split period bound from exists_volume_le_mul_norm_integral_dsCoeff",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20644,
+          "title": "chore(New/OneLift/FalseLifts/PeriodsOfFalseLifts): remove unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20643,
+          "title": "doc(Lib/Shimura/ThetaNormality/NormalGeneration): document thetaNorm_zero",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20642,
+          "title": "refactor(Lib/Weil/DualPair/Flip): avoid non-terminal simp in flipCoords",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20638,
           "title": "refactor(Lib/GaloisRep/Main/AllRanks): generalize endPreserving to AddCommMonoid",
@@ -4186,12 +4228,6 @@
           "title": "refactor(New): generalize and move heightLe_of_eq_zpow_mul to FitTwists",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19642,
-          "title": "chore(Lib/General/LinearAlgebra/HermitianMatrices): close skew coordinate linearity proofs with terminal simp",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4855,18 +4891,6 @@
           "title": "chore: batch m918 of 6 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19645,
-          "title": "chore: batch m917 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19640,
-          "title": "chore: bump to Lean v4.37.0-rc2, Mathlib a7bad5ae and Tau Ceti v4.37.0-rc2",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5067,26 +5091,14 @@
           "title": "chore: batch m918 of 6 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19645,
-          "title": "chore: batch m917 of 5 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19640,
-          "title": "chore: bump to Lean v4.37.0-rc2, Mathlib a7bad5ae and Tau Ceti v4.37.0-rc2",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
       "main_commits": 46,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 65,
-        "merged": 17
+        "labeled": 68,
+        "merged": 16
       }
     },
     "jr721721": {
@@ -6598,7 +6610,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 98
+        "labeled": 97
       }
     },
     "gathre": {
@@ -6944,30 +6956,6 @@
           "title": "refactor(Lib/DiscreteSeries/Haar): share the change of coordinates in two Jacobian formulas",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19648,
-          "title": "refactor(Lib/PadicComparison/Crystalline): isolate the cancellation in testToPdReduction_theta",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19647,
-          "title": "refactor(Lib/Adelic/TraceFormula): share the upper block identities in CoprimeFactors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19644,
-          "title": "refactor(Lib/Adelic/TraceFormula): use the block indices in simClassOf_radicalHom",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19641,
-          "title": "refactor(New/Congruences/FirstOrder): prove the block decomposition of polyAction by linearity",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7180,30 +7168,6 @@
           "title": "refactor(Lib/DiscreteSeries/Haar): share the change of coordinates in two Jacobian formulas",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19648,
-          "title": "refactor(Lib/PadicComparison/Crystalline): isolate the cancellation in testToPdReduction_theta",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19647,
-          "title": "refactor(Lib/Adelic/TraceFormula): share the upper block identities in CoprimeFactors",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19644,
-          "title": "refactor(Lib/Adelic/TraceFormula): use the block indices in simClassOf_radicalHom",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19641,
-          "title": "refactor(New/Congruences/FirstOrder): prove the block decomposition of polyAction by linearity",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -7237,22 +7201,9 @@
           "title": "refactor(New): share the row-stabilizer datum support formula",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19646,
-          "title": "refactor(Lib): share the normalized character pairing sum",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
-      "prs_merged": [
-        {
-          "number": 19646,
-          "title": "refactor(Lib): share the normalized character pairing sum",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
+      "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 3,
       "merge_commits_authored": 0,
