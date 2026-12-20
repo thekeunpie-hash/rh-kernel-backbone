@@ -1,10 +1,52 @@
 {
-  "generated_at": "2026-12-20T20:45:53Z",
+  "generated_at": "2026-12-20T21:47:06Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20749,
+          "title": "refactor(New/Spanning/Unfolding/Link): generalize big-cell lemmas from Field to CommRing",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20748,
+          "title": "refactor(New/Reduction/PrimeSums): replace non-terminal simp with rw in sum_log_weight",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20747,
+          "title": "chore(New/Derivatives/FormalGroup/ThetaProducts): remove unused private imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20746,
+          "title": "refactor(Lib/General/Geometry/DenseComplexPoints): generalize family index universes to Type*",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20745,
+          "title": "doc(Lib/LocalGL/Green/CuspidalFunctions): add docstring to hallEquiv_moebius",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20744,
+          "title": "doc(Lib/GaloisRep/Main/CuspidalTypes): drop nonexistent algebraically closed hypothesis from docstring",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20742,
+          "title": "refactor(New/OneLift/FalseLifts/BlocksAndCosets): weaken [Field k] to [Semifield k] in exists_fixed_forall_linearMap_eq_of_finite",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20741,
           "title": "refactor(New/Spanning/Frames/Levels): extract helpers from inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec",
@@ -1928,7 +1970,7 @@
         {
           "number": 20368,
           "title": "refactor(Lib/LocalGL): eliminate non-terminal simp in QuadraticRelation.lean",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -3567,7 +3609,7 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 63,
+      "main_commits": 53,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -3575,6 +3617,12 @@
       "association": "COLLABORATOR",
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
+        {
+          "number": 20743,
+          "title": "chore: batch m952e of 43 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 20736,
           "title": "chore: batch m951 of 2 approved small PRs",
@@ -3664,21 +3712,15 @@
           "title": "chore: batch m940 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19745,
-          "title": "chore: batch m939 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19743,
-          "title": "chore: batch m938 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 20743,
+          "title": "chore: batch m952e of 43 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 20736,
           "title": "chore: batch m951 of 2 approved small PRs",
@@ -3750,26 +3792,14 @@
           "title": "chore: batch m940 of 1 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19745,
-          "title": "chore: batch m939 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19743,
-          "title": "chore: batch m938 of 9 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 46,
+      "main_commits": 42,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 8,
-        "labeled": 62
+        "merged": 5,
+        "labeled": 59
       }
     },
     "sqrt-of-2": {
@@ -4657,18 +4687,6 @@
           "title": "refactor(KernelReduction): reuse Tau Ceti section divisibility lemmas",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19746,
-          "title": "refactor(DeterminantProducts): reuse Tau Ceti fixed-column determinants",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19744,
-          "title": "refactor(MultivariatePolynomials): reuse Tau Ceti homogenization",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4824,7 +4842,7 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 56,
+      "main_commits": 51,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -4977,8 +4995,8 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 3,
-      "merge_commits_authored": 0,
+      "main_commits": 4,
+      "merge_commits_authored": 1,
       "privileged_events": {}
     },
     "jr721721": {
@@ -5110,18 +5128,6 @@
           "title": "refactor(New/Congruences/Selmer/Mirror): use reductionKerInfConj",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19749,
-          "title": "refactor(Lib/Cyclotomic/Kolyvagin): name the dual cocycles",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19747,
-          "title": "refactor(New/Congruences/Selmer): define SelmerDatum.IsCrystallineFor",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5176,18 +5182,6 @@
         {
           "number": 19750,
           "title": "refactor(New/Congruences/Selmer/Mirror): use reductionKerInfConj",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19749,
-          "title": "refactor(Lib/Cyclotomic/Kolyvagin): name the dual cocycles",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19747,
-          "title": "refactor(New/Congruences/Selmer): define SelmerDatum.IsCrystallineFor",
           "state": "closed",
           "batch_queue": false
         }
@@ -6459,7 +6453,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 164,
+        "labeled": 220,
         "unlabeled": 7
       }
     },
@@ -6656,18 +6650,6 @@
           "title": "refactor(New/Spanning): read orthogonality off the standard frame pairing",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19748,
-          "title": "refactor(Lib/LocalGL/Green): use the torus formulas for cuspidal pairings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19742,
-          "title": "refactor(Lib/General/LinearAlgebra, New/Spanning/Frames): bound matrix products column by column",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6742,32 +6724,40 @@
           "title": "refactor(New/Spanning): read orthogonality off the standard frame pairing",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19748,
-          "title": "refactor(Lib/LocalGL/Green): use the torus formulas for cuspidal pairings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19742,
-          "title": "refactor(Lib/General/LinearAlgebra, New/Spanning/Frames): bound matrix products column by column",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 62,
+      "main_commits": 56,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "TulaltinKerman": {
+    "davidnarganes": {
+      "association": "NONE",
+      "tier": "contributor",
+      "prs_opened": [],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 1,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "gmberton": {
       "association": "NONE",
       "tier": "active_contributor",
       "prs_opened": [],
       "prs_merged": [],
       "prs_batch_queue": [],
-      "main_commits": 3,
+      "main_commits": 4,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "TulaltinKerman": {
+      "association": "NONE",
+      "tier": "contributor",
+      "prs_opened": [],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 1,
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
@@ -6890,13 +6880,6 @@
     "Jiaxi Mo": {
       "messages": 2,
       "reactions_received": 2,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2
-      }
-    },
-    "Chris Henson": {
-      "messages": 2,
-      "reactions_received": 25,
       "topics": {
         "New results by Alpöge and anonymous author": 2
       }
@@ -7085,6 +7068,13 @@
         "New proof in 300k lines": 14,
         "Ultra-Compact GRH <55K Lines": 1,
         "Adding comments to (… :) in the repo": 1
+      }
+    },
+    "Chris Henson": {
+      "messages": 2,
+      "reactions_received": 25,
+      "topics": {
+        "New results by Alpöge and anonymous author": 2
       }
     },
     "Kang-Hao (Kenny) Lu": {
