@@ -1,10 +1,52 @@
 {
-  "generated_at": "2026-12-20T08:15:11Z",
+  "generated_at": "2026-12-20T09:16:45Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20668,
+          "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): split exists_bijective_pointMap_cech_pdReductionLift",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20667,
+          "title": "refactor(Lib/GLn/Dual): generalize New.map_intCast_mul_mulVec to Ring",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20666,
+          "title": "chore(New/Congruences/LocalLoss/CrystallineCocycles): remove unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20665,
+          "title": "chore(New/UpperBound/ElementaryDivisors/RootLemma): replace deprecated Finsupp.coe_* lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20664,
+          "title": "doc(Lib/General/Algebra/IntegralPowerSeries): document New.seriesToCp_smul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20663,
+          "title": "refactor(Lib/PadicHodge/PeriodRings/DeRhamPeriods): remove non-terminal simp in Bmax.exists_coe_eq_sub",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20662,
+          "title": "refactor(Lib/General/LinearAlgebra/IntegralLattices): generalize HasLeftInv to Semiring",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20661,
           "title": "chore(Lib/Shimura/Transfer/Lefschetz): replace deprecated Matrix.toLin' and det_toLin'",
@@ -4264,12 +4306,6 @@
           "title": "refactor(Seesaw): use Tau Ceti to bound the norm of a quotient",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19667,
-          "title": "refactor(TermStructure): reuse Mathlib for the positive coordinate inclusion",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4456,12 +4492,6 @@
         {
           "number": 19673,
           "title": "refactor(Weil/Fock): reuse the unitary multiplier norm bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19667,
-          "title": "refactor(TermStructure): reuse Mathlib for the positive coordinate inclusion",
           "state": "closed",
           "batch_queue": false
         }
@@ -4849,12 +4879,6 @@
           "title": "chore: batch m921 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19665,
-          "title": "chore: batch m920 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5037,12 +5061,6 @@
           "title": "chore: batch m921 of 4 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19665,
-          "title": "chore: batch m920 of 3 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -5050,7 +5068,7 @@
       "merge_commits_authored": 0,
       "privileged_events": {
         "labeled": 68,
-        "merged": 16
+        "merged": 15
       }
     },
     "jr721721": {
@@ -6872,30 +6890,6 @@
           "title": "refactor(New/Reduction): identify the direction amount once for both bounds",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19666,
-          "title": "refactor(New/OneLift/ComparisonOperator): name the factors of the hyperplane tensor once",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19664,
-          "title": "refactor(New/Reduction/Data): reuse the square bound in the prime window argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19663,
-          "title": "refactor(Lib/Adelic/TraceFormula): split the tuple coefficient at the varying coordinate",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19661,
-          "title": "refactor(New/Spanning/Bessel): bound the cut and its error by the same scalar estimate",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7078,24 +7072,6 @@
           "title": "refactor(New/Reduction): identify the direction amount once for both bounds",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19666,
-          "title": "refactor(New/OneLift/ComparisonOperator): name the factors of the hyperplane tensor once",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19664,
-          "title": "refactor(New/Reduction/Data): reuse the square bound in the prime window argument",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19661,
-          "title": "refactor(New/Spanning/Bessel): bound the cut and its error by the same scalar estimate",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -7121,16 +7097,9 @@
       "privileged_events": {}
     },
     "TulaltinKerman": {
-      "association": "CONTRIBUTOR",
+      "association": "NONE",
       "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 19662,
-          "title": "refactor(New): share the row-stabilizer datum support formula",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
+      "prs_opened": [],
       "prs_merged": [],
       "prs_batch_queue": [],
       "main_commits": 3,
@@ -7169,32 +7138,6 @@
     }
   },
   "zulip_stats": {
-    "Jonathan Roy": {
-      "messages": 287,
-      "reactions_received": 59,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1,
-        "New proof in 300k lines": 209,
-        "Can generalization go too far? How much is too much?": 22,
-        "maxHeartbeats for RH repo": 13,
-        "Tracking #adaptation_note use in RH": 2,
-        "\"First of kind\" PRs needing human comment": 21,
-        "Interactive map of the proof structure": 1,
-        "Library design discrepancies between RH/Mathlib/TauCeti": 6,
-        "Ultra-Compact GRH <55K Lines": 5,
-        "Why clean up the proof": 1,
-        "Adding comments to (… :) in the repo": 5,
-        "Cleaning up Levent's proof": 1
-      }
-    },
-    "Ari Iustus": {
-      "messages": 13,
-      "reactions_received": 42,
-      "topics": {
-        "New results by Alpöge and anonymous author": 2,
-        "New proof in 300k lines": 11
-      }
-    },
     "Jack McCarthy": {
       "messages": 39,
       "reactions_received": 61,
@@ -7219,7 +7162,7 @@
     },
     "Andrew Sutherland": {
       "messages": 4,
-      "reactions_received": 25,
+      "reactions_received": 26,
       "topics": {
         "New results by Alpöge and anonymous author": 4
       }
@@ -7439,6 +7382,32 @@
       "topics": {
         "New results by Alpöge and anonymous author": 1,
         "Library design discrepancies between RH/Mathlib/TauCeti": 1
+      }
+    },
+    "Jonathan Roy": {
+      "messages": 287,
+      "reactions_received": 59,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1,
+        "New proof in 300k lines": 209,
+        "Can generalization go too far? How much is too much?": 22,
+        "maxHeartbeats for RH repo": 13,
+        "Tracking #adaptation_note use in RH": 2,
+        "\"First of kind\" PRs needing human comment": 21,
+        "Interactive map of the proof structure": 1,
+        "Library design discrepancies between RH/Mathlib/TauCeti": 6,
+        "Ultra-Compact GRH <55K Lines": 5,
+        "Why clean up the proof": 1,
+        "Adding comments to (… :) in the repo": 5,
+        "Cleaning up Levent's proof": 1
+      }
+    },
+    "Ari Iustus": {
+      "messages": 13,
+      "reactions_received": 42,
+      "topics": {
+        "New results by Alpöge and anonymous author": 2,
+        "New proof in 300k lines": 11
       }
     },
     "David Loeffler": {
