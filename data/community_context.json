@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-20T12:19:42Z",
+  "generated_at": "2026-12-20T13:20:50Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20693,
+          "title": "chore(New/Reduction/Data/AdmissibleData): remove unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20692,
+          "title": "refactor(Lib/GLn/Dual): extract mul_eq_one_of_int_duality_matrix helper",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20691,
+          "title": "chore(New/Spanning/RemainingTerms/BorderedDeterminant): tighten non-terminal simp in dotProduct_linkMetric_mulVec",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20690,
+          "title": "refactor(New/OneLift/ComparisonOperator/OneExchange): generalize hasLeftInv_of_isUnit_det_toRows₁ universes",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20689,
+          "title": "doc(New/Derivatives/Sharpness/LeastValuation): add docstring to valFactorial_nonneg",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20688,
+          "title": "refactor(New/Determinant/Chain/ChainNorms): extract isArrowTriangle_triangleTransposedLift from exists_isTriangle",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20687,
           "title": "refactor(New/Congruences/FirstOrder/FittingBlock): extract comp_mem_ribetCocyclesIn helper",
@@ -4336,18 +4372,6 @@
           "title": "refactor(FirstOrder): use Tau Ceti triangle costs",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19691,
-          "title": "refactor(Weil/Fock): reuse Tau Ceti raising and lowering operators",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19689,
-          "title": "refactor(BlockFittingBound): reuse division into the fraction field quotient",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -4516,12 +4540,6 @@
         {
           "number": 19704,
           "title": "refactor(PeaksAwayFromCusp): reuse the unitary transvection product",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19689,
-          "title": "refactor(BlockFittingBound): reuse division into the fraction field quotient",
           "state": "closed",
           "batch_queue": false
         }
@@ -4861,24 +4879,6 @@
           "title": "chore: batch m928 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19693,
-          "title": "chore: batch m927 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19690,
-          "title": "chore: batch m926 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19687,
-          "title": "chore: batch m925 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5019,24 +5019,6 @@
           "title": "chore: batch m928 of 2 approved small PRs",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19693,
-          "title": "chore: batch m927 of 1 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19690,
-          "title": "chore: batch m926 of 2 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19687,
-          "title": "chore: batch m925 of 4 approved small PRs",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -5044,7 +5026,7 @@
       "merge_commits_authored": 0,
       "privileged_events": {
         "labeled": 67,
-        "merged": 15
+        "merged": 14
       }
     },
     "jr721721": {
@@ -6550,7 +6532,7 @@
       "main_commits": 0,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 96
+        "labeled": 95
       }
     },
     "gathre": {
@@ -6830,12 +6812,6 @@
           "title": "refactor(General): reuse column selection over semirings",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19688,
-          "title": "refactor(DiscreteSeries): use unitarity directly in five matrix calculations",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6988,12 +6964,6 @@
           "title": "refactor(General): reuse column selection over semirings",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19688,
-          "title": "refactor(DiscreteSeries): use unitarity directly in five matrix calculations",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -7043,17 +7013,11 @@
     }
   },
   "zulip_stats": {
-    "Jack McCarthy": {
-      "messages": 39,
-      "reactions_received": 62,
+    "Andrew Sutherland": {
+      "messages": 4,
+      "reactions_received": 26,
       "topics": {
-        "New results by Alpöge and anonymous author": 3,
-        "New proof in 300k lines": 25,
-        "Can generalization go too far? How much is too much?": 5,
-        "\"First of kind\" PRs needing human comment": 3,
-        "Pruned or Rewritten? Paper Dicussion": 1,
-        "Preserving formalisations no longer needed for GRH": 1,
-        "Adding comments to (… :) in the repo": 1
+        "New results by Alpöge and anonymous author": 4
       }
     },
     "Marcelo Lynch": {
@@ -7063,13 +7027,6 @@
         "New results by Alpöge and anonymous author": 15,
         "New proof in 300k lines": 6,
         "idea: upstreaming-extension for vscode": 3
-      }
-    },
-    "Andrew Sutherland": {
-      "messages": 4,
-      "reactions_received": 26,
-      "topics": {
-        "New results by Alpöge and anonymous author": 4
       }
     },
     "Mirek Olšák": {
@@ -7092,6 +7049,19 @@
       "reactions_received": 23,
       "topics": {
         "New results by Alpöge and anonymous author": 2
+      }
+    },
+    "Jack McCarthy": {
+      "messages": 39,
+      "reactions_received": 62,
+      "topics": {
+        "New results by Alpöge and anonymous author": 3,
+        "New proof in 300k lines": 25,
+        "Can generalization go too far? How much is too much?": 5,
+        "\"First of kind\" PRs needing human comment": 3,
+        "Pruned or Rewritten? Paper Dicussion": 1,
+        "Preserving formalisations no longer needed for GRH": 1,
+        "Adding comments to (… :) in the repo": 1
       }
     },
     "Ching-Tsun Chou": {
@@ -7134,13 +7104,6 @@
         "New results by Alpöge and anonymous author": 2
       }
     },
-    "Mauricio Collares": {
-      "messages": 6,
-      "reactions_received": 16,
-      "topics": {
-        "New results by Alpöge and anonymous author": 6
-      }
-    },
     "Felix Pernegger": {
       "messages": 5,
       "reactions_received": 11,
@@ -7173,6 +7136,13 @@
       "reactions_received": 25,
       "topics": {
         "New results by Alpöge and anonymous author": 2
+      }
+    },
+    "Mauricio Collares": {
+      "messages": 6,
+      "reactions_received": 16,
+      "topics": {
+        "New results by Alpöge and anonymous author": 6
       }
     },
     "Adam Topaz": {
