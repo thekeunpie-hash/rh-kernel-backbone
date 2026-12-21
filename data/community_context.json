@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-21T12:57:01Z",
+  "generated_at": "2026-12-21T13:57:50Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20900,
+          "title": "style(Lib/GLn/Dual): wrap 101-character line in weylNormSq_cartanProduct",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20899,
+          "title": "doc(New/Spanning/Unfolding/TermStructure): state both directions of mem_flagSpan and mem_isotropicSpan",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20898,
+          "title": "chore(Lib/General/LinearAlgebra/Eigenvalues): remove 5 unused private Mathlib imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20896,
+          "title": "doc(Lib/DiscreteSeries/Haar/GramCoordinates): add docstrings to joinCols_inl and joinCols_inr",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20895,
+          "title": "chore(Lib/Weil/Periods/Equivariant): scope [Fintype X] and [WeilData E] to remove 8 omit clauses",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20894,
+          "title": "feat(Lib/Adelic/TraceFormula/TestFunction): generalize map_radicalHom_coordProjector to arbitrary universes",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20886,
           "title": "chore(Lib/DiscreteSeries/Bruhat/ComplexPlace): replace non-terminal simp in complexBasis.card_eq",
@@ -3772,18 +3808,6 @@
           "title": "refactor(Lib/General/Algebra/PerfectAlgebras): use Tau Ceti for perfect monoid algebras and tensor products",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19900,
-          "title": "refactor(New/UpperBound/Size/ClassCount): use Tau Ceti standard class count bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19891,
-          "title": "refactor(New/Spanning/RemainingTerms/LatticesOfCorank): use Tau Ceti for vanishing forms bound",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -5400,10 +5424,296 @@
           "title": "refactor(Lib/General/Algebra/PerfectAlgebras): use Tau Ceti for perfect monoid algebras and tensor products",
           "state": "closed",
           "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "roy7": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 20897,
+          "title": "doc(AGENTS.md): prefer `lia` over `omega` in new proofs",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "jr721721": {
+      "association": "NONE",
+      "tier": "active_contributor",
+      "prs_opened": [
+        {
+          "number": 20893,
+          "title": "refactor(Lib/Shimura/GoodReduction): name undistorted kernels",
+          "state": "open",
+          "batch_queue": false
         },
         {
-          "number": 19900,
-          "title": "refactor(New/UpperBound/Size/ClassCount): use Tau Ceti standard class count bound",
+          "number": 20892,
+          "title": "refactor(New/Spanning/Frames): define IsHeadPair",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20891,
+          "title": "refactor(Lib/Shimura/Uniformisation): name holomorphic charts",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20889,
+          "title": "refactor(Lib/Shimura): name the levels deep enough for a set of pairs",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20318,
+          "title": "refactor(Lib/Shimura): reuse `IsTangentLog` in the tangent bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20317,
+          "title": "refactor(Lib/Shimura/CongruenceRelation): reuse `IsFiniteKernelRing`",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20316,
+          "title": "refactor(New/Spanning): name the gain in the mass integral per volume",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20315,
+          "title": "refactor(New/Spanning/Bessel): name families of right derivatives",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20314,
+          "title": "refactor(New/Spanning/Frames): name vectors dual to last frame vector",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20313,
+          "title": "refactor(New/Spanning/Frames): name the size of a dual column",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20311,
+          "title": "refactor(New/Congruences/FirstOrder): name places off the base level",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20310,
+          "title": "refactor(New/Congruences/Selmer/ClassSums): define twistPeriod",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20308,
+          "title": "refactor(New/Spanning/RemainingTerms): introduce `classSublattice`",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20304,
+          "title": "refactor(New/Spanning/RemainingTerms): introduce `termOrbit`",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20303,
+          "title": "refactor(Lib/Shimura): reuse `IsIsogenyOfMatrix` for torus models",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20302,
+          "title": "refactor(New/Spanning/Frames): take IsActive as hypothesis",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 20316,
+          "title": "refactor(New/Spanning): name the gain in the mass integral per volume",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20314,
+          "title": "refactor(New/Spanning/Frames): name vectors dual to last frame vector",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20313,
+          "title": "refactor(New/Spanning/Frames): name the size of a dual column",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20310,
+          "title": "refactor(New/Congruences/Selmer/ClassSums): define twistPeriod",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20304,
+          "title": "refactor(New/Spanning/RemainingTerms): introduce `termOrbit`",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20303,
+          "title": "refactor(Lib/Shimura): reuse `IsIsogenyOfMatrix` for torus models",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20302,
+          "title": "refactor(New/Spanning/Frames): take IsActive as hypothesis",
+          "state": "closed",
+          "batch_queue": false
+        }
+      ],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "joethegrapedev": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 20890,
+          "title": "refactor(HermitianMatrices): reuse Mathlib’s determinant theorem for identity rows",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20560,
+          "title": "refactor(BlockEmbeddings): reuse the frame orbit theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20528,
+          "title": "refactor(BlockEmbeddings): reuse selection matrix injectivity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20389,
+          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20300,
+          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20256,
+          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20205,
+          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20161,
+          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
+    "maaz7409": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 20888,
+          "title": "chore(ATTRIBUTION): drop the row of stalkMap_injective_of_flat",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20887,
+          "title": "chore: drop unused instance arguments from three lemmas",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20842,
+          "title": "chore(ATTRIBUTION): drop the row of det_mul_apply_eq_mul_det_updateCol_of_mulVec_eq_smul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20841,
+          "title": "refactor(Lib/DiscreteSeries/Haar/GramFibre): use Tau Ceti's measurePreserving_mul_add_mul",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20826,
+          "title": "chore: drop the unused continuity hypothesis of integral_mul_conj_weightMinors",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20822,
+          "title": "chore: drop the unused positivity hypothesis of exists_abs_sub_thetaSum_le",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20462,
+          "title": "refactor(Lib/Shimura/ThetaNormality/NormalGeneration): use the public toAppellHumbertData_dualSubmodule",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20148,
+          "title": "chore: restructure the section variables of the primitive-matrix lemmas in LocalFactors",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [
+        {
+          "number": 20462,
+          "title": "refactor(Lib/Shimura/ThetaNormality/NormalGeneration): use the public toAppellHumbertData_dualSubmodule",
           "state": "closed",
           "batch_queue": false
         }
@@ -5598,7 +5908,7 @@
       "main_commits": 9,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 6,
+        "merged": 5,
         "labeled": 12
       }
     },
@@ -6821,54 +7131,6 @@
           "title": "refactor(Lib/GLn/SchurModule): use Tau Ceti tight frame theorem in GramMatrix",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19899,
-          "title": "refactor(New/Determinant/Exchange/RealVectors): use Tau Ceti for smooth local Witt theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19898,
-          "title": "refactor(New/Congruences/Lifting): reuse Tau Ceti valuation-sum bound in SidePoints",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19897,
-          "title": "refactor(Lib/General/Algebra/LevelModulus): use Tau Ceti for positive-degree polynomial descent",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19896,
-          "title": "refactor(New/Congruences/FirstOrder): use Tau Ceti for common unit rows and triangular products",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19895,
-          "title": "refactor(Lib/LocalGL/Green): use Tau Ceti for existence of faithful characters",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19894,
-          "title": "refactor(Lib/Shimura/CongruenceRelation/KernelReduction): use Tau Ceti for Cartier's theorem on cosets",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19893,
-          "title": "refactor(Lib/SiegelWeil/Tower/RealConeIntegral): use Tau Ceti for product-norm power bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19892,
-          "title": "refactor(Lib/Weil/Periods/BesselIntegral): reuse Tau Ceti's unitriangular reduction",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7097,78 +7359,6 @@
         {
           "number": 19904,
           "title": "refactor(Lib/General/Algebra): reuse Tau Ceti substitution bound in SeriesBounds",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19897,
-          "title": "refactor(Lib/General/Algebra/LevelModulus): use Tau Ceti for positive-degree polynomial descent",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19893,
-          "title": "refactor(Lib/SiegelWeil/Tower/RealConeIntegral): use Tau Ceti for product-norm power bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19892,
-          "title": "refactor(Lib/Weil/Periods/BesselIntegral): reuse Tau Ceti's unitriangular reduction",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "maaz7409": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 20842,
-          "title": "chore(ATTRIBUTION): drop the row of det_mul_apply_eq_mul_det_updateCol_of_mulVec_eq_smul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20841,
-          "title": "refactor(Lib/DiscreteSeries/Haar/GramFibre): use Tau Ceti's measurePreserving_mul_add_mul",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20826,
-          "title": "chore: drop the unused continuity hypothesis of integral_mul_conj_weightMinors",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20822,
-          "title": "chore: drop the unused positivity hypothesis of exists_abs_sub_thetaSum_le",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20462,
-          "title": "refactor(Lib/Shimura/ThetaNormality/NormalGeneration): use the public toAppellHumbertData_dualSubmodule",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20148,
-          "title": "chore: restructure the section variables of the primitive-matrix lemmas in LocalFactors",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 20462,
-          "title": "refactor(Lib/Shimura/ThetaNormality/NormalGeneration): use the public toAppellHumbertData_dualSubmodule",
           "state": "closed",
           "batch_queue": false
         }
@@ -7774,30 +7964,6 @@
           "title": "refactor(TiltedLineFormula): reuse the exact-triangle bijectivity lemma",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19890,
-          "title": "refactor(FloorMeasures): reuse Tau Ceti convolution commutation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19889,
-          "title": "refactor(TestCategory): use Tau Ceti for tensor product regularity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19888,
-          "title": "refactor(CrystallineFrobenius): use Tau Ceti for divisibility of ideal products",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19887,
-          "title": "refactor(ThetaSections): reuse the removable singularity lemma",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8214,30 +8380,6 @@
           "title": "refactor(TiltedLineFormula): reuse the exact-triangle bijectivity lemma",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19890,
-          "title": "refactor(FloorMeasures): reuse Tau Ceti convolution commutation",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19889,
-          "title": "refactor(TestCategory): use Tau Ceti for tensor product regularity",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19888,
-          "title": "refactor(CrystallineFrobenius): use Tau Ceti for divisibility of ideal products",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19887,
-          "title": "refactor(ThetaSections): reuse the removable singularity lemma",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8262,59 +8404,6 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "joethegrapedev": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 20560,
-          "title": "refactor(BlockEmbeddings): reuse the frame orbit theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20528,
-          "title": "refactor(BlockEmbeddings): reuse selection matrix injectivity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20389,
-          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20300,
-          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20256,
-          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20205,
-          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20161,
-          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "b7r6": {
       "association": "NONE",
       "tier": "contributor",
@@ -8327,132 +8416,6 @@
         }
       ],
       "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "jr721721": {
-      "association": "NONE",
-      "tier": "active_contributor",
-      "prs_opened": [
-        {
-          "number": 20318,
-          "title": "refactor(Lib/Shimura): reuse `IsTangentLog` in the tangent bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20317,
-          "title": "refactor(Lib/Shimura/CongruenceRelation): reuse `IsFiniteKernelRing`",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20316,
-          "title": "refactor(New/Spanning): name the gain in the mass integral per volume",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20315,
-          "title": "refactor(New/Spanning/Bessel): name families of right derivatives",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20314,
-          "title": "refactor(New/Spanning/Frames): name vectors dual to last frame vector",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20313,
-          "title": "refactor(New/Spanning/Frames): name the size of a dual column",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20311,
-          "title": "refactor(New/Congruences/FirstOrder): name places off the base level",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20310,
-          "title": "refactor(New/Congruences/Selmer/ClassSums): define twistPeriod",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20308,
-          "title": "refactor(New/Spanning/RemainingTerms): introduce `classSublattice`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20304,
-          "title": "refactor(New/Spanning/RemainingTerms): introduce `termOrbit`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20303,
-          "title": "refactor(Lib/Shimura): reuse `IsIsogenyOfMatrix` for torus models",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20302,
-          "title": "refactor(New/Spanning/Frames): take IsActive as hypothesis",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [
-        {
-          "number": 20316,
-          "title": "refactor(New/Spanning): name the gain in the mass integral per volume",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20314,
-          "title": "refactor(New/Spanning/Frames): name vectors dual to last frame vector",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20313,
-          "title": "refactor(New/Spanning/Frames): name the size of a dual column",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20310,
-          "title": "refactor(New/Congruences/Selmer/ClassSums): define twistPeriod",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20304,
-          "title": "refactor(New/Spanning/RemainingTerms): introduce `termOrbit`",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20303,
-          "title": "refactor(Lib/Shimura): reuse `IsIsogenyOfMatrix` for torus models",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20302,
-          "title": "refactor(New/Spanning/Frames): take IsActive as hypothesis",
-          "state": "closed",
-          "batch_queue": false
-        }
-      ],
       "prs_batch_queue": [],
       "main_commits": 0,
       "merge_commits_authored": 0,
@@ -8515,7 +8478,7 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 506,
+        "labeled": 489,
         "unlabeled": 30
       }
     },
