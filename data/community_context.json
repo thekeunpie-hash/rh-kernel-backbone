@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-21T11:55:47Z",
+  "generated_at": "2026-12-21T12:57:01Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20886,
+          "title": "chore(Lib/DiscreteSeries/Bruhat/ComplexPlace): replace non-terminal simp in complexBasis.card_eq",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20885,
+          "title": "doc(New/Spanning/Unfolding/SquareExpansion): add docstrings to scalarIsometry_one and inScalarCoset_one",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20884,
+          "title": "doc(Lib/Shimura/IntegralModel/PELDataExistence): state both directions of torsionClass_mem_map_iff",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20883,
+          "title": "chore(New/Congruences/FirstOrder/HeckeStrings): remove 4 unused private imports",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20882,
+          "title": "chore(New/UpperBound/Objects/LabelsAndIndexTypes): scope [Finite k] to remove 4 omit clauses",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20881,
+          "title": "feat(Lib/General/Algebra/BlockFittingBound): generalize O and X to arbitrary universes",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20879,
           "title": "chore(Lib/GLn): remove unused simp arguments in SchurMatrix",
@@ -662,19 +698,19 @@
         {
           "number": 20728,
           "title": "chore(New/Congruences/FirstOrder/HeckeStrings): drop redundant injectivity hypothesis",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 20727,
           "title": "chore(New/Derivatives/Field/WeilData): remove unused private import",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 20726,
           "title": "chore(Lib/General/Algebra/PerfectAlgebras): generalize universe of invert_toLaurent_C_sub_C_mul_X",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -692,7 +728,7 @@
         {
           "number": 20723,
           "title": "chore(New/Congruences): weaken hypotheses in tateTwist_eq_one_of_cyclotomicChar_eq_one",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -704,13 +740,13 @@
         {
           "number": 20721,
           "title": "chore(Lib/General): generalize universes in exists_rows_addVal_det_le_of_divisible",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 20720,
           "title": "chore(Lib/PadicHodge): remove unused private import in HodgeTateJumps",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -752,19 +788,19 @@
         {
           "number": 20713,
           "title": "chore(New/Congruences): generalize universes in New.Selmer.reduceVecModPow",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 20712,
           "title": "chore(Lib/GaloisRep): remove unused private imports in LabelCompatibility",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
           "number": 20711,
           "title": "chore(Lib/Cohomology): drop redundant CharZero E hypotheses in WoodsHole",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -3748,21 +3784,63 @@
           "title": "refactor(New/Spanning/RemainingTerms/LatticesOfCorank): use Tau Ceti for vanishing forms bound",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19882,
-          "title": "refactor(Lib/Cohomology/ProperBaseChange/PlaceSpace): use Tau Ceti for residue places and fraction graphs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19880,
-          "title": "refactor(Lib/ClassField/HeckeL/IdelicThetaSum): use Tau Ceti for idelic theta sums",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
+        {
+          "number": 20728,
+          "title": "chore(New/Congruences/FirstOrder/HeckeStrings): drop redundant injectivity hypothesis",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20727,
+          "title": "chore(New/Derivatives/Field/WeilData): remove unused private import",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20726,
+          "title": "chore(Lib/General/Algebra/PerfectAlgebras): generalize universe of invert_toLaurent_C_sub_C_mul_X",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20723,
+          "title": "chore(New/Congruences): weaken hypotheses in tateTwist_eq_one_of_cyclotomicChar_eq_one",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20721,
+          "title": "chore(Lib/General): generalize universes in exists_rows_addVal_det_le_of_divisible",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20720,
+          "title": "chore(Lib/PadicHodge): remove unused private import in HodgeTateJumps",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20713,
+          "title": "chore(New/Congruences): generalize universes in New.Selmer.reduceVecModPow",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20712,
+          "title": "chore(Lib/GaloisRep): remove unused private imports in LabelCompatibility",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
+          "number": 20711,
+          "title": "chore(Lib/Cohomology): drop redundant CharZero E hypotheses in WoodsHole",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 20709,
           "title": "chore(New/OneLift): remove unused private imports in PeriodAtOne",
@@ -5328,18 +5406,6 @@
           "title": "refactor(New/UpperBound/Size/ClassCount): use Tau Ceti standard class count bound",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19882,
-          "title": "refactor(Lib/Cohomology/ProperBaseChange/PlaceSpace): use Tau Ceti for residue places and fraction graphs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19880,
-          "title": "refactor(Lib/ClassField/HeckeL/IdelicThetaSum): use Tau Ceti for idelic theta sums",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -5351,6 +5417,12 @@
       "association": "COLLABORATOR",
       "tier": "maintainer_or_collaborator",
       "prs_opened": [
+        {
+          "number": 20880,
+          "title": "chore: batch m962 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
         {
           "number": 20878,
           "title": "chore: batch m961 of 80 approved small PRs",
@@ -5444,6 +5516,12 @@
       ],
       "prs_merged": [
         {
+          "number": 20880,
+          "title": "chore: batch m962 of 9 approved small PRs",
+          "state": "closed",
+          "batch_queue": false
+        },
+        {
           "number": 20878,
           "title": "chore: batch m961 of 80 approved small PRs",
           "state": "closed",
@@ -5517,10 +5595,10 @@
         }
       ],
       "prs_batch_queue": [],
-      "main_commits": 8,
+      "main_commits": 9,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "merged": 5,
+        "merged": 6,
         "labeled": 12
       }
     },
@@ -7082,7 +7160,7 @@
         },
         {
           "number": 20148,
-          "title": "chore: omit unused [Fintype b] from schwartzBruhat.mem_of_support_isPrimitiveMatrix",
+          "title": "chore: restructure the section variables of the primitive-matrix lemmas in LocalFactors",
           "state": "open",
           "batch_queue": false
         }
@@ -7720,36 +7798,6 @@
           "title": "refactor(ThetaSections): reuse the removable singularity lemma",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19886,
-          "title": "refactor(CongruenceLevelMatching): reuse characteristic polynomial invariance",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19885,
-          "title": "refactor(Lib/General/LinearAlgebra/HermiteForm): reuse relative Smith factorization",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19884,
-          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse Tau Ceti's diagonal character product",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19883,
-          "title": "refactor(BijectiveComparisons): reuse Tau Ceti subfunctor pullback",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19881,
-          "title": "refactor(CongruenceSubgroups): reuse Tau Ceti unit lifting",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8190,36 +8238,6 @@
           "title": "refactor(ThetaSections): reuse the removable singularity lemma",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19886,
-          "title": "refactor(CongruenceLevelMatching): reuse characteristic polynomial invariance",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19885,
-          "title": "refactor(Lib/General/LinearAlgebra/HermiteForm): reuse relative Smith factorization",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19884,
-          "title": "refactor(Lib/DiscreteSeries/Holomorphic): reuse Tau Ceti's diagonal character product",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19883,
-          "title": "refactor(BijectiveComparisons): reuse Tau Ceti subfunctor pullback",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19881,
-          "title": "refactor(CongruenceSubgroups): reuse Tau Ceti unit lifting",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -8369,7 +8387,7 @@
         {
           "number": 20308,
           "title": "refactor(New/Spanning/RemainingTerms): introduce `classSublattice`",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -8497,7 +8515,7 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 507,
+        "labeled": 506,
         "unlabeled": 30
       }
     },
