@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-21T20:05:17Z",
+  "generated_at": "2026-12-21T21:06:37Z",
   "github": {
     "lukatao": {
       "association": "NONE",
       "tier": "contributor",
       "prs_opened": [
+        {
+          "number": 20987,
+          "title": "refactor(Lib/SiegelWeil): separate the conjugate-pair identity from the Rallis product induction",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20986,
+          "title": "refactor(Lib/Shimura): use accumulating zeros in the ball immersion argument",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20979,
+          "title": "refactor(Lib/ClassField/GreenbergWiles): use the cocycle kernel in the Selmer condition",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20978,
           "title": "refactor(Lib/DiscreteSeries/Bruhat): allow a.e. measurable integrands in lintegral_eq_polar",
@@ -166,6 +184,42 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20985,
+          "title": "refactor(New/UpperBound/Size/PrimeMeasures): drop shadowed binder p in localPrimeSum_eq_legendreSum",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20984,
+          "title": "refactor(Lib/CM/KroneckerLimit): deduplicate scaled lattice membership in logPeriod_eq_of_eq_mul_tau",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20983,
+          "title": "refactor(New/Determinant/Exchange/EquivariantDifference): scope section variables to remove omits",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20982,
+          "title": "chore(New/Spanning/RemainingTerms/LinkVectors): drop unused IsFormallyReal import",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20981,
+          "title": "refactor(Lib/ClassField/GreenbergWiles/RelationsModL): generalize universe of index type ι",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20980,
+          "title": "chore(New/Congruences/Lifting/KisinCokernelBound): remove non-terminal simp in mem_liftIdeal_of_mul_eq_mul_smul_sub",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20977,
           "title": "refactor(Lib/Shimura/AbelianScheme/Pairings): remove unused section variables",
@@ -1069,7 +1123,7 @@
         {
           "number": 20735,
           "title": "chore(Lib/Weil/MixedModel/FockSections): remove deprecated toSquareBlockProp from simp",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -1513,7 +1567,7 @@
         {
           "number": 20661,
           "title": "chore(Lib/Shimura/Transfer/Lefschetz): replace deprecated Matrix.toLin' and det_toLin'",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -6537,60 +6591,6 @@
           "title": "refactor(New/Reduction/Data): reuse Tau Ceti for admissible ranks, scales, and prime windows",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19987,
-          "title": "refactor(Adelic/Reduction): delegate adelic Minkowski second theorem to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19986,
-          "title": "refactor(Lib/Adelic/Unitary/WeakApproximation): use Tau Ceti for unitary weak approximation",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19985,
-          "title": "refactor(New/UpperBound/ElementaryDivisors): use Tau Ceti for flag index, defect detection, and slab bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19984,
-          "title": "refactor(New/Congruences/FirstOrder/RibetLemma): use Tau Ceti for gluing, determinants, and cocycle torsion",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19983,
-          "title": "refactor(FourierTransforms): use Tau Ceti for compact quotient Fourier analysis",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19982,
-          "title": "refactor(GaloisRep/Hilbert90): reuse profiniteness of integral adeles",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19981,
-          "title": "refactor(Lib/CM/Sigma): use Tau Ceti for CM theta sections",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19980,
-          "title": "refactor(New/Derivatives/Divisibility/Count): use Tau Ceti for charged direction substitutions and jet bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19979,
-          "title": "refactor(Lib/Cohomology/PointClass): reuse Tau Ceti for Galois closure, integral lifting, and cone affine charts",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -8346,7 +8346,7 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 450,
+        "labeled": 438,
         "unlabeled": 30
       }
     },
