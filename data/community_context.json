@@ -1,93 +1,52 @@
 {
-  "generated_at": "2026-12-21T16:00:39Z",
+  "generated_at": "2026-12-21T17:01:51Z",
   "github": {
-    "lukatao": {
-      "association": "NONE",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 20926,
-          "title": "refactor(Lib/Weil/DualPair/TwoEdges): compare generators directly in range_arrowTensor",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20922,
-          "title": "refactor(Lib/Shimura): share the Appell–Humbert theta space identity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20917,
-          "title": "refactor(New/Spanning/Frames/RealBandLimits): drop the norm split before Cartan decomposition",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20915,
-          "title": "refactor(New/Congruences/Lifting/TameCharts): evaluate the original form on translated periods",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20914,
-          "title": "refactor(New/Spanning/MainTerm/EnergyEstimate): bound the sieve error for u ≤ 1/2",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20912,
-          "title": "chore(Lib/Cyclotomic/Stickelberger): remove the unused Gauss sum valuation lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20905,
-          "title": "refactor(Lib/GLn/Dual): share the signed filling complement matrix",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20901,
-          "title": "refactor(Lib/Cyclotomic/Kolyvagin): generalize inertia vanishing for component cocycles",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20865,
-          "title": "refactor(Lib/DiscreteSeries/Theta): reuse Tau Ceti's matching alternatives",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20864,
-          "title": "refactor(New/OneLift): show the orthogonality step in the integral bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20861,
-          "title": "chore(New/UpperBound): remove unused simp argument in SeesawIdentity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20851,
-          "title": "doc: update two module titles and line counts in CONTENTS.md",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "weiwensangsang": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20942,
+          "title": "refactor(New/UpperBound): reuse large-degree bounds for Frobenius cycles",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20941,
+          "title": "refactor(Lib/DiscreteSeries): reuse continuity and the torus action for holomorphic weights",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20940,
+          "title": "refactor(Lib/DiscreteSeries): use Tau Ceti for unitary logarithms and analytic paths",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20932,
+          "title": "refactor(New/UpperBound): use Tau Ceti for the defect of a Pieri step",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20930,
+          "title": "refactor(Lib/Shimura/IntegralModel): use Tau Ceti for padding CM integers",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20929,
+          "title": "refactor(New/UpperBound/ElementaryDivisors): use Tau Ceti's dimension bound for deep forms",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20928,
+          "title": "refactor(Lib/CM/FormalGroup): use Tau Ceti for split-prime generators",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20925,
           "title": "refactor(Lib/Cohomology/ProjectiveLine): use Tau Ceti for Toda cancellation",
@@ -1011,102 +970,6 @@
           "title": "refactor(Lib/GaloisRep/WeightCongruence): use Tau Ceti for rank, free weights, and uniform closure",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 19942,
-          "title": "refactor(Lib/PadicHodge): reuse TauCeti power-series congruence span in RadiusLemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19941,
-          "title": "refactor(New/Derivatives/Sharpness/LeastValuation): use Tau Ceti linear-span coefficient witness",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19940,
-          "title": "refactor(Lib/Cohomology/Etale/ProperFunctors): use Tau Ceti chain induction",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19939,
-          "title": "refactor(Cohomology/Hodge): use Tau Ceti for tangent Jacobian ratios",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19938,
-          "title": "refactor(New/Congruences/FitTwistsExist): use Tau Ceti for prime-weighted budget bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19937,
-          "title": "refactor(Lib/GaloisRep/BaseChange): reuse Tau Ceti cocycle gluing and nonzero-trace transfer",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19936,
-          "title": "refactor(New/UpperBound/Kernels): use Tau Ceti for Gaussian jet bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19935,
-          "title": "refactor(Lib/LocalGL/Iwahori/HeckeDegrees): reuse Tau Ceti for partial Hecke operators",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19934,
-          "title": "refactor(Lib/CM): use Tau Ceti covolume Chowla–Selberg mean and genus bijection",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19933,
-          "title": "refactor(Lib/CM/Integrality/LogTheta): reuse Tau Ceti substitution subrings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19932,
-          "title": "refactor(Lib/Shimura/HeckeTower): delegate signed-frame automorphism rigidity to Tau Ceti",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19931,
-          "title": "refactor(Lib/General/Algebra/LongExactSequences): use Tau Ceti for diagram chases and Ext equivalences",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19930,
-          "title": "refactor(Lib/General/LinearAlgebra/MinorProducts): use Tau Ceti for minor analyticity and Fischer's inequality",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 19929,
-          "title": "refactor(Lib/General/Groups/CharacterTheory): reuse Tau Ceti pi-tensor and idempotent-coefficient lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19928,
-          "title": "refactor(Lib/General/Geometry/EtaleCharts): reuse Tau Ceti for field tests and étale coordinates",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19927,
-          "title": "refactor(Lib/General/NumberTheory/LatticeCovolumes): use Tau Ceti for orthogonal-complement Jacobi identities",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -1265,42 +1128,6 @@
           "title": "refactor(PadicComparison): delegate periodicSeq hom lemmas to Tau Ceti",
           "state": "closed",
           "batch_queue": false
-        },
-        {
-          "number": 19937,
-          "title": "refactor(Lib/GaloisRep/BaseChange): reuse Tau Ceti cocycle gluing and nonzero-trace transfer",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19934,
-          "title": "refactor(Lib/CM): use Tau Ceti covolume Chowla–Selberg mean and genus bijection",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19933,
-          "title": "refactor(Lib/CM/Integrality/LogTheta): reuse Tau Ceti substitution subrings",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19931,
-          "title": "refactor(Lib/General/Algebra/LongExactSequences): use Tau Ceti for diagram chases and Ext equivalences",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19929,
-          "title": "refactor(Lib/General/Groups/CharacterTheory): reuse Tau Ceti pi-tensor and idempotent-coefficient lemmas",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 19928,
-          "title": "refactor(Lib/General/Geometry/EtaleCharts): reuse Tau Ceti for field tests and étale coordinates",
-          "state": "closed",
-          "batch_queue": false
         }
       ],
       "prs_batch_queue": [],
@@ -1312,6 +1139,42 @@
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 20939,
+          "title": "refactor(Lib/GLn): generalize universe of det_mul_eq_sum_increasing in TensorModel",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20938,
+          "title": "chore(New/Spanning): write Countable instance in term mode in ColumnLattice",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20937,
+          "title": "doc(New/OneLift): document levelTranslate_apply in TranslatedBlockDatum",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20936,
+          "title": "chore(Lib/SiegelWeil): scope [WeilData E] to remove omits in RallisSeries",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20934,
+          "title": "refactor(Lib/LocalGL): delete exists_injective_mulChar wrapper for Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20933,
+          "title": "chore(Lib/Shimura): drop unused private Mathlib imports in RiemannRelation",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 20924,
           "title": "chore(Lib/PadicHodge): use term-mode proofs in PeriodMatrixFrame",
@@ -4596,7 +4459,7 @@
         },
         {
           "number": 20231,
-          "title": "chore(New/Spanning/Frames): replace non-terminal simp in StandardLevel",
+          "title": "chore(New/Spanning/Frames): drop unused div_eq_top_iff simp arg in StandardLevel",
           "state": "open",
           "batch_queue": false
         },
@@ -4711,7 +4574,7 @@
         {
           "number": 20211,
           "title": "chore(Lib/GLn/SchurModule): close weightMinors_add_sum_ite with terminal simp in SchurOrthogonality",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -4831,7 +4694,7 @@
         {
           "number": 20183,
           "title": "chore(Lib/Shimura/ThetaModuli/ThetaFamilyRigidity): write exists_tangent_log in term mode",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -6798,6 +6661,107 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
+    "lukatao": {
+      "association": "NONE",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 20935,
+          "title": "refactor(New/UpperBound/Kernels): keep jetSizeBound in the kernel estimate",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20931,
+          "title": "refactor(New/Congruences/FirstOrder): restrict the ℓ-adic isomorphism in HeckeStrings",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20927,
+          "title": "refactor(New/Congruences/Lifting): share the order bound for safe moves",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20926,
+          "title": "refactor(Lib/Weil/DualPair/TwoEdges): compare generators directly in range_arrowTensor",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20922,
+          "title": "refactor(Lib/Shimura): share the Appell–Humbert theta space identity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20917,
+          "title": "refactor(New/Spanning/Frames/RealBandLimits): drop the norm split before Cartan decomposition",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20915,
+          "title": "refactor(New/Congruences/Lifting/TameCharts): evaluate the original form on translated periods",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20914,
+          "title": "refactor(New/Spanning/MainTerm/EnergyEstimate): bound the sieve error for u ≤ 1/2",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20912,
+          "title": "chore(Lib/Cyclotomic/Stickelberger): remove the unused Gauss sum valuation lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20905,
+          "title": "refactor(Lib/GLn/Dual): share the signed filling complement matrix",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20901,
+          "title": "refactor(Lib/Cyclotomic/Kolyvagin): generalize inertia vanishing for component cocycles",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20865,
+          "title": "refactor(Lib/DiscreteSeries/Theta): reuse Tau Ceti's matching alternatives",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20864,
+          "title": "refactor(New/OneLift): show the orthogonality step in the integral bound",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20861,
+          "title": "chore(New/UpperBound): remove unused simp argument in SeesawIdentity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20851,
+          "title": "doc: update two module titles and line counts in CONTENTS.md",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "jr721721": {
       "association": "NONE",
       "tier": "active_contributor",
@@ -7299,7 +7263,7 @@
       "main_commits": 9,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 15,
+        "labeled": 21,
         "merged": 5
       }
     },
@@ -8436,7 +8400,7 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 489,
+        "labeled": 485,
         "unlabeled": 30
       }
     },
@@ -8728,7 +8692,7 @@
     },
     "Andrew Sutherland": {
       "messages": 4,
-      "reactions_received": 26,
+      "reactions_received": 27,
       "topics": {
         "New results by Alpöge and anonymous author": 4
       }
