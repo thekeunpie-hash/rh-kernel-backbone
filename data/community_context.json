@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-22T02:13:37Z",
+  "generated_at": "2026-12-22T03:14:51Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 21024,
+          "title": "refactor(New/Determinant/Chain/TriangleLifts): define leftPairChar via oppositeChar",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21023,
+          "title": "docs(New/Spanning/Unfolding/Terms): document mem_integralColumns",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21022,
+          "title": "refactor(New/Spanning/Multiplicities/HeckeEigensystems): generalize representation universes to Type*",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21021,
+          "title": "refactor(Lib/Weil/Periods/ConstantTerm): scope WeilData and Fintype variables to remove omits",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 21020,
           "title": "chore(Lib/General/Algebra/ComplexEmbeddings): remove unused Polynomial.Basic import",
@@ -1783,7 +1807,7 @@
         },
         {
           "number": 20600,
-          "title": "refactor(New/Determinant/Exchange/ExplicitMatching): extract exchange_character_relations",
+          "title": "refactor(New/Determinant/Exchange/ExplicitMatching): extract exchange_character_relations helper",
           "state": "open",
           "batch_queue": false
         },
@@ -2827,7 +2851,7 @@
         },
         {
           "number": 20393,
-          "title": "refactor(Lib/Cohomology/Hodge/FixedPointFormula): split map_pointMap_map_scaledGraph_eq_smul_symbolClass",
+          "title": "refactor(Lib/Cohomology/Hodge/FixedPointFormula): extract hodgeH_map_baseChange_eq_symbolClass",
           "state": "open",
           "batch_queue": false
         },
@@ -3103,7 +3127,7 @@
         },
         {
           "number": 20346,
-          "title": "refactor(New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels): extract IsCommonRootPower.scalar_inertia",
+          "title": "refactor(New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels): extract IsCommonRootPower.norm_pow_sub_one_eq_one",
           "state": "open",
           "batch_queue": false
         },
@@ -6686,30 +6710,6 @@
           "title": "refactor(Lib/General/NumberTheory/PadicLimitsValuation): use Tau Ceti for norm-pair closure limits",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 20024,
-          "title": "refactor(New/Appendix/DiscreteSeries/Periods): use Tau Ceti for Laplace volume bound",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20023,
-          "title": "refactor(New/Spanning/Bessel): use Tau Ceti orbital majorants in CutTailBound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20022,
-          "title": "refactor(Lib/PadicHodge/Kisin/Bicommutant): use Tau Ceti for bicommutant and extensions",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20021,
-          "title": "refactor(Lib/General/Measure/IntegralOperators): use Tau Ceti for product L² contractions",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -6782,12 +6782,6 @@
         {
           "number": 20031,
           "title": "refactor(Lib/PadicComparison/Primitive/PeriodCoefficients): use Tau Ceti for Witt ideal, completion, and near-zero proofs",
-          "state": "closed",
-          "batch_queue": false
-        },
-        {
-          "number": 20022,
-          "title": "refactor(Lib/PadicHodge/Kisin/Bicommutant): use Tau Ceti for bicommutant and extensions",
           "state": "closed",
           "batch_queue": false
         }
@@ -8322,7 +8316,7 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 406,
+        "labeled": 383,
         "unlabeled": 30
       }
     },
