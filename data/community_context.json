@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-22T03:14:51Z",
+  "generated_at": "2026-12-22T04:16:19Z",
   "github": {
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 21026,
+          "title": "chore(New/Congruences/Selmer/LValueSystems): drop redundant PadicLimitsValuation import",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21025,
+          "title": "refactor(Lib/General/NumberTheory/LargeResidueField): delegate to Tau Ceti",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 21024,
           "title": "refactor(New/Determinant/Chain/TriangleLifts): define leftPairChar via oppositeChar",
@@ -2804,7 +2816,7 @@
         {
           "number": 20401,
           "title": "refactor(Lib/General/LinearAlgebra/IdempotentRadical): define radicalHom via Tau Ceti",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -4201,7 +4213,7 @@
         },
         {
           "number": 20070,
-          "title": "refactor(New/Spanning/Bessel): split exists_isKernelBound_gramSection",
+          "title": "refactor(New/Spanning/Bessel): extract tube measure bound from exists_isKernelBound_gramSection",
           "state": "open",
           "batch_queue": false
         },
@@ -6677,13 +6689,13 @@
         },
         {
           "number": 20030,
-          "title": "refactor(Lib/GaloisRep/Main/SeedRepresentation): use Tau Ceti for equivariant extension, prime complements, and safe places",
+          "title": "refactor(Lib/GaloisRep/Main/SeedRepresentation): use Tau Ceti for equivariant extension and safe places",
           "state": "open",
           "batch_queue": false
         },
         {
           "number": 20029,
-          "title": "refactor(Lib/PadicHodge/ArtinSchreierSequence): reuse Tau Ceti Artin–Schreier–Witt results",
+          "title": "refactor(Lib/PadicHodge/ArtinSchreierSequence): reuse Witt ideal continuity",
           "state": "open",
           "batch_queue": false
         },
@@ -6696,18 +6708,6 @@
         {
           "number": 20027,
           "title": "refactor(Lib/Adelic/TraceFormula/ChangingSigns): use Tau Ceti for elliptic similitude sign changes",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20026,
-          "title": "refactor(Lib/Weil/DualPair): reuse Tau Ceti for the compact pair action on Fock polynomials",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20025,
-          "title": "refactor(Lib/General/NumberTheory/PadicLimitsValuation): use Tau Ceti for norm-pair closure limits",
           "state": "open",
           "batch_queue": false
         }
@@ -6988,7 +6988,7 @@
       "main_commits": 10,
       "merge_commits_authored": 0,
       "privileged_events": {
-        "labeled": 30,
+        "labeled": 31,
         "merged": 5
       }
     },
@@ -8316,7 +8316,7 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 383,
+        "labeled": 356,
         "unlabeled": 30
       }
     },
