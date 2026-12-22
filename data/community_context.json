@@ -1,10 +1,93 @@
 {
-  "generated_at": "2026-12-22T04:16:19Z",
+  "generated_at": "2026-12-22T05:17:28Z",
   "github": {
+    "joethegrapedev": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 21029,
+          "title": "refactor(BlocksAndCosets): reuse Tau Ceti’s rank-one shear identities",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21016,
+          "title": "refactor(BlockEmbeddings): reuse Mathlib’s row selection theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20890,
+          "title": "refactor(HermitianMatrices): reuse Mathlib’s determinant theorem for identity rows",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20560,
+          "title": "refactor(BlockEmbeddings): reuse the frame orbit theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20528,
+          "title": "refactor(BlockEmbeddings): reuse selection matrix injectivity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20389,
+          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20300,
+          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20256,
+          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20205,
+          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20161,
+          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 21028,
+          "title": "chore(Lib/General/LinearAlgebra/MatrixNormBounds): drop unused WeylKernel import",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21027,
+          "title": "chore(Lib/Analytic/Primes): drop unused Mathlib.NumberTheory.LSeries.PrimesInAP public import",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 21026,
           "title": "chore(New/Congruences/Selmer/LValueSystems): drop redundant PadicLimitsValuation import",
@@ -1352,7 +1435,7 @@
         {
           "number": 20696,
           "title": "refactor(New/UpperBound/Divisibility/MarkOperator): split IsMarked.isOntoUpToColength_scaledHeckeOperator",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -1640,7 +1723,7 @@
         {
           "number": 20646,
           "title": "refactor(New/Appendix/DiscreteSeries/PositionGroup): split period bound from exists_volume_le_mul_norm_integral_dsCoeff",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -1886,7 +1969,7 @@
         {
           "number": 20584,
           "title": "refactor(New/Determinant): extract tail-sum helper from norm_poincare_period_sub_le",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -2144,7 +2227,7 @@
         {
           "number": 20532,
           "title": "refactor(Lib/General/Geometry/SmoothnessCriterion): split exists_landsIn_smoothOfRelativeDimension",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -3212,7 +3295,7 @@
         {
           "number": 20332,
           "title": "refactor(New/OneLift/ComparisonOperator/FirstFactors): split exists_isIntegralAndSmall_leftSideSeries",
-          "state": "open",
+          "state": "closed",
           "batch_queue": false
         },
         {
@@ -5833,71 +5916,6 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
-    "joethegrapedev": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 21016,
-          "title": "refactor(BlockEmbeddings): reuse Mathlib’s row selection theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20890,
-          "title": "refactor(HermitianMatrices): reuse Mathlib’s determinant theorem for identity rows",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20560,
-          "title": "refactor(BlockEmbeddings): reuse the frame orbit theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20528,
-          "title": "refactor(BlockEmbeddings): reuse selection matrix injectivity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20389,
-          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20300,
-          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20256,
-          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20205,
-          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20161,
-          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "lukatao": {
       "association": "NONE",
       "tier": "contributor",
@@ -6497,7 +6515,7 @@
         },
         {
           "number": 20065,
-          "title": "refactor(BijectiveComparisons): reuse Tau Ceti for witnessed chains and comparison criteria",
+          "title": "refactor(BijectiveComparisons): reuse witnessed boundaries for chain exactness",
           "state": "open",
           "batch_queue": false
         },
@@ -6533,7 +6551,7 @@
         },
         {
           "number": 20056,
-          "title": "refactor(Lib/GaloisRep/Pseudocharacter): use Tau Ceti for spanning scalar criteria and trace limits",
+          "title": "refactor(Lib/GaloisRep/Pseudocharacter): use Tau Ceti for limits of traces",
           "state": "open",
           "batch_queue": false
         },
@@ -6587,7 +6605,7 @@
         },
         {
           "number": 20047,
-          "title": "refactor(New/Derivatives/Sharpness): use Tau Ceti for derivative norm lower bound",
+          "title": "refactor(New/Derivatives/Sharpness): use Tau Ceti for the Fekete bound",
           "state": "open",
           "batch_queue": false
         },
@@ -6599,7 +6617,7 @@
         },
         {
           "number": 20045,
-          "title": "refactor(Lib/PadicComparison/Duality/GoodPairs): use Tau Ceti for multihomogeneous ideals, away localizations, and étale roots",
+          "title": "refactor(Lib/PadicComparison/Duality/GoodPairs): use standard étale root factorization",
           "state": "open",
           "batch_queue": false
         },
@@ -6629,7 +6647,7 @@
         },
         {
           "number": 20040,
-          "title": "refactor(New/Congruences/Selmer): reuse Tau Ceti tie-defect bounds in Untied",
+          "title": "refactor(New/Congruences/Selmer): use Tau Ceti for the Frobenius tie relation",
           "state": "open",
           "batch_queue": false
         },
@@ -6665,7 +6683,7 @@
         },
         {
           "number": 20034,
-          "title": "refactor(Lib/PadicComparison/Primitive/ComparisonTheorem): use Tau Ceti for valuative lifts and Galois continuity",
+          "title": "refactor(Lib/PadicComparison): use adic continuity for the Galois action",
           "state": "open",
           "batch_queue": false
         },
@@ -6690,24 +6708,6 @@
         {
           "number": 20030,
           "title": "refactor(Lib/GaloisRep/Main/SeedRepresentation): use Tau Ceti for equivariant extension and safe places",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20029,
-          "title": "refactor(Lib/PadicHodge/ArtinSchreierSequence): reuse Witt ideal continuity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20028,
-          "title": "refactor(Lib/Adelic/TraceFormula/CoprimeFactors): reuse Tau Ceti for idempotent radicals",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20027,
-          "title": "refactor(Lib/Adelic/TraceFormula/ChangingSigns): use Tau Ceti for elliptic similitude sign changes",
           "state": "open",
           "batch_queue": false
         }
@@ -8316,8 +8316,8 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 356,
-        "unlabeled": 30
+        "labeled": 310,
+        "unlabeled": 2
       }
     },
     "gathre": {
