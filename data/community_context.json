@@ -1,10 +1,93 @@
 {
-  "generated_at": "2026-12-22T00:10:51Z",
+  "generated_at": "2026-12-22T01:12:05Z",
   "github": {
+    "joethegrapedev": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 21016,
+          "title": "refactor(BlockEmbeddings): reuse Mathlib’s row selection theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20890,
+          "title": "refactor(HermitianMatrices): reuse Mathlib’s determinant theorem for identity rows",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20560,
+          "title": "refactor(BlockEmbeddings): reuse the frame orbit theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20528,
+          "title": "refactor(BlockEmbeddings): reuse selection matrix injectivity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20389,
+          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20300,
+          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20256,
+          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20205,
+          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20161,
+          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 21015,
+          "title": "refactor(New/Determinant/Exchange/VanishingDescends): generalize schrodingerOp_vacElem_of_isEmpty",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21014,
+          "title": "refactor(New/Congruences/Selmer/MainSummands): consolidate IsMainSummandLike namespace",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21013,
+          "title": "docs(Lib/General/Geometry/ProjectiveSpace): state iff in exists_landsIn_opens_iff_isUnit",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 21012,
           "title": "chore(New/Spanning/MainTerm/BadTypes): remove unused local Fintype.ofFinite instance",
@@ -2881,7 +2964,7 @@
         },
         {
           "number": 20376,
-          "title": "chore(Lib/DiscreteSeries): replace deprecated Perm.support in WeylCharacterFormula",
+          "title": "chore(Lib/DiscreteSeries/Character/WeylCharacterFormula): remove unused toSquareBlock_def simp args",
           "state": "open",
           "batch_queue": false
         },
@@ -5767,7 +5850,7 @@
         },
         {
           "number": 21006,
-          "title": "refactor(New/Spanning/Unfolding): generalize the coordinate integral formula to PiLp",
+          "title": "refactor(New/Spanning/Unfolding): commute continuous linear maps with sums of integrals",
           "state": "open",
           "batch_queue": false
         },
@@ -5779,13 +5862,13 @@
         },
         {
           "number": 21003,
-          "title": "refactor(New/Spanning): show positive-measure overlap for nonzero Bessel orbital integrals",
+          "title": "refactor(New/Spanning): generalize Bessel orbital integral support lemmas up to null sets",
           "state": "open",
           "batch_queue": false
         },
         {
           "number": 20998,
-          "title": "refactor(New/Congruences/Lifting): generalize the one-sided jump bounds to finite sets",
+          "title": "refactor(New/Congruences/Lifting): share jump bounds for opposite windows",
           "state": "open",
           "batch_queue": false
         },
@@ -5809,7 +5892,7 @@
         },
         {
           "number": 20987,
-          "title": "refactor(Lib/SiegelWeil): separate the conjugate-pair identity from the Rallis product induction",
+          "title": "feat(Lib/SiegelWeil): drop conjugation stability from the vacuum product formula",
           "state": "open",
           "batch_queue": false
         },
@@ -6627,30 +6710,6 @@
           "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): use Tau Ceti for Witt lifting, cyclotomic divisibility, and derived-complete independence",
           "state": "open",
           "batch_queue": false
-        },
-        {
-          "number": 20016,
-          "title": "refactor(New/Determinant/Chain/NormOfChain): reuse Tau Ceti for chain determinant ratio",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20015,
-          "title": "refactor(Lib/Cohomology/Hodge/Site): use Tau Ceti for Hodge pairs and universal points",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20014,
-          "title": "refactor(Lib/GLn/SchurModule/SchurNorm): use Tau Ceti compound and Kronecker norm bounds",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20013,
-          "title": "refactor(New/Spanning): use Tau Ceti for Bessel frame volume ratio and determinant bound",
-          "state": "open",
-          "batch_queue": false
         }
       ],
       "prs_merged": [
@@ -7120,65 +7179,6 @@
         {
           "number": 20897,
           "title": "doc(AGENTS.md): prefer `lia` over `omega` in new proofs",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
-    "joethegrapedev": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 20890,
-          "title": "refactor(HermitianMatrices): reuse Mathlib’s determinant theorem for identity rows",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20560,
-          "title": "refactor(BlockEmbeddings): reuse the frame orbit theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20528,
-          "title": "refactor(BlockEmbeddings): reuse selection matrix injectivity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20389,
-          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20300,
-          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20256,
-          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20205,
-          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20161,
-          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
           "state": "open",
           "batch_queue": false
         }
@@ -8322,7 +8322,7 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 434,
+        "labeled": 418,
         "unlabeled": 30
       }
     },
