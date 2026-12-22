@@ -1,16 +1,16 @@
-# Community Context Brief (Auto-generated 2026-12-22T01:12:05Z)
+# Community Context Brief (Auto-generated 2026-12-22T02:13:37Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:30, merged:5], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
-- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:418, unlabeled:30], merged PRs=0 (none), main commits=3
+- **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:406, unlabeled:30], merged PRs=0 (none), main commits=3
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=267 [#20728, #20727, #20726, #20723, #20721], batch_queue=0 [], opened=693
+- **alkor2000** (`CONTRIBUTOR`): merged=267 [#20728, #20727, #20726, #20723, #20721], batch_queue=0 [], opened=697
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=69 [#20652, #20645, #20641, #20640, #20639], batch_queue=0 [], opened=96
-- **weiwensangsang** (`CONTRIBUTOR`): merged=13 [#20299, #20297, #20293, #20284, #20280], batch_queue=0 [], opened=95
+- **weiwensangsang** (`CONTRIBUTOR`): merged=13 [#20299, #20297, #20293, #20284, #20280], batch_queue=0 [], opened=91
 - **gathre** (`CONTRIBUTOR`): merged=10 [#20098, #20097, #20095, #20091, #20090], batch_queue=0 [], opened=14
 - **jr721721** (`NONE`): merged=7 [#20316, #20314, #20313, #20310, #20304], batch_queue=0 [], opened=20
 - **maaz7409** (`CONTRIBUTOR`): merged=1 [#20462], batch_queue=0 [], opened=9

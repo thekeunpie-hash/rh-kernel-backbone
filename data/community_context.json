@@ -1,75 +1,34 @@
 {
-  "generated_at": "2026-12-22T01:12:05Z",
+  "generated_at": "2026-12-22T02:13:37Z",
   "github": {
-    "joethegrapedev": {
-      "association": "CONTRIBUTOR",
-      "tier": "contributor",
-      "prs_opened": [
-        {
-          "number": 21016,
-          "title": "refactor(BlockEmbeddings): reuse Mathlib’s row selection theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20890,
-          "title": "refactor(HermitianMatrices): reuse Mathlib’s determinant theorem for identity rows",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20560,
-          "title": "refactor(BlockEmbeddings): reuse the frame orbit theorem",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20528,
-          "title": "refactor(BlockEmbeddings): reuse selection matrix injectivity",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20389,
-          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20300,
-          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20256,
-          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20205,
-          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20161,
-          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
-          "state": "open",
-          "batch_queue": false
-        }
-      ],
-      "prs_merged": [],
-      "prs_batch_queue": [],
-      "main_commits": 0,
-      "merge_commits_authored": 0,
-      "privileged_events": {}
-    },
     "alkor2000": {
       "association": "CONTRIBUTOR",
       "tier": "active_contributor",
       "prs_opened": [
+        {
+          "number": 21020,
+          "title": "chore(Lib/General/Algebra/ComplexEmbeddings): remove unused Polynomial.Basic import",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21019,
+          "title": "refactor(New/Congruences/FirstOrder/TateTwistCocycles): share h_tri section variable",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21018,
+          "title": "refactor(Lib/CM/FormalGroup/InseparableDegree): scope PrimeSevenModEight to drop omits",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 21017,
+          "title": "refactor(Lib/Adelic/Unitary/GramMatrix): generalize Space.gram_map_evalInf to Type*",
+          "state": "open",
+          "batch_queue": false
+        },
         {
           "number": 21015,
           "title": "refactor(New/Determinant/Exchange/VanishingDescends): generalize schrodingerOp_vacElem_of_isEmpty",
@@ -1404,7 +1363,7 @@
         },
         {
           "number": 20688,
-          "title": "refactor(New/Determinant/Chain/ChainNorms): extract isArrowTriangle_triangleTransposedLift from exists_isTriangle",
+          "title": "refactor(New/Determinant/Chain/ChainNorms): extract isArrowTriangle_of_adjoint",
           "state": "open",
           "batch_queue": false
         },
@@ -3390,7 +3349,7 @@
         },
         {
           "number": 20282,
-          "title": "doc(Lib/ClassField/Places/LocalFields): document Frobenius and valuation lemmas",
+          "title": "docs(Lib/ClassField/Places/LocalFields): document Frobenius and valuation lemmas",
           "state": "open",
           "batch_queue": false
         },
@@ -5838,6 +5797,71 @@
       "merge_commits_authored": 0,
       "privileged_events": {}
     },
+    "joethegrapedev": {
+      "association": "CONTRIBUTOR",
+      "tier": "contributor",
+      "prs_opened": [
+        {
+          "number": 21016,
+          "title": "refactor(BlockEmbeddings): reuse Mathlib’s row selection theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20890,
+          "title": "refactor(HermitianMatrices): reuse Mathlib’s determinant theorem for identity rows",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20560,
+          "title": "refactor(BlockEmbeddings): reuse the frame orbit theorem",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20528,
+          "title": "refactor(BlockEmbeddings): reuse selection matrix injectivity",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20389,
+          "title": "refactor(DeterminantProducts): reuse the stacked determinant substitution",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20300,
+          "title": "refactor(SiegelLemma): reuse Tau Ceti kernel extension",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20256,
+          "title": "refactor(BorderedDeterminant): reuse Tau Ceti row padding",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20205,
+          "title": "refactor(FloorMeasures): reuse the floor block determinant lemma",
+          "state": "open",
+          "batch_queue": false
+        },
+        {
+          "number": 20161,
+          "title": "refactor(PartnerAlgebra): reuse the partner frame determinant theorem",
+          "state": "open",
+          "batch_queue": false
+        }
+      ],
+      "prs_merged": [],
+      "prs_batch_queue": [],
+      "main_commits": 0,
+      "merge_commits_authored": 0,
+      "privileged_events": {}
+    },
     "lukatao": {
       "association": "NONE",
       "tier": "contributor",
@@ -5958,7 +5982,7 @@
         },
         {
           "number": 20947,
-          "title": "refactor(Lib/LocalGL): share rank projection across the Hall equivalence",
+          "title": "refactor(Lib/LocalGL): share rank and Möbius identities across the Hall equivalence",
           "state": "open",
           "batch_queue": false
         },
@@ -6684,30 +6708,6 @@
         {
           "number": 20021,
           "title": "refactor(Lib/General/Measure/IntegralOperators): use Tau Ceti for product L² contractions",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20020,
-          "title": "refactor(Lib/DiscreteSeries/Holomorphic): use Tau Ceti for the transvection decay bound",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20019,
-          "title": "refactor(Lib/CM/FormalGroup): use Tau Ceti for Lubin-Tate parameter scaling",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20018,
-          "title": "refactor(Lib/Cohomology/Hodge/CupProduct): reuse Tau Ceti for total Ext and external products",
-          "state": "open",
-          "batch_queue": false
-        },
-        {
-          "number": 20017,
-          "title": "refactor(Lib/PadicComparison/Crystalline/ComparisonMap): use Tau Ceti for Witt lifting, cyclotomic divisibility, and derived-complete independence",
           "state": "open",
           "batch_queue": false
         }
@@ -8322,7 +8322,7 @@
       "main_commits": 3,
       "merge_commits_authored": 3,
       "privileged_events": {
-        "labeled": 418,
+        "labeled": 406,
         "unlabeled": 30
       }
     },
@@ -8537,13 +8537,6 @@
     }
   },
   "zulip_stats": {
-    "Daniel Ruoso": {
-      "messages": 1,
-      "reactions_received": 1,
-      "topics": {
-        "New results by Alpöge and anonymous author": 1
-      }
-    },
     "Mirek Olšák": {
       "messages": 11,
       "reactions_received": 4,
@@ -8744,6 +8737,13 @@
         "New results by Alpöge and anonymous author": 15,
         "New proof in 300k lines": 6,
         "idea: upstreaming-extension for vscode": 3
+      }
+    },
+    "Daniel Ruoso": {
+      "messages": 1,
+      "reactions_received": 1,
+      "topics": {
+        "New results by Alpöge and anonymous author": 1
       }
     },
     "David Loeffler": {
