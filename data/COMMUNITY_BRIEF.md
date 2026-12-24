@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2026-12-24T20:43:32Z)
+# Community Context Brief (Auto-generated 2026-12-24T21:45:52Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:38, merged:5], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
@@ -8,7 +8,7 @@
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=267 [#20728, #20727, #20726, #20723, #20721], batch_queue=0 [], opened=708
+- **alkor2000** (`CONTRIBUTOR`): merged=266 [#20728, #20727, #20726, #20723, #20721], batch_queue=0 [], opened=707
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=64 [#20652, #20645, #20641, #20640, #20639], batch_queue=0 [], opened=91
 - **gathre** (`CONTRIBUTOR`): merged=10 [#20098, #20097, #20095, #20091, #20090], batch_queue=0 [], opened=14
 - **weiwensangsang** (`CONTRIBUTOR`): merged=7 [#20299, #20297, #20293, #20284, #20280], batch_queue=0 [], opened=49
