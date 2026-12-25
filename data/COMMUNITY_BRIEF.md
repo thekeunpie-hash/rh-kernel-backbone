@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2026-12-25T20:13:52Z)
+# Community Context Brief (Auto-generated 2026-12-25T21:15:09Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:40, merged:5], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
@@ -19,8 +19,8 @@
 ## 3. Most Active Zulip Participants (RH Threads)
 - **David Loeffler**: 57 msgs, 147 reactions
 - **Kim Morrison**: 59 msgs, 98 reactions
-- **Jack McCarthy**: 39 msgs, 62 reactions
-- **Jonathan Roy**: 287 msgs, 59 reactions
+- **Jack McCarthy**: 39 msgs, 63 reactions
+- **Jonathan Roy**: 288 msgs, 59 reactions
 - **Riccardo Brasca**: 30 msgs, 49 reactions
 - **Ari Iustus**: 13 msgs, 42 reactions
 - **Marcelo Lynch**: 24 msgs, 39 reactions
