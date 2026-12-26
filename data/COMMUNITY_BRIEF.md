@@ -1,15 +1,15 @@
-# Community Context Brief (Auto-generated 2026-12-26T10:31:13Z)
+# Community Context Brief (Auto-generated 2026-12-26T11:32:40Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:40, merged:5], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:39, merged:4], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:308], merged PRs=0 (none), main commits=3
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **Vilin97** / Vasily Ilin (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 
 ## 2. Active Contributors (GitHub)
-- **alkor2000** (`CONTRIBUTOR`): merged=266 [#20728, #20727, #20726, #20723, #20721], batch_queue=0 [], opened=705
-- **sqrt-of-2** (`CONTRIBUTOR`): merged=63 [#20652, #20645, #20641, #20640, #20639], batch_queue=0 [], opened=89
+- **alkor2000** (`CONTRIBUTOR`): merged=266 [#20728, #20727, #20726, #20723, #20721], batch_queue=0 [], opened=704
+- **sqrt-of-2** (`CONTRIBUTOR`): merged=62 [#20652, #20645, #20641, #20640, #20639], batch_queue=0 [], opened=87
 - **gathre** (`CONTRIBUTOR`): merged=10 [#20098, #20097, #20095, #20091, #20090], batch_queue=0 [], opened=14
 - **weiwensangsang** (`CONTRIBUTOR`): merged=7 [#20299, #20297, #20293, #20284, #20280], batch_queue=0 [], opened=49
 - **jr721721** (`NONE`): merged=7 [#20316, #20314, #20313, #20310, #20304], batch_queue=0 [], opened=20
@@ -29,8 +29,8 @@
 - **Chris Henson**: 2 msgs, 25 reactions
 - **Luke Sernau**: 2 msgs, 24 reactions
 - **Timothy Chow**: 11 msgs, 23 reactions
+- **Kevin Buzzard**: 8 msgs, 20 reactions
 - **Chris Birkbeck**: 35 msgs, 19 reactions
-- **Kevin Buzzard**: 8 msgs, 19 reactions
 - **Alex Meiburg**: 2 msgs, 19 reactions
 - **Mauricio Collares**: 6 msgs, 16 reactions
 - **Snir Broshi**: 19 msgs, 13 reactions
@@ -53,11 +53,11 @@
 - [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:14): The reality is that: 1. The code is obfuscated in a way that makes it much harder to understand 2. This was not done by accident (although it may have been released by accident)  I don't see what else you can call it. Yes, I'm sure the Anth
 - [New proof in 300k lines] **David Loeffler** (rx:14): > Does this effectively blow other pruning efforts out of the water, or is there some way to integrate the work? Is the community generally grateful for Sernau's compression or frustrated that it's been done behind closed doors with proprie
 - [New results by Alpöge and anonymous author] **Ari Iustus** (rx:13): @_**Kim Morrison|110087** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650623447): ```quote Telling someone not to do so is inappropriate, irre
+- [New results by Alpöge and anonymous author] **Kevin Buzzard** (rx:13): People are working under the assumption that deliberate obfuscation is what happened and I have credible evidence that they are wrong, but I do not yet have a clear explanation of what actually happened.
 - [New proof in 300k lines] **David Michael Roberts** (rx:13): @_**Jonathan Roy|1243299** [said](https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/New.20proof.20in.20300k.20lines/near/644318919): ```quote Page 1 looks like any other normal paper with Alpoge listed as auth
 - [New proof in 300k lines] **Kim Morrison** (rx:13): An initial report on minor cleanups using existing "standard" material from Tau Ceti  - Kronecker's first limit formula, rh#5985, −290; - μ, ξ and the kernel of θ, rh#6114, −133; - the ℂ_p API and Ax–Sen–Tate, rh#5970, −144; - elliptic unif
 - [New proof in 300k lines] **Luke B** (rx:13): A lot of credit on making that cleanup possible should go to Kim. I've been programming since the '90s, and I've never had onboarding onto a project go as smoothly as to Tau Ceti before. Reducing the minimum to get started to a one-liner th
 - [New proof in 300k lines] **Riccardo Brasca** (rx:13): It is worth to mention that there are interesting things in the first version that are not in the second one. So having both is *better* than only the second one.
-- [New results by Alpöge and anonymous author] **Kevin Buzzard** (rx:12): People are working under the assumption that deliberate obfuscation is what happened and I have credible evidence that they are wrong, but I do not yet have a clear explanation of what actually happened.
 - [New proof in 300k lines] **David Loeffler** (rx:12): This is fantastic – the kind of cleanup I really was hoping for all along (cleaning up the mathematics, not just optimizing the build). It's making both Tau Ceti *and* RH better.
 - [New proof in 300k lines] **Kim Morrison** (rx:12): We're on v4.37.0-rc1 now
 - [New results by Alpöge and anonymous author] **Weiyi Wang** (rx:11): Then I don't think there is anything that can and should be discussed here until better code is released
