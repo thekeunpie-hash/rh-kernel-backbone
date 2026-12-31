@@ -1,7 +1,7 @@
-# Community Context Brief (Auto-generated 2026-12-31T19:26:28Z)
+# Community Context Brief (Auto-generated 2026-12-31T20:27:03Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
-- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:40, merged:4], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
+- **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:4], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
 - **Deicyde** / Jack McCarthy (`COLLABORATOR`): privileged=[labeled:308], merged PRs=0 (none), main commits=3
 - **homeowmorphism** / Hang Lu Su (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
 - **thorimur** / Thomas Murrills (`COLLABORATOR`): privileged=[none], merged PRs=0 (none), main commits=0
@@ -12,7 +12,7 @@
 - **sqrt-of-2** (`CONTRIBUTOR`): merged=58 [#20652, #20645, #20641, #20640, #20639], batch_queue=0 [], opened=82
 - **weiwensangsang** (`CONTRIBUTOR`): merged=7 [#20299, #20297, #20293, #20284, #20280], batch_queue=0 [], opened=49
 - **jr721721** (`NONE`): merged=7 [#20316, #20314, #20313, #20310, #20304], batch_queue=0 [], opened=20
-- **gathre** (`CONTRIBUTOR`): merged=7 [#20098, #20097, #20095, #20091, #20090], batch_queue=0 [], opened=11
+- **gathre** (`CONTRIBUTOR`): merged=6 [#20098, #20097, #20095, #20091, #20090], batch_queue=0 [], opened=10
 - **maaz7409** (`CONTRIBUTOR`): merged=1 [#20462], batch_queue=0 [], opened=11
 - **YalinMertDurmaz** (`CONTRIBUTOR`): merged=1 [#20108], batch_queue=0 [], opened=1
 
