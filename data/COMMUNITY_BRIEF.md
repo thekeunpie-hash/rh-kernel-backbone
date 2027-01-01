@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2027-01-01T19:49:01Z)
+# Community Context Brief (Auto-generated 2027-01-01T20:49:29Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:4], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
@@ -17,7 +17,7 @@
 - **YalinMertDurmaz** (`CONTRIBUTOR`): merged=1 [#20108], batch_queue=0 [], opened=1
 
 ## 3. Most Active Zulip Participants (RH Threads)
-- **David Loeffler**: 56 msgs, 137 reactions
+- **David Loeffler**: 55 msgs, 104 reactions
 - **Kim Morrison**: 59 msgs, 98 reactions
 - **Jack McCarthy**: 39 msgs, 63 reactions
 - **Jonathan Roy**: 287 msgs, 58 reactions
@@ -33,8 +33,7 @@
 - **Mauricio Collares**: 6 msgs, 16 reactions
 - **Weiyi Wang**: 7 msgs, 13 reactions
 - **Luke B**: 3 msgs, 13 reactions
-- **Marcelo Lynch**: 18 msgs, 12 reactions
-- **Snir Broshi**: 17 msgs, 12 reactions
+- **Snir Broshi**: 16 msgs, 12 reactions
 - **Thomas Murrills**: 21 msgs, 11 reactions
 - **Joseph Richey**: 9 msgs, 11 reactions
 - **Felix Pernegger**: 5 msgs, 11 reactions
@@ -42,9 +41,9 @@
 - **Kim Morrison :bot:**: 7 msgs, 10 reactions
 - **Ashvin Swaminathan**: 1 msgs, 10 reactions
 - **Toby Gee**: 1 msgs, 10 reactions
+- **Rohan Arun**: 18 msgs, 9 reactions
 
 ## 4. High-Signal Zulip Messages (Community Vibe & Key Milestones)
-- [New results by Alpöge and anonymous author] **David Loeffler** (rx:33): @_**Kang-Hao (Kenny) Lu|340318** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650074062): ```quote Could anyone bother to decode the shtukas pa
 - [New results by Alpöge and anonymous author] **Luke Sernau** (rx:22): Hi all, apologies for taking a few days to get this out, but I've just published a simplified (and deobfuscated) version of the proofs. From 15.6 million lines down to about 560K total for all results. It's split by known results not previo
 - [New results by Alpöge and anonymous author] **Alex Meiburg** (rx:19): @_**Max Hawkins|1253064** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650159154): ```quote I'm new here, so forgive me for my ignorance. How d
 - [New results by Alpöge and anonymous author] **Andrew Sutherland** (rx:18): For those you are interested (feel free to ignore if you are not), a more readable version of the proofs, along with the originals, is now available at https://github.com/AndrewVSutherland/alpoge-anon-claude (Apache 2.0 licensed, by permiss
@@ -69,3 +68,4 @@
 - [New results by Alpöge and anonymous author] **Kim Morrison** (rx:9): @_**Weiyi Wang|873350** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650448164): ```quote Then I don't think there is anything that can and sho
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
 - [New results by Alpöge and anonymous author] **Timothy Chow** (rx:8): This is particularly true if said usual suspects engage enthusiastically with the data provided by their top competitor.
+- [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
