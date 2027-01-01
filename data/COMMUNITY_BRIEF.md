@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2027-01-01T11:40:58Z)
+# Community Context Brief (Auto-generated 2027-01-01T12:41:54Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:4], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
@@ -25,11 +25,11 @@
 - **Ari Iustus**: 13 msgs, 42 reactions
 - **Marcelo Lynch**: 24 msgs, 39 reactions
 - **David Michael Roberts**: 17 msgs, 38 reactions
-- **Andrew Sutherland**: 4 msgs, 27 reactions
 - **Chris Henson**: 2 msgs, 25 reactions
 - **Luke Sernau**: 2 msgs, 24 reactions
 - **Timothy Chow**: 11 msgs, 23 reactions
 - **Kevin Buzzard**: 8 msgs, 20 reactions
+- **Andrew Sutherland**: 3 msgs, 20 reactions
 - **Chris Birkbeck**: 35 msgs, 19 reactions
 - **Alex Meiburg**: 2 msgs, 19 reactions
 - **Mauricio Collares**: 6 msgs, 16 reactions
