@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2027-01-01T18:47:38Z)
+# Community Context Brief (Auto-generated 2027-01-01T19:49:01Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:4], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
@@ -20,9 +20,9 @@
 - **David Loeffler**: 56 msgs, 137 reactions
 - **Kim Morrison**: 59 msgs, 98 reactions
 - **Jack McCarthy**: 39 msgs, 63 reactions
-- **Jonathan Roy**: 288 msgs, 59 reactions
+- **Jonathan Roy**: 287 msgs, 58 reactions
 - **Riccardo Brasca**: 30 msgs, 49 reactions
-- **Ari Iustus**: 13 msgs, 42 reactions
+- **Ari Iustus**: 12 msgs, 42 reactions
 - **David Michael Roberts**: 17 msgs, 38 reactions
 - **Luke Sernau**: 2 msgs, 24 reactions
 - **Timothy Chow**: 11 msgs, 23 reactions
@@ -35,7 +35,7 @@
 - **Luke B**: 3 msgs, 13 reactions
 - **Marcelo Lynch**: 18 msgs, 12 reactions
 - **Snir Broshi**: 17 msgs, 12 reactions
-- **Thomas Murrills**: 22 msgs, 11 reactions
+- **Thomas Murrills**: 21 msgs, 11 reactions
 - **Joseph Richey**: 9 msgs, 11 reactions
 - **Felix Pernegger**: 5 msgs, 11 reactions
 - **Violeta Hernández**: 1 msgs, 11 reactions
