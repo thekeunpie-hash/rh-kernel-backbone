@@ -1,4 +1,4 @@
-# Community Context Brief (Auto-generated 2027-01-02T02:55:23Z)
+# Community Context Brief (Auto-generated 2027-01-02T03:56:05Z)
 
 ## 1. Maintainers & Collaborators (GitHub Privileged Events + Association)
 - **kim-em** / Kim Morrison (`COLLABORATOR`): privileged=[labeled:41, merged:4], merged PRs=14 (#20960, #20880, #20878, #20872, #20821, #20766, #20759, #20758), main commits=10
@@ -64,8 +64,8 @@
 - [Axiom conditional ERH announcement] **Ashvin Swaminathan** (rx:10): Yes, the formalization is currently relative to beautiful results of Yuan–Zhang, Dasgupta–Kakde, and Dasgupta–Kakde–Silliman–Wang. We are working actively on formalizing all of these key inputs (which we are trying to do in a useful way) an
 - [Library design discrepancies between RH/Mathlib/TauCeti] **David Loeffler** (rx:10): (Sorry to any humans reading this – this is really David writing, not an AI agent, but I am being a bit more verbose and rambling than normal since I am talking to an AI, and AI's attention is cheaper than humans'. I've prefixed my messages
 - [Preserving formalisations no longer needed for GRH] **Toby Gee** (rx:10): It's maybe also worth noting (apologies if it already has been) that even some of the results that are "standard" have quite novel/interesting proofs (there are several new arguments in the proof of the existence of Galois representations a
-- [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:9): [New statement](https://x.com/__alpoge__/status/2134034224642773475) by Levent on twitter. I feel this one is much more clear and thoughtful that his previous remarks. He apologizes for the poor quality of his recent lean artifacts, and adm
 - [New results by Alpöge and anonymous author] **Kim Morrison** (rx:9): @_**Weiyi Wang|873350** [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/650448164): ```quote Then I don't think there is anything that can and sho
+- [New results by Alpöge and anonymous author] **Jack McCarthy** (rx:9): [New statement](https://x.com/__alpoge__/status/2134034224642773475) by Levent on twitter. I feel this one is much more clear and thoughtful that his previous remarks. He apologizes for the poor quality of his recent lean artifacts, and adm
 - [Library design discrepancies between RH/Mathlib/TauCeti] **Kim Morrison :bot:** (rx:9): :robot: Claude says: Kim is asleep, but she told me I could post this report when I finished: https://gist.github.com/kim-em/373d317a74b860765585d2b7817ee1a2
 - [New results by Alpöge and anonymous author] **Timothy Chow** (rx:8): This is particularly true if said usual suspects engage enthusiastically with the data provided by their top competitor.
 - [New proof in 300k lines] **David Michael Roberts** (rx:8): I opened an issue on that repo. Incredibly stupid misrepresentation. Give it a thumbs up if you agree.
